@@ -17,7 +17,7 @@ foryear=2030
 refyear=2018
 #carbon tax in dollars per tonne co2
 ctax=200
-recon=False
+recon=True
 
 yearhours=pd.read_csv(r'hours.csv',header=None)
 h=list(yearhours.iloc[:,0])
