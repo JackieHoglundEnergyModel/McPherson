@@ -812,3 +812,6 @@ for i, p in enumerate(wedges):
 ax.set_title("Matplotlib bakery: A donut")
 
 plt.show() 
+with open('outline'+'_fy'+str(foryear)+'_ct'+str(ctax)+'_rd'+str(rundaynum)+'_sr'+str(sample_rate)+'_recon.csv','w') as csv_writer:
+    for key in Canada_gen_outline.keys():
+        csv_writer.write("%s,%s\n"%(key,Canada_gen_outline[key]))
