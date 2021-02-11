@@ -1,0 +1,21 @@
+"ref.scenario","Scenario.Names","PLEXOS.Gen.Category","PLEXOS.Desired.Type","Gen.Type","Plot.Color","Gen.Order","Renewable.Types.for.Curtailment","DA.RT.Plot.Types","Key.Periods","Start.Time","End.Time","Ignore.Zones","Ignore.Regions","Interfaces.for.Flows","Lines.for.Flows","Sections.to.Run"
+NA,NA,NA,NA,"Curtailment","red","Curtailment",NA,NA,"Winter Week","2030-01-01","2030-01-07",NA,NA,NA,NA,NA
+NA,NA,NA,NA,"PV","goldenrod1","PV","PV",NA,"Spring Week","2030-04-01","2030-04-07",NA,NA,NA,NA,NA
+NA,NA,NA,NA,"CSP","darkorange2","CSP","CSP",NA,"Summer Week","2030-07-01","2030-07-07",NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Wind","steelblue3","Wind","Wind",NA,"Fall Week","2030-10-01","2030-10-07",NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Storage","gray45","Storage",NA,NA,NA,"2021-01-13","2021-01-13",NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Other","mediumpurple3","Other",NA,NA,NA,"2021-01-13","2021-01-13",NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Geothermal","khaki1","Geothermal",NA,NA,NA,"2021-01-13","2021-01-13",NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Gas CT","lightpink","Gas CT",NA,NA,NA,"2021-01-13","2021-01-13",NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Gas CC","darkolivegreen4","Gas CC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Hydro","lightblue","Hydro",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Coal","gray20","Coal",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,"Nuclear","firebrick","Nuclear",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,"firebrick",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,"firebrick",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,"firebrick",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,"firebrick",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,"firebrick",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,"firebrick",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,"firebrick",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,"firebrick",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
