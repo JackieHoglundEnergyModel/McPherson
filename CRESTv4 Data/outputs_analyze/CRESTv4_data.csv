@@ -1,2194 +1,551 @@
 ,Model,Scenario,Region,Variable,Unit,2020,2030,2050
-0,COPPER,baseline,British Columbia,capacity|gas cc,MW,0,0,0
-1,COPPER,baseline,British Columbia,capacity|gas sc,MW,,0,0
-2,COPPER,baseline,British Columbia,capacity|coal,MW,0.552563134,2.76799038,18.6156552
-3,COPPER,baseline,British Columbia,capacity|diesel,MW,0.812448415,0.812448415,0
-4,COPPER,baseline,British Columbia,capacity|waste,MW,,0,0
-5,COPPER,baseline,British Columbia,capacity|nuclear,MW,1.441975025,1.021839535,0
-6,COPPER,baseline,British Columbia,capacity|wind,MW,,,
-7,COPPER,baseline,British Columbia,capacity|solar,MW,,,
-8,COPPER,baseline,British Columbia,capacity|hydro,MW,,,
-9,COPPER,baseline,British Columbia,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,British Columbia,capacity|transmission,MW,,,
-8,COPPER,baseline,Alberta,capacity|gas cc,MW,,0,0
-9,COPPER,baseline,Alberta,capacity|gas sc,MW,13.04629464,12.7960065,0
-10,COPPER,baseline,Alberta,capacity|coal,MW,4.965379618,5.147610908,3.570573801
-11,COPPER,baseline,Alberta,capacity|diesel,MW,0,0,0
-12,COPPER,baseline,Alberta,capacity|waste,MW,0,0,0
-13,COPPER,baseline,Alberta,capacity|nuclear,MW,1.742517384,1.742517384,0
-6,COPPER,baseline,Alberta,capacity|wind,MW,,,
-7,COPPER,baseline,Alberta,capacity|solar,MW,,,
-8,COPPER,baseline,Alberta,capacity|hydro,MW,,,
-9,COPPER,baseline,Alberta,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,Alberta,capacity|transmission,MW,,,
-14,COPPER,baseline,Saskatchewan,capacity|gas cc,MW,0,0,0
-15,COPPER,baseline,Saskatchewan,capacity|gas sc,MW,,,
-16,COPPER,baseline,Saskatchewan,capacity|coal,MW,3.156208999,6.208740834,17.31470236
-17,COPPER,baseline,Saskatchewan,capacity|diesel,MW,0.638971018,0.896189909,0
-18,COPPER,baseline,Saskatchewan,capacity|waste,MW,0,0,0.826648859
-19,COPPER,baseline,Saskatchewan,capacity|nuclear,MW,,,
-6,COPPER,baseline,Saskatchewan,capacity|wind,MW,,,
-7,COPPER,baseline,Saskatchewan,capacity|solar,MW,,,
-8,COPPER,baseline,Saskatchewan,capacity|hydro,MW,,,
-9,COPPER,baseline,Saskatchewan,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,Saskatchewan,capacity|transmission,MW,,,
-20,COPPER,baseline,Manitoba,capacity|gas cc,MW,10.91760042,31.80284527,94.62241935
-21,COPPER,baseline,Manitoba,capacity|gas sc,MW,1.862517384,3.494032945,1.395441123
-22,COPPER,baseline,Manitoba,capacity|coal,MW,2.762815629,0.00291278,
-23,COPPER,baseline,Manitoba,capacity|diesel,MW,0,0,0
-24,COPPER,baseline,Manitoba,capacity|waste,MW,22.41967597,31.10391699,91.79880029
-25,COPPER,baseline,Manitoba,capacity|nuclear,MW,0,0,0
-6,COPPER,baseline,Manitoba,capacity|wind,MW,,,
-7,COPPER,baseline,Manitoba,capacity|solar,MW,,,
-8,COPPER,baseline,Manitoba,capacity|hydro,MW,,,
-9,COPPER,baseline,Manitoba,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,Manitoba,capacity|transmission,MW,,,
-26,COPPER,baseline,Ontario,capacity|gas cc,MW,,0,0
-27,COPPER,baseline,Ontario,capacity|gas sc,MW,,0,0
-28,COPPER,baseline,Ontario,capacity|coal,MW,0.764510016,0,0
-29,COPPER,baseline,Ontario,capacity|diesel,MW,,,
-30,COPPER,baseline,Ontario,capacity|waste,MW,,,
-31,COPPER,baseline,Ontario,capacity|nuclear,MW,0.005404151,0.024707451,0.297505435
-6,COPPER,baseline,Ontario,capacity|wind,MW,,,
-7,COPPER,baseline,Ontario,capacity|solar,MW,,,
-8,COPPER,baseline,Ontario,capacity|hydro,MW,,,
-9,COPPER,baseline,Ontario,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,Ontario,capacity|transmission,MW,,,
-32,COPPER,baseline,New Brunswick,capacity|gas cc,MW,4.506181,1.049148985,0.081690831
-33,COPPER,baseline,New Brunswick,capacity|gas sc,MW,0,0,0
-34,COPPER,baseline,New Brunswick,capacity|coal,MW,0,0,0
-35,COPPER,baseline,New Brunswick,capacity|diesel,MW,9.995647906,21.99077724,20.187891
-36,COPPER,baseline,New Brunswick,capacity|waste,MW,0,0,0
-37,COPPER,baseline,New Brunswick,capacity|nuclear,MW,1.327560022,10.86954152,127.7700767
-6,COPPER,baseline,New Brunswick,capacity|wind,MW,,,
-7,COPPER,baseline,New Brunswick,capacity|solar,MW,,,
-8,COPPER,baseline,New Brunswick,capacity|hydro,MW,,,
-9,COPPER,baseline,New Brunswick,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,New Brunswick,capacity|transmission,MW,,,
-38,COPPER,baseline,Newfoundland and Labrador,capacity|gas cc,MW,14.0131439,3.583437962,0
-39,COPPER,baseline,Newfoundland and Labrador,capacity|gas sc,MW,26.44029076,33.07046351,8.420155396
-40,COPPER,baseline,Newfoundland and Labrador,capacity|coal,MW,0,0,7.458184873
-41,COPPER,baseline,Newfoundland and Labrador,capacity|diesel,MW,0,6.119196561,17.39697023
-42,COPPER,baseline,Newfoundland and Labrador,capacity|waste,MW,0,0,1.134812365
-43,COPPER,baseline,Newfoundland and Labrador,capacity|nuclear,MW,0,0,27.25142989
-6,COPPER,baseline,Newfoundland and Labrador,capacity|wind,MW,,,
-7,COPPER,baseline,Newfoundland and Labrador,capacity|solar,MW,,,
-8,COPPER,baseline,Newfoundland and Labrador,capacity|hydro,MW,,,
-9,COPPER,baseline,Newfoundland and Labrador,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,Newfoundland and Labrador,capacity|transmission,MW,,,
-44,COPPER,baseline,Nova Scotia,capacity|gas cc,MW,0,0,0
-45,COPPER,baseline,Nova Scotia,capacity|gas sc,MW,12.79337844,5.502643924,0
-46,COPPER,baseline,Nova Scotia,capacity|coal,MW,10.78971437,8.720899375,0
-47,COPPER,baseline,Nova Scotia,capacity|diesel,MW,0,0,0
-48,COPPER,baseline,Nova Scotia,capacity|waste,MW,35.67740224,48.29036703,127.1027059
-49,COPPER,baseline,Nova Scotia,capacity|nuclear,MW,0,0,0
-6,COPPER,baseline,Nova Scotia,capacity|wind,MW,,,
-7,COPPER,baseline,Nova Scotia,capacity|solar,MW,,,
-8,COPPER,baseline,Nova Scotia,capacity|hydro,MW,,,
-9,COPPER,baseline,Nova Scotia,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,Nova Scotia,capacity|transmission,MW,,,
-50,COPPER,baseline,Prince Edward Island,capacity|gas cc,MW,0,0,0
-51,COPPER,baseline,Prince Edward Island,capacity|gas sc,MW,0.602291406,0.602291406,0
-52,COPPER,baseline,Prince Edward Island,capacity|coal,MW,,0,0
-53,COPPER,baseline,Prince Edward Island,capacity|diesel,MW,1.105126268,7.936417628,51.82615567
-54,COPPER,baseline,Prince Edward Island,capacity|waste,MW,0,0,0
-55,COPPER,baseline,Prince Edward Island,capacity|nuclear,MW,0,0,0
-6,COPPER,baseline,Prince Edward Island,capacity|wind,MW,,,
-7,COPPER,baseline,Prince Edward Island,capacity|solar,MW,,,
-8,COPPER,baseline,Prince Edward Island,capacity|hydro,MW,,,
-9,COPPER,baseline,Prince Edward Island,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,Prince Edward Island,capacity|transmission,MW,,,
-56,COPPER,baseline,Camada,capacity|gas cc,MW,,,0
-57,COPPER,baseline,Camada,capacity|gas sc,MW,,,0.023445182
-58,COPPER,baseline,Camada,capacity|coal,MW,,,8.887489143
-59,COPPER,baseline,Camada,capacity|diesel,MW,,,0
-60,COPPER,baseline,Camada,capacity|waste,MW,0,0,5.774847381
-61,COPPER,baseline,Camada,capacity|nuclear,MW,0,0,0
-6,COPPER,baseline,Camada,capacity|wind,MW,,,
-7,COPPER,baseline,Camada,capacity|solar,MW,,,
-8,COPPER,baseline,Camada,capacity|hydro,MW,,,
-9,COPPER,baseline,Camada,capacity|pumped hydro,MW,,,
-9,COPPER,baseline,Camada,capacity|transmission,MW,,,
-62,COPPER,baseline,Camada,Emissions|BCA|bio_hpl|M1,,0.001637709,0.008390332,0.028292001
-63,COPPER,baseline,Camada,Emissions|BCA|bio_istig_ccs|M1,,,0,0
-64,COPPER,baseline,Camada,Emissions|BCA|bio_istig|M1,,0.000849415,0.000849415,0
-65,COPPER,baseline,Camada,Emissions|BCA|bio_ppl|M1,,0.008256173,0.003419115,0
-66,COPPER,baseline,Camada,Emissions|BCA|biomass_i|M1,,2.165187791,2.123649498,0
-67,COPPER,baseline,Camada,Emissions|BCA|biomass_nc|M1,,6.50986397,7.005898147,4.859550735
-68,COPPER,baseline,Camada,Emissions|BCA|biomass_rc|M1,,0.077861579,0.177534369,0.30081759
-69,COPPER,baseline,Camada,Emissions|BCA|coal_adv_ccs|M1,,0,0,0
-70,COPPER,baseline,Camada,Emissions|BCA|coal_adv|M1,,4.00E-05,4.00E-05,0
-71,COPPER,baseline,Camada,Emissions|BCA|coal_gas|M1,,0,0,0.000894103
-72,COPPER,baseline,Camada,Emissions|BCA|coal_hpl|M1,,,,
-73,COPPER,baseline,Camada,Emissions|BCA|coal_i|M1,,8.800649901,25.59402144,49.53171991
-74,COPPER,baseline,Camada,Emissions|BCA|coal_ppl_u|M1,,0.012683948,0,
-75,COPPER,baseline,Camada,Emissions|BCA|coal_ppl|M1,,0.01008935,0.008638268,0
-76,COPPER,baseline,Camada,Emissions|BCA|coal_rc|M1,,0,0,0
-77,COPPER,baseline,Camada,Emissions|BCA|eth_ic_trp|M1,,0,0,0
-78,COPPER,baseline,Camada,Emissions|BCA|eth_i|M1,,0.001654782,0,0
-79,COPPER,baseline,Camada,Emissions|BCA|eth_rc|M1,,0.030444791,0.302673539,0
-80,COPPER,baseline,Camada,Emissions|BCA|flaring_CO2|M1,,0,0,0
-81,COPPER,baseline,Camada,Emissions|BCA|foil_hpl|M1,,,,
-82,COPPER,baseline,Camada,Emissions|BCA|foil_i|M1,,1.17E-05,5.35E-05,0.000638149
-83,COPPER,baseline,Camada,Emissions|BCA|foil_ppl|M1,,0.153546457,0.000483962,0
-84,COPPER,baseline,Camada,Emissions|BCA|foil_rc|M1,,0,0,0
-85,COPPER,baseline,Camada,Emissions|BCA|foil_trp|M1,,0,0,0
-86,COPPER,baseline,Camada,Emissions|BCA|gas_cc_ccs|M1,,0,0,0
-87,COPPER,baseline,Camada,Emissions|BCA|gas_cc|M1,,0.000106836,0.000270842,0
-88,COPPER,baseline,Camada,Emissions|BCA|gas_ct|M1,,0.000576915,0.004079205,0.013936198
-89,COPPER,baseline,Camada,Emissions|BCA|gas_extr_1|M1,,0.00120513,0.000308176,0
-90,COPPER,baseline,Camada,Emissions|BCA|gas_extr_2|M1,,0.002273865,0.00284406,0.000724133
-91,COPPER,baseline,Camada,Emissions|BCA|gas_extr_3|M1,,0,0,0.000641404
-92,COPPER,baseline,Camada,Emissions|BCA|gas_extr_4|M1,,0,0.000526251,0.001496139
-93,COPPER,baseline,Camada,Emissions|BCA|gas_extr_5|M1,,0,0,9.76E-05
-94,COPPER,baseline,Camada,Emissions|BCA|gas_extr_6|M1,,0,0,0.002343623
-95,COPPER,baseline,Camada,Emissions|BCA|gas_hpl|M1,,0,0,0
-96,COPPER,baseline,Camada,Emissions|BCA|gas_i|M1,,0.001729665,0.000740381,0
-97,COPPER,baseline,Camada,Emissions|BCA|gas_ppl|M1,,0,0,0
-98,COPPER,baseline,Camada,Emissions|BCA|gas_rc|M1,,0.016497231,0.029894326,0.072038889
-99,COPPER,baseline,Camada,Emissions|BCA|gas_trp|M1,,0.008895042,0.021887717,0
-100,COPPER,baseline,Camada,Emissions|BCA|h2_coal_ccs|M1,,0,0,0
-101,COPPER,baseline,Camada,Emissions|BCA|h2_coal|M1,,0.002192128,0.014835545,0.063062067
-102,COPPER,baseline,Camada,Emissions|BCA|h2_smr_ccs|M1,,0,0,0
-103,COPPER,baseline,Camada,Emissions|BCA|h2_smr|M1,,0,0,0
-104,COPPER,baseline,Camada,Emissions|BCA|igcc_ccs|M1,,0,0,0
-105,COPPER,baseline,Camada,Emissions|BCA|igcc|M1,,0.001821802,0.003643604,0.037286518
-106,COPPER,baseline,Camada,Emissions|BCA|loil_cc|M1,,0.002654061,0,0
-107,COPPER,baseline,Camada,Emissions|BCA|loil_i|M1,,0,0.00032787,0.012207742
-108,COPPER,baseline,Camada,Emissions|BCA|loil_ppl|M1,,0.026023642,0,0
-109,COPPER,baseline,Camada,Emissions|BCA|loil_rc|M1,,0.453253082,0.499981691,2.754821036
-110,COPPER,baseline,Camada,Emissions|BCA|loil_trp|M1,,9.679227052,8.312047479,3.261719185
-111,COPPER,baseline,Camada,Emissions|BCA|meth_coal_ccs|M1,,0,2.90E-05,0.000213109
-112,COPPER,baseline,Camada,Emissions|BCA|meth_coal|M1,,0.002148763,0.009028814,0.021553042
-113,COPPER,baseline,Camada,Emissions|BCA|meth_ic_trp|M1,,0,0,0
-114,COPPER,baseline,Camada,Emissions|BCA|meth_i|M1,,0,0.004209395,0
-115,COPPER,baseline,Camada,Emissions|BCA|meth_ng_ccs|M1,,0,0,0
-116,COPPER,baseline,Camada,Emissions|BCA|meth_ng|M1,,0,1.19E-05,0
-117,COPPER,baseline,Camada,Emissions|BCA|meth_rc|M1,,0.030444791,0.416477167,1.363422565
-118,COPPER,baseline,Camada,Emissions|BCA|oil_extr_1_ch4|M1,,0,0,0
-119,COPPER,baseline,Camada,Emissions|BCA|oil_extr_1|M1,,0.416708206,0.142760583,0.036465315
-120,COPPER,baseline,Camada,Emissions|BCA|oil_extr_2_ch4|M1,,0,0,0
-121,COPPER,baseline,Camada,Emissions|BCA|oil_extr_2|M1,,1.267853551,2.107961413,1.345862144
-122,COPPER,baseline,Camada,Emissions|BCA|oil_extr_3_ch4|M1,,0.041078952,0.157554568,0.171613598
-123,COPPER,baseline,Camada,Emissions|BCA|oil_extr_3|M1,,0,0,0
-124,COPPER,baseline,Camada,Emissions|BCA|oil_extr_4_ch4|M1,,0,0,0
-125,COPPER,baseline,Camada,Emissions|BCA|oil_extr_4|M1,,0,3.587223536,1.69874939
-126,COPPER,baseline,Camada,Emissions|BCA|oil_extr_5|M1,,0,0,0
-127,COPPER,baseline,Camada,Emissions|BCA|oil_extr_6|M1,,0,0,0.259203495
-128,COPPER,baseline,Camada,Emissions|BCA|oil_extr_7|M1,,0,0,0.367506568
-129,COPPER,baseline,Camada,Emissions|BCA|ref_hil|M1,,0,4.67E-05,2.88E-06
-130,COPPER,baseline,Camada,Emissions|BCA|ref_lol|M1,,0.000315223,0,0
-131,COPPER,baseline,Camada,Emissions|BCA|syn_liq_ccs|M1,,0,0,0
-132,COPPER,baseline,Camada,Emissions|BCA|syn_liq|M1,,0.046447551,0.05143777,0.050019482
-133,COPPER,baseline,Camada,Emissions|CF4|eth_fc_trp|M1,,0.000892511,0,0.003782557
-134,COPPER,baseline,Camada,Emissions|CF4|eth_ic_trp|M1,,0,0,0
-135,COPPER,baseline,Camada,Emissions|CF4|foil_trp|M1,,0,0,0
-136,COPPER,baseline,Camada,Emissions|CF4|h2_fc_trp|M1,,,,0.012442484
-137,COPPER,baseline,Camada,Emissions|CF4|loil_trp|M1,,0.051455033,0.044143168,0.017986194
-138,COPPER,baseline,Camada,Emissions|CF4|meth_fc_trp|M1,,0.001745458,0.014412348,0.01864029
-139,COPPER,baseline,Camada,Emissions|CF4|meth_ic_trp|M1,,0,0,0
-140,COPPER,baseline,Camada,Emissions|CF4|vertical_stud|M1,,0,0,0
-141,COPPER,baseline,Camada,Emissions|CH4|bio_hpl|M1,,0.194502225,0.996476525,5.162774119
-142,COPPER,baseline,Camada,Emissions|CH4|bio_istig_ccs|M1,,,0,0
-143,COPPER,baseline,Camada,Emissions|CH4|bio_istig|M1,,0.108421248,0.108421248,0
-144,COPPER,baseline,Camada,Emissions|CH4|bio_ppl|M1,,0.980543059,0.406070713,0
-145,COPPER,baseline,Camada,Emissions|CH4|biomass_i|M1,,6.784073065,6.653923237,0
-146,COPPER,baseline,Camada,Emissions|CH4|biomass_nc|M1,,64.57249622,69.49274726,48.20274631
-147,COPPER,baseline,Camada,Emissions|CH4|biomass_rc|M1,,180.9018356,412.4793464,698.9127998
-148,COPPER,baseline,Camada,Emissions|CH4|coal_adv_ccs|M1,,0,0,0
-149,COPPER,baseline,Camada,Emissions|CH4|coal_adv|M1,,0.019254818,0.019254818,0
-150,COPPER,baseline,Camada,Emissions|CH4|coal_extr_ch4|M1,,5.077902505,7.122020957,0
-151,COPPER,baseline,Camada,Emissions|CH4|coal_extr|M1,,38.59791092,75.92793306,211.7449572
-152,COPPER,baseline,Camada,Emissions|CH4|coal_gas|M1,,0,0,0.013226382
-153,COPPER,baseline,Camada,Emissions|CH4|coal_hpl|M1,,,,
-154,COPPER,baseline,Camada,Emissions|CH4|coal_i|M1,,1.916038879,5.581399362,16.60623465
-155,COPPER,baseline,Camada,Emissions|CH4|coal_ppl_u|M1,,0.050283244,0,
-156,COPPER,baseline,Camada,Emissions|CH4|coal_ppl|M1,,0.044327916,0.037952538,0
-157,COPPER,baseline,Camada,Emissions|CH4|coal_rc|M1,,0,0,0
-158,COPPER,baseline,Camada,Emissions|CH4|eth_bio_ccs|M1,,,0,0
-159,COPPER,baseline,Camada,Emissions|CH4|eth_bio|M1,,0,0,0
-160,COPPER,baseline,Camada,Emissions|CH4|eth_ic_trp|M1,,0,0,0
-161,COPPER,baseline,Camada,Emissions|CH4|foil_hpl|M1,,,,
-162,COPPER,baseline,Camada,Emissions|CH4|foil_i|M1,,0.001896857,0.008672315,0.104424408
-163,COPPER,baseline,Camada,Emissions|CH4|foil_ppl|M1,,0.068581819,0.000216163,0
-164,COPPER,baseline,Camada,Emissions|CH4|foil_rc|M1,,0,0,0
-165,COPPER,baseline,Camada,Emissions|CH4|foil_trp|M1,,0,0,0
-166,COPPER,baseline,Camada,Emissions|CH4|gas_cc_ccs|M1,,0,0,0
-167,COPPER,baseline,Camada,Emissions|CH4|gas_cc|M1,,0.066835667,0.169436784,0
-168,COPPER,baseline,Camada,Emissions|CH4|gas_ct|M1,,0.010961376,0.077504893,0.26478775
-169,COPPER,baseline,Camada,Emissions|CH4|gas_extr_1|M1,,25.08352704,6.414353815,0
-170,COPPER,baseline,Camada,Emissions|CH4|gas_extr_2|M1,,47.32811946,59.19612842,15.07207784
-171,COPPER,baseline,Camada,Emissions|CH4|gas_extr_3|M1,,0,0,13.35015064
-172,COPPER,baseline,Camada,Emissions|CH4|gas_extr_4|M1,,0,10.95336161,31.14057605
-173,COPPER,baseline,Camada,Emissions|CH4|gas_extr_5|M1,,0,0,2.03131409
-174,COPPER,baseline,Camada,Emissions|CH4|gas_extr_6|M1,,0,0,48.78005846
-175,COPPER,baseline,Camada,Emissions|CH4|gas_hpl|M1,,0,0,0
-176,COPPER,baseline,Camada,Emissions|CH4|gas_i|M1,,1.081040399,0.464973378,0
-177,COPPER,baseline,Camada,Emissions|CH4|gas_ppl|M1,,0,0,0
-178,COPPER,baseline,Camada,Emissions|CH4|gas_rc|M1,,0.142135817,0.257561683,0.62066819
-179,COPPER,baseline,Camada,Emissions|CH4|gas_t_d_ch4|M1,,72.70983297,98.41480322,259.0327752
-180,COPPER,baseline,Camada,Emissions|CH4|gas_t_d|M1,,0,0,0
-181,COPPER,baseline,Camada,Emissions|CH4|h2_smr_ccs|M1,,0,0,0
-182,COPPER,baseline,Camada,Emissions|CH4|h2_smr|M1,,0,0,0
-183,COPPER,baseline,Camada,Emissions|CH4|igcc_ccs|M1,,0,0,0
-184,COPPER,baseline,Camada,Emissions|CH4|igcc|M1,,0.019254818,0.038509636,0.394085141
-185,COPPER,baseline,Camada,Emissions|CH4|lignite_extr|M1,,2.107118925,3.343425149,8.007477476
-186,COPPER,baseline,Camada,Emissions|CH4|loil_cc|M1,,0.116778665,0,0
-187,COPPER,baseline,Camada,Emissions|CH4|loil_ppl|M1,,0.00558783,0,0
-188,COPPER,baseline,Camada,Emissions|CH4|loil_trp|M1,,4.733863245,5.076464114,2.954874913
-189,COPPER,baseline,Camada,Emissions|CH4|meth_ic_trp|M1,,0,0,0
-190,COPPER,baseline,Camada,Emissions|CH4|meth_ng_ccs|M1,,0,0,0
-191,COPPER,baseline,Camada,Emissions|CH4|meth_ng|M1,,0,1.043493154,0
-192,COPPER,baseline,Camada,Emissions|CH4|oil_extr_1_ch4|M1,,0,0,0
-193,COPPER,baseline,Camada,Emissions|CH4|oil_extr_1|M1,,3.403180393,1.16589981,0.356977556
-194,COPPER,baseline,Camada,Emissions|CH4|oil_extr_2_ch4|M1,,0,0,0
-195,COPPER,baseline,Camada,Emissions|CH4|oil_extr_2|M1,,10.35433016,17.21533882,13.17533067
-196,COPPER,baseline,Camada,Emissions|CH4|oil_extr_3_ch4|M1,,0.024315066,0.093258214,0.121763135
-197,COPPER,baseline,Camada,Emissions|CH4|oil_extr_3|M1,,0,0,0
-198,COPPER,baseline,Camada,Emissions|CH4|oil_extr_4_ch4|M1,,0,0,0
-199,COPPER,baseline,Camada,Emissions|CH4|oil_extr_4|M1,,0,29.29620447,16.62992384
-200,COPPER,baseline,Camada,Emissions|CH4|ref_hil|M1,,0,0.025403492,0.002398311
-201,COPPER,baseline,Camada,Emissions|CH4|ref_lol|M1,,0.405287192,0,0
-202,COPPER,baseline,Camada,Emissions|CH4|syn_liq_ccs|M1,,0,0,0
-203,COPPER,baseline,Camada,Emissions|CH4|syn_liq|M1,,0,0,0
-204,COPPER,baseline,Camada,Emissions|CO2_industry|coal_i|M1,,5.776502243,16.82688503,50.06472089
-205,COPPER,baseline,Camada,Emissions|CO2_industry|eth_i|M1,,0,0,0
-206,COPPER,baseline,Camada,Emissions|CO2_industry|foil_i|M1,,0.002335944,0.010679795,0.128596724
-207,COPPER,baseline,Camada,Emissions|CO2_industry|gas_i|M1,,4.008165263,1.723978254,0
-208,COPPER,baseline,Camada,Emissions|CO2_industry|loil_i|M1,,0,0.062127889,2.334268213
-209,COPPER,baseline,Camada,Emissions|CO2_industry|meth_i|M1,,0,0.693981335,0
-210,COPPER,baseline,Camada,Emissions|CO2_industry|sp_eth_I|M1,,0,0,0
-211,COPPER,baseline,Camada,Emissions|CO2_industry|sp_liq_I|M1,,0,0,0
-212,COPPER,baseline,Camada,Emissions|CO2_industry|sp_meth_I|M1,,0,0,0
-213,COPPER,baseline,Camada,Emissions|CO2_res_com|coal_rc|M1,,0,0,0
-214,COPPER,baseline,Camada,Emissions|CO2_res_com|eth_rc|M1,,0,0,0
-215,COPPER,baseline,Camada,Emissions|CO2_res_com|foil_rc|M1,,0,0,0
-216,COPPER,baseline,Camada,Emissions|CO2_res_com|gas_rc|M1,,2.283648819,4.13815774,9.97206901
-217,COPPER,baseline,Camada,Emissions|CO2_res_com|hp_gas_i|M1,,0,1.18200838,0
-218,COPPER,baseline,Camada,Emissions|CO2_res_com|hp_gas_rc|M1,,0.052307094,0.716117294,24.90592207
-219,COPPER,baseline,Camada,Emissions|CO2_res_com|loil_rc|M1,,1.019461143,1.125458229,7.653021698
-220,COPPER,baseline,Camada,Emissions|CO2_res_com|meth_rc|M1,,0.059578001,0.815660617,3.295437264
-221,COPPER,baseline,Camada,Emissions|CO2_res_com|solar_rc|M1,,0,0,0
-222,COPPER,baseline,Camada,Emissions|CO2_transformation|bio_istig_ccs|M1,,,0,0
-223,COPPER,baseline,Camada,Emissions|CO2_transformation|bio_istig|M1,,0,0,0
-224,COPPER,baseline,Camada,Emissions|CO2_transformation|bio_ppl_co2scr|M1,,,0,0
-225,COPPER,baseline,Camada,Emissions|CO2_transformation|c_ppl_co2scr|M1,,0,0,0
-226,COPPER,baseline,Camada,Emissions|CO2_transformation|cement_CO2|M1,,4.083624502,5.726711923,10.95404214
-227,COPPER,baseline,Camada,Emissions|CO2_transformation|cement_co2scr|M1,,0,0,0
-228,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_adv_ccs|M1,,0,0,0
-229,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_adv|M1,,1.205647828,1.205647828,0
-230,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_gas|M1,,0,0,0.296270965
-231,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_hpl|M1,,,,
-232,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_ppl_u|M1,,1.461805715,0,
-233,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_ppl|M1,,1.288675831,1.103334471,0
-234,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_t_d-in-06p|M1,,0,0,0
-235,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_t_d-in-SO2|M1,,0,0,0
-236,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_t_d-rc-06p|M1,,0,0,0
-237,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_t_d-rc-SO2|M1,,0,0,0
-238,COPPER,baseline,Camada,Emissions|CO2_transformation|coal_t_d|M1,,0,0,0
-239,COPPER,baseline,Camada,Emissions|CO2_transformation|eth_bio_ccs|M1,,,0,0
-240,COPPER,baseline,Camada,Emissions|CO2_transformation|eth_bio|M1,,0,0,0
-241,COPPER,baseline,Camada,Emissions|CO2_transformation|eth_t_d|M1,,0.00820058,0.00820058,0.010807307
-242,COPPER,baseline,Camada,Emissions|CO2_transformation|flaring_CO2|M1,,0,0,0
-243,COPPER,baseline,Camada,Emissions|CO2_transformation|foil_hpl|M1,,,,
-244,COPPER,baseline,Camada,Emissions|CO2_transformation|foil_ppl|M1,,1.824276419,0.005749927,0
-245,COPPER,baseline,Camada,Emissions|CO2_transformation|foil_t_d|M1,,4.17E-05,0.000178443,0.001906549
-246,COPPER,baseline,Camada,Emissions|CO2_transformation|g_ppl_co2scr|M1,,0,0,0
-247,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_cc_ccs|M1,,0,0,0
-248,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_cc|M1,,0.244051449,0.618700979,0
-249,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_ct|M1,,0.081344955,0.575167922,1.965003927
-250,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_extr_1|M1,,0.196184021,0.050168133,0
-251,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_extr_2|M1,,0.502365508,0.628338786,0.159982947
-252,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_extr_3|M1,,0,0,0.216287355
-253,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_extr_4|M1,,0,0.208052694,0.59149702
-254,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_extr_5|M1,,0,0,0.044257683
-255,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_extr_6|M1,,0,0,1.362571515
-256,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_hpl|M1,,0,0,0
-257,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_ppl|M1,,0,0,0
-258,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_t_d_ch4|M1,,0.749225417,1.04790093,2.93607244
-259,COPPER,baseline,Camada,Emissions|CO2_transformation|gas_t_d|M1,,0,0,0
-260,COPPER,baseline,Camada,Emissions|CO2_transformation|h2_bio_ccs|M1,,,0,0
-261,COPPER,baseline,Camada,Emissions|CO2_transformation|h2_bio|M1,,0,0,0
-262,COPPER,baseline,Camada,Emissions|CO2_transformation|h2_coal_ccs|M1,,0,0,0
-263,COPPER,baseline,Camada,Emissions|CO2_transformation|h2_coal|M1,,0.809615493,5.814219475,37.96784113
-264,COPPER,baseline,Camada,Emissions|CO2_transformation|h2_mix|M1,,-0.740677757,-3.704091829,-18.48822033
-265,COPPER,baseline,Camada,Emissions|CO2_transformation|h2_smr_ccs|M1,,0,0,0
-266,COPPER,baseline,Camada,Emissions|CO2_transformation|h2_smr|M1,,0,0,0
-267,COPPER,baseline,Camada,Emissions|CO2_transformation|igcc_ccs|M1,,0,0,0
-268,COPPER,baseline,Camada,Emissions|CO2_transformation|igcc|M1,,1.205647828,2.411295655,24.67579246
-269,COPPER,baseline,Camada,Emissions|CO2_transformation|landfill_flaring|M1,,0,0,0
-270,COPPER,baseline,Camada,Emissions|CO2_transformation|liq_bio_ccs|M1,,,0,0
-271,COPPER,baseline,Camada,Emissions|CO2_transformation|liq_bio|M1,,0,0,0
-272,COPPER,baseline,Camada,Emissions|CO2_transformation|loil_cc|M1,,0.558237396,0,0
-273,COPPER,baseline,Camada,Emissions|CO2_transformation|loil_ppl|M1,,0.705184121,0,0
-274,COPPER,baseline,Camada,Emissions|CO2_transformation|loil_t_d|M1,,0.155950161,0.152824777,0.220300004
-275,COPPER,baseline,Camada,Emissions|CO2_transformation|meth_coal_ccs|M1,,0,0.001116512,0.012610022
-276,COPPER,baseline,Camada,Emissions|CO2_transformation|meth_coal|M1,,0.515742212,2.299587249,8.43310542
-277,COPPER,baseline,Camada,Emissions|CO2_transformation|meth_ng_ccs|M1,,0,0,0
-278,COPPER,baseline,Camada,Emissions|CO2_transformation|meth_ng|M1,,0,0.60308345,0
-279,COPPER,baseline,Camada,Emissions|CO2_transformation|meth_t_d|M1,,0.005791132,0.049472224,0.095629395
-280,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_1_ch4|M1,,0,0,0
-281,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_1|M1,,0.030630234,0.01049365,0.003212967
-282,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_2_ch4|M1,,0,0,0
-283,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_2|M1,,0.12262352,0.203876582,0.156031863
-284,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_3_ch4|M1,,0.006039036,0.02316217,0.030241824
-285,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_3|M1,,0,0,0
-286,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_4_ch4|M1,,0,0,0
-287,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_4|M1,,0,0.875694234,0.49708584
-288,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_5|M1,,0,0,0
-289,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_6|M1,,0,0,0.265647558
-290,COPPER,baseline,Camada,Emissions|CO2_transformation|oil_extr_7|M1,,0,0,0.429475459
-291,COPPER,baseline,Camada,Emissions|CO2_transformation|ref_hil|M1,,0,0.030484189,0.002877973
-292,COPPER,baseline,Camada,Emissions|CO2_transformation|ref_lol|M1,,0.347389025,0,0
-293,COPPER,baseline,Camada,Emissions|CO2_transformation|syn_liq_ccs|M1,,0,0,0
-294,COPPER,baseline,Camada,Emissions|CO2_transformation|syn_liq|M1,,11.35899673,13.348559,19.94119731
-295,COPPER,baseline,Camada,Emissions|CO2_transport|coal_trp|M1,,0,0,0
-296,COPPER,baseline,Camada,Emissions|CO2_transport|foil_trp|M1,,0,0,0
-297,COPPER,baseline,Camada,Emissions|CO2_transport|gas_trp|M1,,0.461160587,1.134761677,0
-298,COPPER,baseline,Camada,Emissions|CO2_transport|loil_trp|M1,,12.9872503,13.9271683,8.106634715
-299,COPPER,baseline,Camada,Emissions|CO2_transport|meth_fc_trp|M1,,0.383302692,3.956189615,7.309657019
-300,COPPER,baseline,Camada,Emissions|CO2_transport|meth_ic_trp|M1,,0,0,0
-301,COPPER,baseline,Camada,Emissions|CO2|LNG_imp|M1,,0,0,0
-302,COPPER,baseline,Camada,Emissions|CO2|bio_istig_ccs|M1,,,0,0
-303,COPPER,baseline,Camada,Emissions|CO2|bio_istig|M1,,0,0,0
-304,COPPER,baseline,Camada,Emissions|CO2|bio_ppl_co2scr|M1,,,0,0
-305,COPPER,baseline,Camada,Emissions|CO2|c_ppl_co2scr|M1,,0,0,0
-306,COPPER,baseline,Camada,Emissions|CO2|cement_CO2|M1,,4.083624502,5.726711923,10.95404214
-307,COPPER,baseline,Camada,Emissions|CO2|cement_co2scr|M1,,0,0,0
-308,COPPER,baseline,Camada,Emissions|CO2|coal_adv_ccs|M1,,0,0,0
-309,COPPER,baseline,Camada,Emissions|CO2|coal_adv|M1,,0,0,0
-310,COPPER,baseline,Camada,Emissions|CO2|coal_exp|M1,,,,
-311,COPPER,baseline,Camada,Emissions|CO2|coal_extr_ch4|M1,,0.468110162,0.656548718,0
-312,COPPER,baseline,Camada,Emissions|CO2|coal_extr|M1,,2.312238681,4.548523473,12.68475078
-313,COPPER,baseline,Camada,Emissions|CO2|coal_imp|M1,,1.419293927,0.928337368,42.78419079
-314,COPPER,baseline,Camada,Emissions|CO2|eth_bio_ccs|M1,,,0,0
-315,COPPER,baseline,Camada,Emissions|CO2|eth_bio|M1,,0,0,0
-316,COPPER,baseline,Camada,Emissions|CO2|flaring_CO2|M1,,0,0,0
-317,COPPER,baseline,Camada,Emissions|CO2|foil_exp|M1,,,,
-318,COPPER,baseline,Camada,Emissions|CO2|foil_imp|M1,,3.283103927,0,0.179594021
-319,COPPER,baseline,Camada,Emissions|CO2|g_ppl_co2scr|M1,,0,0,0
-320,COPPER,baseline,Camada,Emissions|CO2|gas_cc_ccs|M1,,0,0,0
-321,COPPER,baseline,Camada,Emissions|CO2|gas_cc|M1,,0,0,0
-322,COPPER,baseline,Camada,Emissions|CO2|gas_extr_1|M1,,6.754335264,1.727217074,0
-323,COPPER,baseline,Camada,Emissions|CO2|gas_extr_2|M1,,12.74421997,15.93996319,4.058514845
-324,COPPER,baseline,Camada,Emissions|CO2|gas_extr_3|M1,,0,0,3.594845059
-325,COPPER,baseline,Camada,Emissions|CO2|gas_extr_4|M1,,0,2.949452702,8.385339535
-326,COPPER,baseline,Camada,Emissions|CO2|gas_extr_5|M1,,0,0,0.546979552
-327,COPPER,baseline,Camada,Emissions|CO2|gas_extr_6|M1,,0,0,13.13518902
-328,COPPER,baseline,Camada,Emissions|CO2|gas_imp|M1,,0.266335423,1.040086756,4.353438821
-329,COPPER,baseline,Camada,Emissions|CO2|h2_bio_ccs|M1,,,0,0
-330,COPPER,baseline,Camada,Emissions|CO2|h2_bio|M1,,0,0,0
-331,COPPER,baseline,Camada,Emissions|CO2|h2_coal_ccs|M1,,0,0,0
-332,COPPER,baseline,Camada,Emissions|CO2|h2_coal|M1,,0,0,0
-333,COPPER,baseline,Camada,Emissions|CO2|h2_smr_ccs|M1,,0,0,0
-334,COPPER,baseline,Camada,Emissions|CO2|h2_smr|M1,,0,0,0
-335,COPPER,baseline,Camada,Emissions|CO2|igcc_ccs|M1,,0,0,0
-336,COPPER,baseline,Camada,Emissions|CO2|igcc|M1,,0,0,0
-337,COPPER,baseline,Camada,Emissions|CO2|lignite_extr|M1,,73.32773791,116.3511941,278.6602135
-338,COPPER,baseline,Camada,Emissions|CO2|liq_bio_ccs|M1,,,0,0
-339,COPPER,baseline,Camada,Emissions|CO2|liq_bio|M1,,0,0,0
-340,COPPER,baseline,Camada,Emissions|CO2|loil_exp|M1,,,,
-341,COPPER,baseline,Camada,Emissions|CO2|loil_imp|M1,,3.263577892,0,0
-342,COPPER,baseline,Camada,Emissions|CO2|meth_coal_ccs|M1,,0,-0.006266422,-0.070773749
-343,COPPER,baseline,Camada,Emissions|CO2|meth_coal|M1,,0,0,0
-344,COPPER,baseline,Camada,Emissions|CO2|meth_exp|M1,,,0,0
-345,COPPER,baseline,Camada,Emissions|CO2|meth_imp|M1,,,0,0
-346,COPPER,baseline,Camada,Emissions|CO2|meth_ng_ccs|M1,,0,0,0
-347,COPPER,baseline,Camada,Emissions|CO2|meth_ng|M1,,0,0,0
-348,COPPER,baseline,Camada,Emissions|CO2|oil_exp|M1,,,,
-349,COPPER,baseline,Camada,Emissions|CO2|oil_extr_1_ch4|M1,,0,0,0
-350,COPPER,baseline,Camada,Emissions|CO2|oil_extr_1|M1,,1.01724619,0.348499639,0.106704322
-351,COPPER,baseline,Camada,Emissions|CO2|oil_extr_2_ch4|M1,,0,0,0
-352,COPPER,baseline,Camada,Emissions|CO2|oil_extr_2|M1,,3.095017509,5.145844707,3.938244047
-353,COPPER,baseline,Camada,Emissions|CO2|oil_extr_3_ch4|M1,,0.10027978,0.384613938,0.502173446
-354,COPPER,baseline,Camada,Emissions|CO2|oil_extr_3|M1,,0,0,0
-355,COPPER,baseline,Camada,Emissions|CO2|oil_extr_4_ch4|M1,,0,0,0
-356,COPPER,baseline,Camada,Emissions|CO2|oil_extr_4|M1,,0,8.75694172,4.970858051
-357,COPPER,baseline,Camada,Emissions|CO2|oil_extr_5|M1,,0,0,0
-358,COPPER,baseline,Camada,Emissions|CO2|oil_extr_6|M1,,0,0,0.758477846
-359,COPPER,baseline,Camada,Emissions|CO2|oil_extr_7|M1,,0,0,1.075392869
-360,COPPER,baseline,Camada,Emissions|CO2|oil_imp|M1,,4.510338965,0.674930658,0.063719332
-361,COPPER,baseline,Camada,Emissions|CO2|syn_liq_ccs|M1,,0,0,0
-362,COPPER,baseline,Camada,Emissions|CO2|syn_liq|M1,,0,0,0
-363,COPPER,baseline,Camada,Emissions|CO|bio_hpl|M1,,0.383363877,1.964055188,10.17582757
-364,COPPER,baseline,Camada,Emissions|CO|bio_istig_ccs|M1,,,0,0
-365,COPPER,baseline,Camada,Emissions|CO|bio_istig|M1,,0.413785173,0.413785173,0
-366,COPPER,baseline,Camada,Emissions|CO|bio_ppl|M1,,1.932650326,0.800365357,0
-367,COPPER,baseline,Camada,Emissions|CO|biomass_i|M1,,80.80034595,79.25022245,0
-368,COPPER,baseline,Camada,Emissions|CO|biomass_nc|M1,,906.2869715,975.3436083,676.5344927
-369,COPPER,baseline,Camada,Emissions|CO|biomass_rc|M1,,21.86063385,49.84504402,84.45838458
-370,COPPER,baseline,Camada,Emissions|CO|coal_adv_ccs|M1,,0,0,0
-371,COPPER,baseline,Camada,Emissions|CO|coal_adv|M1,,0.278355046,0.278355046,0
-372,COPPER,baseline,Camada,Emissions|CO|coal_gas|M1,,0,0,0.150629311
-373,COPPER,baseline,Camada,Emissions|CO|coal_hpl|M1,,,,
-374,COPPER,baseline,Camada,Emissions|CO|coal_i|M1,,324.1895019,944.3603149,2687.048487
-375,COPPER,baseline,Camada,Emissions|CO|coal_ppl_u|M1,,0.917383662,0,
-376,COPPER,baseline,Camada,Emissions|CO|coal_ppl|M1,,0.297524213,0.254733357,0
-377,COPPER,baseline,Camada,Emissions|CO|coal_rc|M1,,0,0,0
-378,COPPER,baseline,Camada,Emissions|CO|eth_ic_trp|M1,,0,0,0
-379,COPPER,baseline,Camada,Emissions|CO|eth_i|M1,,0.61714418,0,0
-380,COPPER,baseline,Camada,Emissions|CO|eth_rc|M1,,0.214295218,2.132157615,0
-381,COPPER,baseline,Camada,Emissions|CO|flaring_CO2|M1,,0,0,0
-382,COPPER,baseline,Camada,Emissions|CO|foil_hpl|M1,,,,
-383,COPPER,baseline,Camada,Emissions|CO|foil_i|M1,,0.004362455,0.019944878,0.240158721
-384,COPPER,baseline,Camada,Emissions|CO|foil_ppl|M1,,1.74816969,0.005510047,0
-385,COPPER,baseline,Camada,Emissions|CO|foil_rc|M1,,0,0,0
-386,COPPER,baseline,Camada,Emissions|CO|foil_trp|M1,,0,0,0
-387,COPPER,baseline,Camada,Emissions|CO|gas_cc_ccs|M1,,0,0,0
-388,COPPER,baseline,Camada,Emissions|CO|gas_cc|M1,,0.15967649,0.404799895,0
-389,COPPER,baseline,Camada,Emissions|CO|gas_extr_1|M1,,0.166139833,0.04248524,0
-390,COPPER,baseline,Camada,Emissions|CO|gas_extr_2|M1,,0.313476086,0.392083413,0.099829362
-391,COPPER,baseline,Camada,Emissions|CO|gas_extr_3|M1,,0,0,0.088424239
-392,COPPER,baseline,Camada,Emissions|CO|gas_extr_4|M1,,0,0.072549194,0.206258478
-393,COPPER,baseline,Camada,Emissions|CO|gas_extr_5|M1,,0,0,0.013454335
-394,COPPER,baseline,Camada,Emissions|CO|gas_extr_6|M1,,0,0,0.323092951
-395,COPPER,baseline,Camada,Emissions|CO|gas_hpl|M1,,0,0,0
-396,COPPER,baseline,Camada,Emissions|CO|gas_i|M1,,9.017457609,3.867899246,0
-397,COPPER,baseline,Camada,Emissions|CO|gas_ppl|M1,,0,0,0
-398,COPPER,baseline,Camada,Emissions|CO|gas_rc|M1,,4.63180847,8.393214363,20.22583915
-399,COPPER,baseline,Camada,Emissions|CO|gas_trp|M1,,14.20460774,34.95277991,0
-400,COPPER,baseline,Camada,Emissions|CO|h2_coal_ccs|M1,,0,0,0
-401,COPPER,baseline,Camada,Emissions|CO|h2_coal|M1,,0.235240047,1.667202407,10.62404545
-402,COPPER,baseline,Camada,Emissions|CO|h2_smr_ccs|M1,,0,0,0
-403,COPPER,baseline,Camada,Emissions|CO|h2_smr|M1,,0,0,0
-404,COPPER,baseline,Camada,Emissions|CO|igcc_ccs|M1,,0,0,0
-405,COPPER,baseline,Camada,Emissions|CO|igcc|M1,,0.887475246,1.774950492,18.16380745
-406,COPPER,baseline,Camada,Emissions|CO|loil_i|M1,,0,0.12227773,4.594217231
-407,COPPER,baseline,Camada,Emissions|CO|loil_ppl|M1,,0.563129237,0,0
-408,COPPER,baseline,Camada,Emissions|CO|loil_rc|M1,,3.190364091,3.522077857,22.28509042
-409,COPPER,baseline,Camada,Emissions|CO|loil_trp|M1,,810.0442411,649.9617774,291.5908943
-410,COPPER,baseline,Camada,Emissions|CO|meth_coal_ccs|M1,,0,0.003257577,0.035902467
-411,COPPER,baseline,Camada,Emissions|CO|meth_coal|M1,,0.230586499,1.014648343,3.631033845
-412,COPPER,baseline,Camada,Emissions|CO|meth_ic_trp|M1,,0,0,0
-413,COPPER,baseline,Camada,Emissions|CO|meth_i|M1,,0,1.569876698,0
-414,COPPER,baseline,Camada,Emissions|CO|meth_ng_ccs|M1,,0,0,0
-415,COPPER,baseline,Camada,Emissions|CO|meth_ng|M1,,0,0.03291566,0
-416,COPPER,baseline,Camada,Emissions|CO|meth_rc|M1,,0.214295218,2.933837448,11.02938984
-417,COPPER,baseline,Camada,Emissions|CO|oil_extr_1_ch4|M1,,0,0,0
-418,COPPER,baseline,Camada,Emissions|CO|oil_extr_1|M1,,4.476898979,1.533746397,0.469605566
-419,COPPER,baseline,Camada,Emissions|CO|oil_extr_2_ch4|M1,,0,0,0
-420,COPPER,baseline,Camada,Emissions|CO|oil_extr_2|M1,,13.62116749,22.64685496,17.33220624
-421,COPPER,baseline,Camada,Emissions|CO|oil_extr_3_ch4|M1,,0.441331165,1.692685373,2.210064597
-422,COPPER,baseline,Camada,Emissions|CO|oil_extr_3|M1,,0,0,0
-423,COPPER,baseline,Camada,Emissions|CO|oil_extr_4_ch4|M1,,0,0,0
-424,COPPER,baseline,Camada,Emissions|CO|oil_extr_4|M1,,0,38.53928759,21.87673895
-425,COPPER,baseline,Camada,Emissions|CO|oil_extr_5|M1,,0,0,0
-426,COPPER,baseline,Camada,Emissions|CO|oil_extr_6|M1,,0,0,3.338059879
-427,COPPER,baseline,Camada,Emissions|CO|oil_extr_7|M1,,0,0,4.73280243
-428,COPPER,baseline,Camada,Emissions|CO|ref_hil|M1,,0,0.067383267,0.006127492
-429,COPPER,baseline,Camada,Emissions|CO|ref_lol|M1,,0.429662323,0,0
-430,COPPER,baseline,Camada,Emissions|CO|syn_liq_ccs|M1,,0,0,0
-431,COPPER,baseline,Camada,Emissions|CO|syn_liq|M1,,4.984344903,5.780520666,8.426765579
-432,COPPER,baseline,Camada,Emissions|HFC|ammonia_secloop|M1,,,0,0
-433,COPPER,baseline,Camada,Emissions|HFC|biomass_rc|M1,,0.374303548,0.853460012,1.446118774
-434,COPPER,baseline,Camada,Emissions|HFC|coal_rc|M1,,0,0,0
-435,COPPER,baseline,Camada,Emissions|HFC|elec_trp|M1,,6.22E-05,0.115682064,1.039287514
-436,COPPER,baseline,Camada,Emissions|HFC|eth_fc_trp|M1,,0.009828331,0,0.074381284
-437,COPPER,baseline,Camada,Emissions|HFC|eth_ic_trp|M1,,0,0,0
-438,COPPER,baseline,Camada,Emissions|HFC|eth_rc|M1,,0.001816532,0.018073817,0
-439,COPPER,baseline,Camada,Emissions|HFC|foil_rc|M1,,0,0,0
-440,COPPER,baseline,Camada,Emissions|HFC|foil_trp|M1,,0,0,0
-441,COPPER,baseline,Camada,Emissions|HFC|gas_rc|M1,,0.079307048,0.143710834,0.346312161
-442,COPPER,baseline,Camada,Emissions|HFC|gas_trp|M1,,0.026339732,0.064813255,0
-443,COPPER,baseline,Camada,Emissions|HFC|h2_fc_RC|M1,,,,0.005313869
-444,COPPER,baseline,Camada,Emissions|HFC|h2_fc_trp|M1,,,,0.244672573
-445,COPPER,baseline,Camada,Emissions|HFC|h2_rc|M1,,,,0.040687293
-446,COPPER,baseline,Camada,Emissions|HFC|heat_rc|M1,,0.001095678,0.020207968,0.348467248
-447,COPPER,baseline,Camada,Emissions|HFC|hp_el_rc|M1,,0.001816532,0.024869476,0.494226021
-448,COPPER,baseline,Camada,Emissions|HFC|hp_gas_rc|M1,,0.001816532,0.024869476,0.864938229
-449,COPPER,baseline,Camada,Emissions|HFC|leak_repair|M1,,,0,0
-450,COPPER,baseline,Camada,Emissions|HFC|loil_rc|M1,,0.027043994,0.029855856,0.203017323
-451,COPPER,baseline,Camada,Emissions|HFC|loil_trp|M1,,0.56662283,0.607630663,0.353685668
-452,COPPER,baseline,Camada,Emissions|HFC|meth_fc_trp|M1,,0.019220988,0.198385963,0.366547989
-453,COPPER,baseline,Camada,Emissions|HFC|meth_ic_trp|M1,,0,0,0
-454,COPPER,baseline,Camada,Emissions|HFC|meth_rc|M1,,0.001816532,0.024869476,0.100477815
-455,COPPER,baseline,Camada,Emissions|HFC|refrigerant_recovery|M1,,,0,0
-456,COPPER,baseline,Camada,Emissions|HFC|repl_hc|M1,,,0,0
-457,COPPER,baseline,Camada,Emissions|HFC|solar_rc|M1,,0.001816532,0.024869476,1.011677353
-458,COPPER,baseline,Camada,Emissions|HFC|sp_el_RC|M1,,0.414790553,1.029912339,3.788220708
-459,COPPER,baseline,Camada,Emissions|N2O|bio_hpl|M1,,0.024312778,0.124559566,0.645346765
-460,COPPER,baseline,Camada,Emissions|N2O|bio_ppl|M1,,0.122567882,0.050758839,0
-461,COPPER,baseline,Camada,Emissions|N2O|biomass_i|M1,,0.848009133,0.831740405,0
-462,COPPER,baseline,Camada,Emissions|N2O|biomass_nc|M1,,0.573977731,0.617713295,0.428468847
-463,COPPER,baseline,Camada,Emissions|N2O|biomass_rc|M1,,2.236116625,5.098632197,8.639218752
-464,COPPER,baseline,Camada,Emissions|N2O|coal_hpl|M1,,,,
-465,COPPER,baseline,Camada,Emissions|N2O|coal_i|M1,,0.262568284,0.764858411,2.275669131
-466,COPPER,baseline,Camada,Emissions|N2O|coal_ppl_u|M1,,0.066445714,0,
-467,COPPER,baseline,Camada,Emissions|N2O|coal_ppl|M1,,0.058576174,0.050151567,0
-468,COPPER,baseline,Camada,Emissions|N2O|coal_rc|M1,,0,0,0
-469,COPPER,baseline,Camada,Emissions|N2O|eth_ic_trp|M1,,0,0,0
-470,COPPER,baseline,Camada,Emissions|N2O|foil_hpl|M1,,,,
-471,COPPER,baseline,Camada,Emissions|N2O|foil_i|M1,,4.22E-05,0.000192718,0.002320542
-472,COPPER,baseline,Camada,Emissions|N2O|foil_ppl|M1,,0.032919273,0.000103758,0
-473,COPPER,baseline,Camada,Emissions|N2O|foil_rc|M1,,0,0,0
-474,COPPER,baseline,Camada,Emissions|N2O|foil_trp|M1,,0,0,0
-475,COPPER,baseline,Camada,Emissions|N2O|gas_ct|M1,,0,0,0
-476,COPPER,baseline,Camada,Emissions|N2O|gas_hpl|M1,,0,0,0
-477,COPPER,baseline,Camada,Emissions|N2O|gas_i|M1,,0.016631392,0.007153437,0
-478,COPPER,baseline,Camada,Emissions|N2O|gas_ppl|M1,,0,0,0
-479,COPPER,baseline,Camada,Emissions|N2O|loil_trp|M1,,5.063175518,5.429609495,3.160431459
-480,COPPER,baseline,Camada,Emissions|N2O|meth_ic_trp|M1,,0,0,0
-481,COPPER,baseline,Camada,Emissions|NH3|bio_hpl|M1,,0.023001833,0.117843314,0.610549667
-482,COPPER,baseline,Camada,Emissions|NH3|bio_istig_ccs|M1,,,0,0
-483,COPPER,baseline,Camada,Emissions|NH3|bio_istig|M1,,0.000217533,0.000217533,0
-484,COPPER,baseline,Camada,Emissions|NH3|bio_ppl|M1,,0.115959022,0.048021923,0
-485,COPPER,baseline,Camada,Emissions|NH3|biomass_i|M1,,1.346672399,1.320837008,0
-486,COPPER,baseline,Camada,Emissions|NH3|biomass_rc|M1,,0.410752266,0.774533203,1.312383697
-487,COPPER,baseline,Camada,Emissions|NH3|coal_adv_ccs|M1,,0,0,0
-488,COPPER,baseline,Camada,Emissions|NH3|coal_adv|M1,,0.000466559,0.000466559,0
-489,COPPER,baseline,Camada,Emissions|NH3|coal_gas|M1,,0,0,4.36E-05
-490,COPPER,baseline,Camada,Emissions|NH3|coal_hpl|M1,,,,
-491,COPPER,baseline,Camada,Emissions|NH3|coal_i|M1,,0.001518638,0.004423776,0.01279295
-492,COPPER,baseline,Camada,Emissions|NH3|coal_ppl_u|M1,,0.000596216,0,
-493,COPPER,baseline,Camada,Emissions|NH3|coal_ppl|M1,,0.000498689,0.000426966,0
-494,COPPER,baseline,Camada,Emissions|NH3|coal_rc|M1,,0,0,0
-495,COPPER,baseline,Camada,Emissions|NH3|eth_ic_trp|M1,,0,0,0
-496,COPPER,baseline,Camada,Emissions|NH3|eth_i|M1,,0.00231421,0,0
-497,COPPER,baseline,Camada,Emissions|NH3|eth_rc|M1,,0.000845378,0.008411198,0
-498,COPPER,baseline,Camada,Emissions|NH3|flaring_CO2|M1,,0,0,0
-499,COPPER,baseline,Camada,Emissions|NH3|foil_hpl|M1,,,,
-500,COPPER,baseline,Camada,Emissions|NH3|foil_i|M1,,1.64E-05,7.48E-05,0.000795559
-501,COPPER,baseline,Camada,Emissions|NH3|foil_ppl|M1,,0.036729678,0.000111877,0
-502,COPPER,baseline,Camada,Emissions|NH3|foil_rc|M1,,0,0,0
-503,COPPER,baseline,Camada,Emissions|NH3|foil_trp|M1,,0,0,0
-504,COPPER,baseline,Camada,Emissions|NH3|gas_cc_ccs|M1,,0,0,0
-505,COPPER,baseline,Camada,Emissions|NH3|gas_cc|M1,,0.000159494,0.000404338,0
-506,COPPER,baseline,Camada,Emissions|NH3|gas_extr_1|M1,,0.000168158,4.30E-05,0
-507,COPPER,baseline,Camada,Emissions|NH3|gas_extr_2|M1,,0.000317284,0.000396846,0.000101042
-508,COPPER,baseline,Camada,Emissions|NH3|gas_extr_3|M1,,0,0,8.95E-05
-509,COPPER,baseline,Camada,Emissions|NH3|gas_extr_4|M1,,0,7.34E-05,0.000208764
-510,COPPER,baseline,Camada,Emissions|NH3|gas_extr_5|M1,,0,0,1.36E-05
-511,COPPER,baseline,Camada,Emissions|NH3|gas_extr_6|M1,,0,0,0.000327017
-512,COPPER,baseline,Camada,Emissions|NH3|gas_hpl|M1,,0,0,0
-513,COPPER,baseline,Camada,Emissions|NH3|gas_i|M1,,0.035624441,0.014832652,0
-514,COPPER,baseline,Camada,Emissions|NH3|gas_ppl|M1,,0,0,0
-515,COPPER,baseline,Camada,Emissions|NH3|gas_rc|M1,,0.087029765,0.130420653,0.314285689
-516,COPPER,baseline,Camada,Emissions|NH3|gas_trp|M1,,0.034919998,0.085926413,0
-517,COPPER,baseline,Camada,Emissions|NH3|h2_coal_ccs|M1,,0,0,0
-518,COPPER,baseline,Camada,Emissions|NH3|h2_coal|M1,,6.86E-05,0.000471423,0.003078474
-519,COPPER,baseline,Camada,Emissions|NH3|h2_smr_ccs|M1,,0,0,0
-520,COPPER,baseline,Camada,Emissions|NH3|h2_smr|M1,,0,0,0
-521,COPPER,baseline,Camada,Emissions|NH3|igcc_ccs|M1,,0,0,0
-522,COPPER,baseline,Camada,Emissions|NH3|igcc|M1,,0.000466559,0.000933118,0.009548986
-523,COPPER,baseline,Camada,Emissions|NH3|loil_i|M1,,0,0.000458525,0.015218986
-524,COPPER,baseline,Camada,Emissions|NH3|loil_ppl|M1,,0.004016532,0,0
-525,COPPER,baseline,Camada,Emissions|NH3|loil_rc|M1,,0.012585741,0.013894327,0.094480257
-526,COPPER,baseline,Camada,Emissions|NH3|loil_trp|M1,,0.995572552,1.067624491,0.580144719
-527,COPPER,baseline,Camada,Emissions|NH3|meth_coal_ccs|M1,,0,9.21E-07,1.04E-05
-528,COPPER,baseline,Camada,Emissions|NH3|meth_coal|M1,,6.73E-05,0.000286905,0.001052146
-529,COPPER,baseline,Camada,Emissions|NH3|meth_ic_trp|M1,,0,0,0
-530,COPPER,baseline,Camada,Emissions|NH3|meth_i|M1,,0,0.005886832,0
-531,COPPER,baseline,Camada,Emissions|NH3|meth_ng_ccs|M1,,0,0,0
-532,COPPER,baseline,Camada,Emissions|NH3|meth_ng|M1,,0,0.000234092,0
-533,COPPER,baseline,Camada,Emissions|NH3|meth_rc|M1,,0.000845378,0.011573763,0.046760393
-534,COPPER,baseline,Camada,Emissions|NH3|oil_extr_1_ch4|M1,,0,0,0
-535,COPPER,baseline,Camada,Emissions|NH3|oil_extr_1|M1,,0.002534249,0.000868211,0.000265831
-536,COPPER,baseline,Camada,Emissions|NH3|oil_extr_2_ch4|M1,,0,0,0
-537,COPPER,baseline,Camada,Emissions|NH3|oil_extr_2|M1,,0.007710567,0.012819759,0.009811283
-538,COPPER,baseline,Camada,Emissions|NH3|oil_extr_3_ch4|M1,,0.000249825,0.000958182,0.001251057
-539,COPPER,baseline,Camada,Emissions|NH3|oil_extr_3|M1,,0,0,0
-540,COPPER,baseline,Camada,Emissions|NH3|oil_extr_4_ch4|M1,,0,0,0
-541,COPPER,baseline,Camada,Emissions|NH3|oil_extr_4|M1,,0,0.021816026,0.012383818
-542,COPPER,baseline,Camada,Emissions|NH3|oil_extr_5|M1,,0,0,0
-543,COPPER,baseline,Camada,Emissions|NH3|oil_extr_6|M1,,0,0,0.001889584
-544,COPPER,baseline,Camada,Emissions|NH3|oil_extr_7|M1,,0,0,0.002679109
-545,COPPER,baseline,Camada,Emissions|NH3|ref_hil|M1,,0,8.13E-06,6.72E-07
-546,COPPER,baseline,Camada,Emissions|NH3|ref_lol|M1,,0.00022516,0,0
-547,COPPER,baseline,Camada,Emissions|NH3|syn_liq_ccs|M1,,0,0,0
-548,COPPER,baseline,Camada,Emissions|NH3|syn_liq|M1,,0.00145412,0.001634518,0.002441779
-549,COPPER,baseline,Camada,Emissions|NOx|bio_hpl|M1,,0.498373037,2.553271729,11.37655943
-550,COPPER,baseline,Camada,Emissions|NOx|bio_istig_ccs|M1,,,0,0
-551,COPPER,baseline,Camada,Emissions|NOx|bio_istig|M1,,0.731739807,0.715960002,0
-552,COPPER,baseline,Camada,Emissions|NOx|bio_ppl|M1,,2.51244541,1.040474959,0
-553,COPPER,baseline,Camada,Emissions|NOx|biomass_i|M1,,35.01344901,34.34172948,0
-554,COPPER,baseline,Camada,Emissions|NOx|biomass_nc|M1,,19.50089453,20.9868104,14.55722989
-555,COPPER,baseline,Camada,Emissions|NOx|biomass_rc|M1,,35.30828089,80.49618701,113.2774366
-556,COPPER,baseline,Camada,Emissions|NOx|coal_adv_ccs|M1,,0,0,0
-557,COPPER,baseline,Camada,Emissions|NOx|coal_adv|M1,,1.629698074,1.629698074,0
-558,COPPER,baseline,Camada,Emissions|NOx|coal_gas|M1,,0,0,0.569598114
-559,COPPER,baseline,Camada,Emissions|NOx|coal_hpl|M1,,,,
-560,COPPER,baseline,Camada,Emissions|NOx|coal_i|M1,,26.69361357,72.89865306,159.7784214
-561,COPPER,baseline,Camada,Emissions|NOx|coal_ppl_u|M1,,16.84905332,0,
-562,COPPER,baseline,Camada,Emissions|NOx|coal_ppl|M1,,7.387326552,6.324858307,0
-563,COPPER,baseline,Camada,Emissions|NOx|coal_rc|M1,,0,0,0
-564,COPPER,baseline,Camada,Emissions|NOx|coal_trp|M1,,0,0,0
-565,COPPER,baseline,Camada,Emissions|NOx|eth_ic_trp|M1,,0,0,0
-566,COPPER,baseline,Camada,Emissions|NOx|eth_i|M1,,1.234283384,0,0
-567,COPPER,baseline,Camada,Emissions|NOx|eth_rc|M1,,0.463699152,4.613633875,0
-568,COPPER,baseline,Camada,Emissions|NOx|flaring_CO2|M1,,0,0,0
-569,COPPER,baseline,Camada,Emissions|NOx|foil_hpl|M1,,,,
-570,COPPER,baseline,Camada,Emissions|NOx|foil_i|M1,,0.008724874,0.039889596,0.396259668
-571,COPPER,baseline,Camada,Emissions|NOx|foil_ppl|M1,,14.30084503,0.043454838,0
-572,COPPER,baseline,Camada,Emissions|NOx|foil_rc|M1,,0,0,0
-573,COPPER,baseline,Camada,Emissions|NOx|foil_trp|M1,,0,0,0
-574,COPPER,baseline,Camada,Emissions|NOx|gas_cc_ccs|M1,,0,0,0
-575,COPPER,baseline,Camada,Emissions|NOx|gas_cc|M1,,0.796164698,2.018377195,0
-576,COPPER,baseline,Camada,Emissions|NOx|gas_ct|M1,,1.364691383,9.649359419,32.96607553
-577,COPPER,baseline,Camada,Emissions|NOx|gas_extr_1|M1,,0.204115449,0.052196356,0
-578,COPPER,baseline,Camada,Emissions|NOx|gas_extr_2|M1,,0.385129265,0.481704359,0.12264798
-579,COPPER,baseline,Camada,Emissions|NOx|gas_extr_3|M1,,0,0,0.108635918
-580,COPPER,baseline,Camada,Emissions|NOx|gas_extr_4|M1,,0,0.089132215,0.253404262
-581,COPPER,baseline,Camada,Emissions|NOx|gas_extr_5|M1,,0,0,0.016529676
-582,COPPER,baseline,Camada,Emissions|NOx|gas_extr_6|M1,,0,0,0.396944317
-583,COPPER,baseline,Camada,Emissions|NOx|gas_hpl|M1,,0,0,0
-584,COPPER,baseline,Camada,Emissions|NOx|gas_i|M1,,15.94667696,6.526616745,0
-585,COPPER,baseline,Camada,Emissions|NOx|gas_ppl|M1,,0,0,0
-586,COPPER,baseline,Camada,Emissions|NOx|gas_rc|M1,,7.481082006,13.5544419,27.12733878
-587,COPPER,baseline,Camada,Emissions|NOx|gas_trp|M1,,12.53754074,30.85068663,0
-588,COPPER,baseline,Camada,Emissions|NOx|h2_coal_ccs|M1,,0,0,0
-589,COPPER,baseline,Camada,Emissions|NOx|h2_coal|M1,,1.317415496,8.178906309,40.17436043
-590,COPPER,baseline,Camada,Emissions|NOx|h2_smr_ccs|M1,,0,0,0
-591,COPPER,baseline,Camada,Emissions|NOx|h2_smr|M1,,0,0,0
-592,COPPER,baseline,Camada,Emissions|NOx|igcc_ccs|M1,,0,0,0
-593,COPPER,baseline,Camada,Emissions|NOx|igcc|M1,,1.569415745,3.071143292,31.42828808
-594,COPPER,baseline,Camada,Emissions|NOx|loil_cc|M1,,0.590086135,0,0
-595,COPPER,baseline,Camada,Emissions|NOx|loil_i|M1,,0,0.244554474,7.58041592
-596,COPPER,baseline,Camada,Emissions|NOx|loil_ppl|M1,,2.756130183,0,0
-597,COPPER,baseline,Camada,Emissions|NOx|loil_rc|M1,,6.903416399,7.621189729,40.31371798
-598,COPPER,baseline,Camada,Emissions|NOx|loil_trp|M1,,365.1146336,313.2399103,122.6863996
-599,COPPER,baseline,Camada,Emissions|NOx|meth_coal_ccs|M1,,0,0.015980911,0.135763598
-600,COPPER,baseline,Camada,Emissions|NOx|meth_coal|M1,,1.291354223,4.97762821,13.73059473
-601,COPPER,baseline,Camada,Emissions|NOx|meth_ic_trp|M1,,0,0,0
-602,COPPER,baseline,Camada,Emissions|NOx|meth_i|M1,,0,3.139740738,0
-603,COPPER,baseline,Camada,Emissions|NOx|meth_ng_ccs|M1,,0,0,0
-604,COPPER,baseline,Camada,Emissions|NOx|meth_ng|M1,,0,0.103833518,0
-605,COPPER,baseline,Camada,Emissions|NOx|meth_rc|M1,,0.463699152,6.348335479,19.95216098
-606,COPPER,baseline,Camada,Emissions|NOx|oil_extr_1_ch4|M1,,0,0,0
-607,COPPER,baseline,Camada,Emissions|NOx|oil_extr_1|M1,,9.798515575,3.356885655,0.892638299
-608,COPPER,baseline,Camada,Emissions|NOx|oil_extr_2_ch4|M1,,0,0,0
-609,COPPER,baseline,Camada,Emissions|NOx|oil_extr_2|M1,,29.81242651,49.56680106,32.945502
-610,COPPER,baseline,Camada,Emissions|NOx|oil_extr_3_ch4|M1,,0.965934302,3.704752791,4.200947449
-611,COPPER,baseline,Camada,Emissions|NOx|oil_extr_3|M1,,0,0,0
-612,COPPER,baseline,Camada,Emissions|NOx|oil_extr_4_ch4|M1,,0,0,0
-613,COPPER,baseline,Camada,Emissions|NOx|oil_extr_4|M1,,0,84.35030843,41.58386628
-614,COPPER,baseline,Camada,Emissions|NOx|oil_extr_5|M1,,0,0,0
-615,COPPER,baseline,Camada,Emissions|NOx|oil_extr_6|M1,,0,0,6.345069802
-616,COPPER,baseline,Camada,Emissions|NOx|oil_extr_7|M1,,0,0,8.996232202
-617,COPPER,baseline,Camada,Emissions|NOx|ref_hil|M1,,0,0.212696317,0.014459608
-618,COPPER,baseline,Camada,Emissions|NOx|ref_lol|M1,,1.356052358,0,0
-619,COPPER,baseline,Camada,Emissions|NOx|syn_liq_ccs|M1,,0,0,0
-620,COPPER,baseline,Camada,Emissions|NOx|syn_liq|M1,,27.91384081,28.35788669,31.86544328
-621,COPPER,baseline,Camada,Emissions|OCA|bio_hpl|M1,,0.000735948,0.003770418,0.012732691
-622,COPPER,baseline,Camada,Emissions|OCA|bio_istig_ccs|M1,,,0,0
-623,COPPER,baseline,Camada,Emissions|OCA|bio_istig|M1,,0.000849415,0.000849415,0
-624,COPPER,baseline,Camada,Emissions|OCA|bio_ppl|M1,,0.00371013,0.00153647,0
-625,COPPER,baseline,Camada,Emissions|OCA|biomass_i|M1,,3.228777798,3.16683494,0
-626,COPPER,baseline,Camada,Emissions|OCA|biomass_nc|M1,,31.55920987,33.96393703,23.55864611
-627,COPPER,baseline,Camada,Emissions|OCA|biomass_rc|M1,,0.871660649,1.98749788,3.367653969
-628,COPPER,baseline,Camada,Emissions|OCA|coal_adv_ccs|M1,,0,0,0
-629,COPPER,baseline,Camada,Emissions|OCA|coal_adv|M1,,9.63E-05,9.63E-05,0
-630,COPPER,baseline,Camada,Emissions|OCA|coal_gas|M1,,0,0,0.000428535
-631,COPPER,baseline,Camada,Emissions|OCA|coal_hpl|M1,,,,
-632,COPPER,baseline,Camada,Emissions|OCA|coal_i|M1,,3.894590089,11.34489643,21.97945688
-633,COPPER,baseline,Camada,Emissions|OCA|coal_ppl_u|M1,,0.018604799,0,
-634,COPPER,baseline,Camada,Emissions|OCA|coal_ppl|M1,,0.011366944,0.009404097,0
-635,COPPER,baseline,Camada,Emissions|OCA|coal_rc|M1,,0,0,0
-636,COPPER,baseline,Camada,Emissions|OCA|eth_ic_trp|M1,,0,0,0
-637,COPPER,baseline,Camada,Emissions|OCA|eth_i|M1,,0.000257907,0,0
-638,COPPER,baseline,Camada,Emissions|OCA|eth_rc|M1,,0.094763308,0.843249036,0
-639,COPPER,baseline,Camada,Emissions|OCA|flaring_CO2|M1,,0,0,0
-640,COPPER,baseline,Camada,Emissions|OCA|foil_hpl|M1,,,,
-641,COPPER,baseline,Camada,Emissions|OCA|foil_i|M1,,1.82E-06,8.34E-06,9.86E-05
-642,COPPER,baseline,Camada,Emissions|OCA|foil_ppl|M1,,0.089353882,0.000281634,0
-643,COPPER,baseline,Camada,Emissions|OCA|foil_rc|M1,,0,0,0
-644,COPPER,baseline,Camada,Emissions|OCA|foil_trp|M1,,0,0,0
-645,COPPER,baseline,Camada,Emissions|OCA|gas_cc_ccs|M1,,0,0,0
-646,COPPER,baseline,Camada,Emissions|OCA|gas_cc|M1,,0.001197472,0.003035743,0
-647,COPPER,baseline,Camada,Emissions|OCA|gas_ct|M1,,0.000288457,0.002039603,0.006968099
-648,COPPER,baseline,Camada,Emissions|OCA|gas_extr_1|M1,,0.004007759,0.001024863,0
-649,COPPER,baseline,Camada,Emissions|OCA|gas_extr_2|M1,,0.007561923,0.009458152,0.002408164
-650,COPPER,baseline,Camada,Emissions|OCA|gas_extr_3|M1,,0,0,0.002133041
-651,COPPER,baseline,Camada,Emissions|OCA|gas_extr_4|M1,,0,0.00175009,0.004975533
-652,COPPER,baseline,Camada,Emissions|OCA|gas_extr_5|M1,,0,0,0.000324556
-653,COPPER,baseline,Camada,Emissions|OCA|gas_extr_6|M1,,0,0,0.007793909
-654,COPPER,baseline,Camada,Emissions|OCA|gas_hpl|M1,,0,0,0
-655,COPPER,baseline,Camada,Emissions|OCA|gas_i|M1,,0.019325677,0.008287256,0
-656,COPPER,baseline,Camada,Emissions|OCA|gas_ppl|M1,,0,0,0
-657,COPPER,baseline,Camada,Emissions|OCA|gas_rc|M1,,0.184686556,0.334667088,0.806475613
-658,COPPER,baseline,Camada,Emissions|OCA|gas_trp|M1,,0.021630537,0.053225505,0
-659,COPPER,baseline,Camada,Emissions|OCA|h2_coal_ccs|M1,,0,0,0
-660,COPPER,baseline,Camada,Emissions|OCA|h2_coal|M1,,0.001052301,0.007107062,0.030225013
-661,COPPER,baseline,Camada,Emissions|OCA|h2_smr_ccs|M1,,0,0,0
-662,COPPER,baseline,Camada,Emissions|OCA|h2_smr|M1,,0,0,0
-663,COPPER,baseline,Camada,Emissions|OCA|igcc_ccs|M1,,0,0,0
-664,COPPER,baseline,Camada,Emissions|OCA|igcc|M1,,0.001821802,0.003643604,0.037286518
-665,COPPER,baseline,Camada,Emissions|OCA|loil_cc|M1,,0.000884687,0,0
-666,COPPER,baseline,Camada,Emissions|OCA|loil_i|M1,,0,5.11E-05,0.001886651
-667,COPPER,baseline,Camada,Emissions|OCA|loil_ppl|M1,,0.018868983,0,0
-668,COPPER,baseline,Camada,Emissions|OCA|loil_rc|M1,,1.410808222,1.39294991,8.867026833
-669,COPPER,baseline,Camada,Emissions|OCA|loil_trp|M1,,5.848935026,4.14572744,1.660485417
-670,COPPER,baseline,Camada,Emissions|OCA|meth_coal_ccs|M1,,0,1.39E-05,0.000102141
-671,COPPER,baseline,Camada,Emissions|OCA|meth_coal|M1,,0.001031484,0.004325311,0.010330156
-672,COPPER,baseline,Camada,Emissions|OCA|meth_ic_trp|M1,,0,0,0
-673,COPPER,baseline,Camada,Emissions|OCA|meth_i|M1,,0,0.000656059,0
-674,COPPER,baseline,Camada,Emissions|OCA|meth_ng_ccs|M1,,0,0,0
-675,COPPER,baseline,Camada,Emissions|OCA|meth_ng|M1,,0,0.000130933,0
-676,COPPER,baseline,Camada,Emissions|OCA|meth_rc|M1,,0.094763308,1.160306153,4.388489963
-677,COPPER,baseline,Camada,Emissions|OCA|oil_extr_1_ch4|M1,,0,0,0
-678,COPPER,baseline,Camada,Emissions|OCA|oil_extr_1|M1,,0.292821824,0.100318193,0.02569359
-679,COPPER,baseline,Camada,Emissions|OCA|oil_extr_2_ch4|M1,,0,0,0
-680,COPPER,baseline,Camada,Emissions|OCA|oil_extr_2|M1,,0.890923635,1.481269381,0.948299254
-681,COPPER,baseline,Camada,Emissions|OCA|oil_extr_3_ch4|M1,,0.028866275,0.110713961,0.120919552
-682,COPPER,baseline,Camada,Emissions|OCA|oil_extr_3|M1,,0,0,0
-683,COPPER,baseline,Camada,Emissions|OCA|oil_extr_4_ch4|M1,,0,0,0
-684,COPPER,baseline,Camada,Emissions|OCA|oil_extr_4|M1,,0,2.52075031,1.196944863
-685,COPPER,baseline,Camada,Emissions|OCA|oil_extr_5|M1,,0,0,0
-686,COPPER,baseline,Camada,Emissions|OCA|oil_extr_6|M1,,0,0,0.182635704
-687,COPPER,baseline,Camada,Emissions|OCA|oil_extr_7|M1,,0,0,0.258946435
-688,COPPER,baseline,Camada,Emissions|OCA|ref_hil|M1,,0,0,0
-689,COPPER,baseline,Camada,Emissions|OCA|ref_lol|M1,,6.43E-06,0,0
-690,COPPER,baseline,Camada,Emissions|OCA|syn_liq_ccs|M1,,0,0,0
-691,COPPER,baseline,Camada,Emissions|OCA|syn_liq|M1,,0.022296511,0.02464159,0.023973833
-692,COPPER,baseline,Camada,Emissions|SF6|elec_t_d|M1,,0.022910667,0.027320127,0.059627913
-693,COPPER,baseline,Camada,Emissions|SF6|eth_fc_trp|M1,,9.75E-05,0,0.000545769
-694,COPPER,baseline,Camada,Emissions|SF6|eth_ic_trp|M1,,0,0,0
-695,COPPER,baseline,Camada,Emissions|SF6|foil_trp|M1,,0,0,0
-696,COPPER,baseline,Camada,Emissions|SF6|h2_fc_trp|M1,,,,0.001795273
-697,COPPER,baseline,Camada,Emissions|SF6|leak_repairsf6|M1,,0,0,0
-698,COPPER,baseline,Camada,Emissions|SF6|loil_trp|M1,,0.00561889,0.005451681,0.002595151
-699,COPPER,baseline,Camada,Emissions|SF6|meth_fc_trp|M1,,0.000190604,0.001779925,0.002689528
-700,COPPER,baseline,Camada,Emissions|SF6|meth_ic_trp|M1,,0,0,0
-701,COPPER,baseline,Camada,Emissions|SF6|recycling_gas1|M1,,0,0,0
-702,COPPER,baseline,Camada,Emissions|SF6|replacement_so2|M1,,0,0,0
-703,COPPER,baseline,Camada,Emissions|SO2|bio_hpl|M1,,0.001639654,0.006082244,0.031512283
-704,COPPER,baseline,Camada,Emissions|SO2|bio_istig_ccs|M1,,,0,0
-705,COPPER,baseline,Camada,Emissions|SO2|bio_istig|M1,,0.219553703,0.219553703,0
-706,COPPER,baseline,Camada,Emissions|SO2|bio_ppl|M1,,0.008265978,0.002478554,0
-707,COPPER,baseline,Camada,Emissions|SO2|biomass_i|M1,,13.69373599,13.43102694,0
-708,COPPER,baseline,Camada,Emissions|SO2|biomass_nc|M1,,5.739777669,6.177133336,4.284688731
-709,COPPER,baseline,Camada,Emissions|SO2|biomass_rc|M1,,31.70276691,69.77987977,118.236347
-710,COPPER,baseline,Camada,Emissions|SO2|coal_adv_ccs|M1,,0,0,0
-711,COPPER,baseline,Camada,Emissions|SO2|coal_adv|M1,,0.76266851,0.76266851,0
-712,COPPER,baseline,Camada,Emissions|SO2|coal_gas|M1,,0,0,1.433521575
-713,COPPER,baseline,Camada,Emissions|SO2|coal_hpl|M1,,,,
-714,COPPER,baseline,Camada,Emissions|SO2|coal_i|M1,,161.2218946,469.6375368,994.7872249
-715,COPPER,baseline,Camada,Emissions|SO2|coal_ppl_u|M1,,28.45690297,0,
-716,COPPER,baseline,Camada,Emissions|SO2|coal_ppl|M1,,24.47550022,20.93841494,0
-717,COPPER,baseline,Camada,Emissions|SO2|coal_rc|M1,,0,0,0
-718,COPPER,baseline,Camada,Emissions|SO2|coal_t_d-in-06p|M1,,0,0,0
-719,COPPER,baseline,Camada,Emissions|SO2|coal_t_d-in-SO2|M1,,0,0,0
-720,COPPER,baseline,Camada,Emissions|SO2|coal_t_d-rc-06p|M1,,0,0,0
-721,COPPER,baseline,Camada,Emissions|SO2|coal_t_d-rc-SO2|M1,,0,0,0
-722,COPPER,baseline,Camada,Emissions|SO2|coal_trp|M1,,0,0,0
-723,COPPER,baseline,Camada,Emissions|SO2|eth_ic_trp|M1,,0,0,0
-724,COPPER,baseline,Camada,Emissions|SO2|eth_i|M1,,0,0,0
-725,COPPER,baseline,Camada,Emissions|SO2|eth_rc|M1,,0,0,0
-726,COPPER,baseline,Camada,Emissions|SO2|flaring_CO2|M1,,0,0,0
-727,COPPER,baseline,Camada,Emissions|SO2|foil_hpl|M1,,,,
-728,COPPER,baseline,Camada,Emissions|SO2|foil_i|M1,,0.026422373,0.120801488,0.997148596
-729,COPPER,baseline,Camada,Emissions|SO2|foil_ppl|M1,,156.1138946,0.492054575,0
-730,COPPER,baseline,Camada,Emissions|SO2|foil_rc|M1,,0,0,0
-731,COPPER,baseline,Camada,Emissions|SO2|foil_trp|M1,,0,0,0
-732,COPPER,baseline,Camada,Emissions|SO2|gas_cc_ccs|M1,,0,0,0
-733,COPPER,baseline,Camada,Emissions|SO2|gas_cc|M1,,0.306124568,0.776064109,0
-734,COPPER,baseline,Camada,Emissions|SO2|gas_ct|M1,,0.001442286,0.010198012,0.034840494
-735,COPPER,baseline,Camada,Emissions|SO2|gas_extr_1|M1,,0.001163091,0.000297425,0
-736,COPPER,baseline,Camada,Emissions|SO2|gas_extr_2|M1,,0.002194544,0.002744848,0.000698873
-737,COPPER,baseline,Camada,Emissions|SO2|gas_extr_3|M1,,0,0,0.000619029
-738,COPPER,baseline,Camada,Emissions|SO2|gas_extr_4|M1,,0,0.000507893,0.001443949
-739,COPPER,baseline,Camada,Emissions|SO2|gas_extr_5|M1,,0,0,9.42E-05
-740,COPPER,baseline,Camada,Emissions|SO2|gas_extr_6|M1,,0,0,0.002261869
-741,COPPER,baseline,Camada,Emissions|SO2|gas_hpl|M1,,0,0,0
-742,COPPER,baseline,Camada,Emissions|SO2|gas_i|M1,,8.368001067,3.599215832,0
-743,COPPER,baseline,Camada,Emissions|SO2|gas_ppl|M1,,0,0,0
-744,COPPER,baseline,Camada,Emissions|SO2|gas_rc|M1,,6.717149436,11.74996433,28.3148837
-745,COPPER,baseline,Camada,Emissions|SO2|gas_trp|M1,,0.880208215,2.165897472,0
-746,COPPER,baseline,Camada,Emissions|SO2|h2_coal_ccs|M1,,0,0,0
-747,COPPER,baseline,Camada,Emissions|SO2|h2_coal|M1,,3.135807928,21.5630405,101.1078004
-748,COPPER,baseline,Camada,Emissions|SO2|h2_smr_ccs|M1,,0,0,0
-749,COPPER,baseline,Camada,Emissions|SO2|h2_smr|M1,,0,0,0
-750,COPPER,baseline,Camada,Emissions|SO2|hp_gas_i|M1,,0,0.912255465,0
-751,COPPER,baseline,Camada,Emissions|SO2|hp_gas_rc|M1,,0.016712225,0.228800963,7.957493841
-752,COPPER,baseline,Camada,Emissions|SO2|igcc_ccs|M1,,0,0,0
-753,COPPER,baseline,Camada,Emissions|SO2|igcc|M1,,0.470892842,0.941785685,9.637685058
-754,COPPER,baseline,Camada,Emissions|SO2|loil_cc|M1,,1.238561589,0,0
-755,COPPER,baseline,Camada,Emissions|SO2|loil_i|M1,,0,0.740607757,19.07537331
-756,COPPER,baseline,Camada,Emissions|SO2|loil_ppl|M1,,7.804589247,0,0
-757,COPPER,baseline,Camada,Emissions|SO2|loil_rc|M1,,1.644531392,1.650474677,9.471955013
-758,COPPER,baseline,Camada,Emissions|SO2|loil_trp|M1,,18.66467607,12.23438903,4.781462934
-759,COPPER,baseline,Camada,Emissions|SO2|meth_coal_ccs|M1,,0,0.042132411,0.341679585
-760,COPPER,baseline,Camada,Emissions|SO2|meth_coal|M1,,3.073774995,13.12312364,34.55612527
-761,COPPER,baseline,Camada,Emissions|SO2|meth_ic_trp|M1,,0,0,0
-762,COPPER,baseline,Camada,Emissions|SO2|meth_i|M1,,0,0,0
-763,COPPER,baseline,Camada,Emissions|SO2|meth_ng_ccs|M1,,0,0,0
-764,COPPER,baseline,Camada,Emissions|SO2|meth_ng|M1,,0,0.053860908,0
-765,COPPER,baseline,Camada,Emissions|SO2|meth_rc|M1,,0,0,0
-766,COPPER,baseline,Camada,Emissions|SO2|oil_extr_1_ch4|M1,,0,0,0
-767,COPPER,baseline,Camada,Emissions|SO2|oil_extr_1|M1,,0.293834225,0.100665033,0.022316424
-768,COPPER,baseline,Camada,Emissions|SO2|oil_extr_2_ch4|M1,,0,0,0
-769,COPPER,baseline,Camada,Emissions|SO2|oil_extr_2|M1,,0.894003911,1.486390716,0.823654774
-770,COPPER,baseline,Camada,Emissions|SO2|oil_extr_3_ch4|M1,,0.028966077,0.111096743,0.105025882
-771,COPPER,baseline,Camada,Emissions|SO2|oil_extr_3|M1,,0,0,0
-772,COPPER,baseline,Camada,Emissions|SO2|oil_extr_4_ch4|M1,,0,0,0
-773,COPPER,baseline,Camada,Emissions|SO2|oil_extr_4|M1,,0,2.529465543,1.039618397
-774,COPPER,baseline,Camada,Emissions|SO2|oil_extr_5|M1,,0,0,0
-775,COPPER,baseline,Camada,Emissions|SO2|oil_extr_6|M1,,0,0,0.158630062
-776,COPPER,baseline,Camada,Emissions|SO2|oil_extr_7|M1,,0,0,0.224910508
-777,COPPER,baseline,Camada,Emissions|SO2|ref_hil|M1,,0,0.639614154,0.043464586
-778,COPPER,baseline,Camada,Emissions|SO2|ref_lol|M1,,4.103577752,0,0
-779,COPPER,baseline,Camada,Emissions|SO2|sp_liq_I|M1,,0,0,0
-780,COPPER,baseline,Camada,Emissions|SO2|syn_liq_ccs|M1,,0,0,0
-781,COPPER,baseline,Camada,Emissions|SO2|syn_liq|M1,,66.44254875,74.7633285,80.19654439
-782,COPPER,baseline,Camada,Emissions|TCE|CF4_TCE|M1,,0.107249508,0.108333255,0.08031014
-783,COPPER,baseline,Camada,Emissions|TCE|CH4_TCE|M1,,8.403957329,12.61296647,16.03239747
-784,COPPER,baseline,Camada,Emissions|TCE|CH4n_TCE|M1,,0,0,0
-785,COPPER,baseline,Camada,Emissions|TCE|CH4o_TCE|M1,,7.616192499,10.20240615,12.48971118
-786,COPPER,baseline,Camada,Emissions|TCE|CO2_TCE|M1,,117.5521882,167.3291348,395.0304159
-787,COPPER,baseline,Camada,Emissions|TCE|HFC_TCE|M1,,0.595802052,1.240672163,4.183932412
-788,COPPER,baseline,Camada,Emissions|TCE|HFCo_TCE|M1,,0,0,0
-789,COPPER,baseline,Camada,Emissions|TCE|N2O_TCE|M1,,1.503474387,2.053353147,2.172430389
-790,COPPER,baseline,Camada,Emissions|TCE|N2On_TCE|M1,,0,0,0
-791,COPPER,baseline,Camada,Emissions|TCE|N2Oo_TCE|M1,,0,0,0
-792,COPPER,baseline,Camada,Emissions|TCE|SF6_TCE|M1,,0.226083652,0.259074875,0.477152048
-793,COPPER,baseline,Camada,Emissions|VOC|bio_hpl|M1,,0.191681939,0.982027594,5.087913783
-794,COPPER,baseline,Camada,Emissions|VOC|bio_istig_ccs|M1,,,0,0
-795,COPPER,baseline,Camada,Emissions|VOC|bio_istig|M1,,0.021778169,0.021778169,0
-796,COPPER,baseline,Camada,Emissions|VOC|bio_ppl|M1,,0.966325163,0.400182679,0
-797,COPPER,baseline,Camada,Emissions|VOC|biomass_i|M1,,12.92806898,12.68004896,0
-798,COPPER,baseline,Camada,Emissions|VOC|biomass_nc|M1,,122.1902932,131.5008658,91.21387663
-799,COPPER,baseline,Camada,Emissions|VOC|biomass_rc|M1,,1.410363533,3.215809426,5.448928266
-800,COPPER,baseline,Camada,Emissions|VOC|coal_adv_ccs|M1,,0,0,0
-801,COPPER,baseline,Camada,Emissions|VOC|coal_adv|M1,,0.046709228,0.046709228,0
-802,COPPER,baseline,Camada,Emissions|VOC|coal_gas|M1,,0,0,0.065613435
-803,COPPER,baseline,Camada,Emissions|VOC|coal_hpl|M1,,,,
-804,COPPER,baseline,Camada,Emissions|VOC|coal_i|M1,,1.470701761,4.28366182,12.74510006
-805,COPPER,baseline,Camada,Emissions|VOC|coal_ppl_u|M1,,0.580902559,0,
-806,COPPER,baseline,Camada,Emissions|VOC|coal_ppl|M1,,0.0499259,0.042745402,0
-807,COPPER,baseline,Camada,Emissions|VOC|coal_rc|M1,,0,0,0
-808,COPPER,baseline,Camada,Emissions|VOC|eth_ic_trp|M1,,0,0,0
-809,COPPER,baseline,Camada,Emissions|VOC|eth_i|M1,,0.061713923,0,0
-810,COPPER,baseline,Camada,Emissions|VOC|eth_rc|M1,,0.052932826,0.52666191,0
-811,COPPER,baseline,Camada,Emissions|VOC|flaring_CO2|M1,,0,0,0
-812,COPPER,baseline,Camada,Emissions|VOC|foil_hpl|M1,,,,
-813,COPPER,baseline,Camada,Emissions|VOC|foil_i|M1,,0.000436242,0.001994472,0.02401568
-814,COPPER,baseline,Camada,Emissions|VOC|foil_ppl|M1,,0.575283511,0.001813233,0
-815,COPPER,baseline,Camada,Emissions|VOC|foil_rc|M1,,0,0,0
-816,COPPER,baseline,Camada,Emissions|VOC|foil_trp|M1,,0,0,0
-817,COPPER,baseline,Camada,Emissions|VOC|gas_cc_ccs|M1,,0,0,0
-818,COPPER,baseline,Camada,Emissions|VOC|gas_cc|M1,,0.015967649,0.04047999,0
-819,COPPER,baseline,Camada,Emissions|VOC|gas_extr_1|M1,,0.007595124,0.001942223,0
-820,COPPER,baseline,Camada,Emissions|VOC|gas_extr_2|M1,,0.014330637,0.017924191,0.004563724
-821,COPPER,baseline,Camada,Emissions|VOC|gas_extr_3|M1,,0,0,0.004042336
-822,COPPER,baseline,Camada,Emissions|VOC|gas_extr_4|M1,,0,0.003316605,0.009429158
-823,COPPER,baseline,Camada,Emissions|VOC|gas_extr_5|M1,,0,0,0.000615068
-824,COPPER,baseline,Camada,Emissions|VOC|gas_extr_6|M1,,0,0,0.014770275
-825,COPPER,baseline,Camada,Emissions|VOC|gas_hpl|M1,,0,0,0
-826,COPPER,baseline,Camada,Emissions|VOC|gas_i|M1,,0.515282082,0.221023315,0
-827,COPPER,baseline,Camada,Emissions|VOC|gas_ppl|M1,,0,0,0
-828,COPPER,baseline,Camada,Emissions|VOC|gas_rc|M1,,0.298826365,0.541497724,1.304892903
-829,COPPER,baseline,Camada,Emissions|VOC|gas_trp|M1,,7.679156051,18.89582988,0
-830,COPPER,baseline,Camada,Emissions|VOC|h2_coal_ccs|M1,,0,0,0
-831,COPPER,baseline,Camada,Emissions|VOC|h2_coal|M1,,0.103200112,0.708677626,4.627785317
-832,COPPER,baseline,Camada,Emissions|VOC|h2_smr_ccs|M1,,0,0,0
-833,COPPER,baseline,Camada,Emissions|VOC|h2_smr|M1,,0,0,0
-834,COPPER,baseline,Camada,Emissions|VOC|igcc_ccs|M1,,0,0,0
-835,COPPER,baseline,Camada,Emissions|VOC|igcc|M1,,0.046709228,0.093418456,0.955989955
-836,COPPER,baseline,Camada,Emissions|VOC|loil_i|M1,,0,0.012227675,0.459418041
-837,COPPER,baseline,Camada,Emissions|VOC|loil_ppl|M1,,0.171194341,0,0
-838,COPPER,baseline,Camada,Emissions|VOC|loil_rc|M1,,0.788048329,0.869984582,4.580824945
-839,COPPER,baseline,Camada,Emissions|VOC|loil_trp|M1,,115.1580113,90.72766876,41.5840818
-840,COPPER,baseline,Camada,Emissions|VOC|meth_coal_ccs|M1,,0,0.001384698,0.015638949
-841,COPPER,baseline,Camada,Emissions|VOC|meth_coal|M1,,0.101158595,0.43129651,1.581661637
-842,COPPER,baseline,Camada,Emissions|VOC|meth_ic_trp|M1,,0,0,0
-843,COPPER,baseline,Camada,Emissions|VOC|meth_i|M1,,0,0.156986412,0
-844,COPPER,baseline,Camada,Emissions|VOC|meth_ng_ccs|M1,,0,0,0
-845,COPPER,baseline,Camada,Emissions|VOC|meth_ng|M1,,0,0.004332679,0
-846,COPPER,baseline,Camada,Emissions|VOC|meth_rc|M1,,0.052932826,0.724683965,2.267152753
-847,COPPER,baseline,Camada,Emissions|VOC|oil_extr_1_ch4|M1,,0,0,0
-848,COPPER,baseline,Camada,Emissions|VOC|oil_extr_1|M1,,3.708724878,1.270576675,0.389027729
-849,COPPER,baseline,Camada,Emissions|VOC|oil_extr_2_ch4|M1,,0,0,0
-850,COPPER,baseline,Camada,Emissions|VOC|oil_extr_2|M1,,11.28396307,18.76096709,14.35823876
-851,COPPER,baseline,Camada,Emissions|VOC|oil_extr_3_ch4|M1,,0.365604826,1.402243915,1.830848002
-852,COPPER,baseline,Camada,Emissions|VOC|oil_extr_3|M1,,0,0,0
-853,COPPER,baseline,Camada,Emissions|VOC|oil_extr_4_ch4|M1,,0,0,0
-854,COPPER,baseline,Camada,Emissions|VOC|oil_extr_4|M1,,0,31.92647753,18.12299236
-855,COPPER,baseline,Camada,Emissions|VOC|oil_extr_5|M1,,0,0,0
-856,COPPER,baseline,Camada,Emissions|VOC|oil_extr_6|M1,,0,0,2.765294856
-857,COPPER,baseline,Camada,Emissions|VOC|oil_extr_7|M1,,0,0,3.920718827
-858,COPPER,baseline,Camada,Emissions|VOC|ref_hil|M1,,0,0.637374642,0.048590446
-859,COPPER,baseline,Camada,Emissions|VOC|ref_lol|M1,,4.053277129,0,0
-860,COPPER,baseline,Camada,Emissions|VOC|syn_liq_ccs|M1,,0,0,0
-861,COPPER,baseline,Camada,Emissions|VOC|syn_liq|M1,,2.186638547,2.457125569,3.670660315
-862,COPPER,baseline,Camada,fom cost|adipic_thermal,USD / GWa,0,0,0
-863,COPPER,baseline,Camada,fom cost|ammonia_secloop,USD / GWa,,0,0
-864,COPPER,baseline,Camada,fom cost|bio_hpl,USD / GWa,9.393573279,47.05583645,316.4661383
-865,COPPER,baseline,Camada,fom cost|bio_istig,USD / GWa,38.99752391,36.56017867,0
-866,COPPER,baseline,Camada,fom cost|bio_istig_ccs,USD / GWa,,0,0
-867,COPPER,baseline,Camada,fom cost|bio_ppl,USD / GWa,67.77282615,47.00461863,0
-868,COPPER,baseline,Camada,fom cost|bio_ppl_co2scr,USD / GWa,,0,0
-869,COPPER,baseline,Camada,fom cost|biomass_i,USD / GWa,613.1758481,614.2083122,0
-870,COPPER,baseline,Camada,fom cost|biomass_nc,USD / GWa,0,0,0
-871,COPPER,baseline,Camada,fom cost|c_ppl_co2scr,USD / GWa,0,0,0
-872,COPPER,baseline,Camada,fom cost|cement_co2scr,USD / GWa,0,0,0
-873,COPPER,baseline,Camada,fom cost|coal_adv,USD / GWa,88.8683866,85.38335183,0
-874,COPPER,baseline,Camada,fom cost|coal_adv_ccs,USD / GWa,0,0,0
-875,COPPER,baseline,Camada,fom cost|coal_exp,USD / GWa,,,
-876,COPPER,baseline,Camada,fom cost|coal_extr,USD / GWa,47.34313499,93.13111251,275.7556774
-877,COPPER,baseline,Camada,fom cost|coal_extr_ch4,USD / GWa,10.07472016,14.85291428,0
-878,COPPER,baseline,Camada,fom cost|coal_gas,USD / GWa,0,0,41.33244295
-879,COPPER,baseline,Camada,fom cost|coal_hpl,USD / GWa,,,
-880,COPPER,baseline,Camada,fom cost|coal_i,USD / GWa,414.8688159,1176.705275,3690.274355
-881,COPPER,baseline,Camada,fom cost|coal_ppl,USD / GWa,63.32559107,118.7971201,50.23588042
-882,COPPER,baseline,Camada,fom cost|coal_ppl_u,USD / GWa,74.59602199,0.078645072,
-883,COPPER,baseline,Camada,fom cost|elec_i,USD / GWa,0,0,0
-884,COPPER,baseline,Camada,fom cost|elec_t_d,USD / GWa,811.5922874,1125.961819,3323.116641
-885,COPPER,baseline,Camada,fom cost|eth_bio,USD / GWa,0,0,0
-886,COPPER,baseline,Camada,fom cost|eth_bio_ccs,USD / GWa,,0,0
-887,COPPER,baseline,Camada,fom cost|eth_exp,USD / GWa,,0,0
-888,COPPER,baseline,Camada,fom cost|eth_i,USD / GWa,8.409610178,0,0
-889,COPPER,baseline,Camada,fom cost|foil_exp,USD / GWa,,,
-890,COPPER,baseline,Camada,fom cost|foil_hpl,USD / GWa,,,
-891,COPPER,baseline,Camada,fom cost|foil_i,USD / GWa,0.10267887,0.469441562,5.652603268
-892,COPPER,baseline,Camada,fom cost|foil_ppl,USD / GWa,139.691611,32.52361854,2.532415772
-893,COPPER,baseline,Camada,fom cost|g_ppl_co2scr,USD / GWa,0,0,0
-894,COPPER,baseline,Camada,fom cost|gas_bio,USD / GWa,0,0,0
-895,COPPER,baseline,Camada,fom cost|gas_cc,USD / GWa,139.9390707,285.8801041,262.442583
-896,COPPER,baseline,Camada,fom cost|gas_cc_ccs,USD / GWa,0,0,0
-897,COPPER,baseline,Camada,fom cost|gas_ct,USD / GWa,7.965360131,65.21724913,638.8503835
-898,COPPER,baseline,Camada,fom cost|gas_extr_1,USD / GWa,0,0,0
-899,COPPER,baseline,Camada,fom cost|gas_extr_2,USD / GWa,0,0,0
-900,COPPER,baseline,Camada,fom cost|gas_extr_3,USD / GWa,0,0,0
-901,COPPER,baseline,Camada,fom cost|gas_extr_4,USD / GWa,0,0,0
-902,COPPER,baseline,Camada,fom cost|gas_extr_5,USD / GWa,0,0,0
-903,COPPER,baseline,Camada,fom cost|gas_extr_6,USD / GWa,0,0,0
-904,COPPER,baseline,Camada,fom cost|gas_hpl,USD / GWa,0,0,0
-905,COPPER,baseline,Camada,fom cost|gas_i,USD / GWa,140.7271629,60.52908317,0
-906,COPPER,baseline,Camada,fom cost|gas_ppl,USD / GWa,172.63543,130.8134906,0
-907,COPPER,baseline,Camada,fom cost|gas_t_d,USD / GWa,0,0,0
-908,COPPER,baseline,Camada,fom cost|gas_t_d_ch4,USD / GWa,499.4836313,772.6458725,2542.054118
-909,COPPER,baseline,Camada,fom cost|geo_hpl,USD / GWa,0,0,0
-910,COPPER,baseline,Camada,fom cost|geo_ppl,USD / GWa,0,0,0
-911,COPPER,baseline,Camada,fom cost|h2_bio,USD / GWa,25.89853044,24.09165622,0
-912,COPPER,baseline,Camada,fom cost|h2_bio_ccs,USD / GWa,,0,0
-913,COPPER,baseline,Camada,fom cost|h2_coal,USD / GWa,25.41790417,174.6011878,1088.349269
-914,COPPER,baseline,Camada,fom cost|h2_coal_ccs,USD / GWa,0,0,0
-915,COPPER,baseline,Camada,fom cost|h2_elec,USD / GWa,0,0,0
-916,COPPER,baseline,Camada,fom cost|h2_fc_I,USD / GWa,,,0
-917,COPPER,baseline,Camada,fom cost|h2_fc_RC,USD / GWa,,,0
-918,COPPER,baseline,Camada,fom cost|h2_fc_trp,USD / GWa,,,0
-919,COPPER,baseline,Camada,fom cost|h2_i,USD / GWa,,,0
-920,COPPER,baseline,Camada,fom cost|h2_liq,USD / GWa,0,0,196.344811
-921,COPPER,baseline,Camada,fom cost|h2_smr,USD / GWa,0,0,0
-922,COPPER,baseline,Camada,fom cost|h2_smr_ccs,USD / GWa,0,0,0
-923,COPPER,baseline,Camada,fom cost|h2_t_d,USD / GWa,0,0,131.2770646
-924,COPPER,baseline,Camada,fom cost|heat_i,USD / GWa,2.805518645,6.000639853,0
-925,COPPER,baseline,Camada,fom cost|heat_t_d,USD / GWa,12.92086582,75.89016224,880.7483118
-926,COPPER,baseline,Camada,fom cost|hp_el_i,USD / GWa,0,0,0
-927,COPPER,baseline,Camada,fom cost|hp_gas_i,USD / GWa,0,181.0928986,0
-928,COPPER,baseline,Camada,fom cost|hydro_hc,USD / GWa,0,0,0
-929,COPPER,baseline,Camada,fom cost|hydro_lc,USD / GWa,567.5050904,567.5050904,593.900676
-930,COPPER,baseline,Camada,fom cost|igcc,USD / GWa,74.92824752,142.8864255,1462.216288
-931,COPPER,baseline,Camada,fom cost|igcc_ccs,USD / GWa,0,0,0
-932,COPPER,baseline,Camada,fom cost|landfill_compost1,USD / GWa,0,0,0
-933,COPPER,baseline,Camada,fom cost|landfill_direct1,USD / GWa,0,0,0
-934,COPPER,baseline,Camada,fom cost|landfill_ele,USD / GWa,0,0,0
-935,COPPER,baseline,Camada,fom cost|landfill_flaring,USD / GWa,0,0,0
-936,COPPER,baseline,Camada,fom cost|landfill_heatprdn,USD / GWa,0,0,0
-937,COPPER,baseline,Camada,fom cost|landfill_mechbio,USD / GWa,0,0,0
-938,COPPER,baseline,Camada,fom cost|leak_repair,USD / GWa,,0,0
-939,COPPER,baseline,Camada,fom cost|leak_repairsf6,USD / GWa,0,0,0
-940,COPPER,baseline,Camada,fom cost|lh2_exp,USD / GWa,,,0
-941,COPPER,baseline,Camada,fom cost|lh2_t_d,USD / GWa,0,0,543.1243543
-942,COPPER,baseline,Camada,fom cost|lignite_extr,USD / GWa,1181.269605,1970.19879,5213.579635
-943,COPPER,baseline,Camada,fom cost|liq_bio,USD / GWa,84.36809952,79.76620319,105.1215727
-944,COPPER,baseline,Camada,fom cost|liq_bio_ccs,USD / GWa,,0,0
-945,COPPER,baseline,Camada,fom cost|loil_cc,USD / GWa,31.2242414,30.18343335,0
-946,COPPER,baseline,Camada,fom cost|loil_exp,USD / GWa,,,
-947,COPPER,baseline,Camada,fom cost|loil_i,USD / GWa,0,1.666236309,68.29506368
-948,COPPER,baseline,Camada,fom cost|loil_ppl,USD / GWa,48.14130599,0,0
-949,COPPER,baseline,Camada,fom cost|meth_coal,USD / GWa,31.41467126,140.0714849,531.3866348
-950,COPPER,baseline,Camada,fom cost|meth_coal_ccs,USD / GWa,0,0.465213255,5.42931523
-951,COPPER,baseline,Camada,fom cost|meth_exp,USD / GWa,,0,0
-952,COPPER,baseline,Camada,fom cost|meth_i,USD / GWa,0,21.3921665,0
-953,COPPER,baseline,Camada,fom cost|meth_ng,USD / GWa,0,66.12757518,0
-954,COPPER,baseline,Camada,fom cost|meth_ng_ccs,USD / GWa,0,0,0
-955,COPPER,baseline,Camada,fom cost|nitric_catalytic1,USD / GWa,0,0,0
-956,COPPER,baseline,Camada,fom cost|nitric_catalytic2,USD / GWa,0,0,0
-957,COPPER,baseline,Camada,fom cost|nitric_catalytic3,USD / GWa,0,0,0
-958,COPPER,baseline,Camada,fom cost|nitric_catalytic4,USD / GWa,0,0,0
-959,COPPER,baseline,Camada,fom cost|nitric_catalytic5,USD / GWa,0,0,0
-960,COPPER,baseline,Camada,fom cost|nitric_catalytic6,USD / GWa,0,0,0
-961,COPPER,baseline,Camada,fom cost|nitric_catalytic7,USD / GWa,0,0,0
-962,COPPER,baseline,Camada,fom cost|nuc_hc,USD / GWa,0,0,0
-963,COPPER,baseline,Camada,fom cost|nuc_lc,USD / GWa,39.1625,39.4875,21.125
-964,COPPER,baseline,Camada,fom cost|oil_exp,USD / GWa,,,
-965,COPPER,baseline,Camada,fom cost|oil_extr_1,USD / GWa,0,0,0
-966,COPPER,baseline,Camada,fom cost|oil_extr_1_ch4,USD / GWa,0,0,0
-967,COPPER,baseline,Camada,fom cost|oil_extr_2,USD / GWa,0,0,0
-968,COPPER,baseline,Camada,fom cost|oil_extr_2_ch4,USD / GWa,0,0,0
-969,COPPER,baseline,Camada,fom cost|oil_extr_3,USD / GWa,0,0,0
-970,COPPER,baseline,Camada,fom cost|oil_extr_3_ch4,USD / GWa,0,0,0
-971,COPPER,baseline,Camada,fom cost|oil_extr_4,USD / GWa,0,0,0
-972,COPPER,baseline,Camada,fom cost|oil_extr_4_ch4,USD / GWa,0,0,0
-973,COPPER,baseline,Camada,fom cost|oil_extr_5,USD / GWa,0,0,0
-974,COPPER,baseline,Camada,fom cost|oil_extr_6,USD / GWa,0,0,0
-975,COPPER,baseline,Camada,fom cost|oil_extr_7,USD / GWa,0,0,0
-976,COPPER,baseline,Camada,fom cost|po_turbine,USD / GWa,2.444996865,20.12163408,478.9807617
-977,COPPER,baseline,Camada,fom cost|recycling_gas1,USD / GWa,0,0,0
-978,COPPER,baseline,Camada,fom cost|ref_hil,USD / GWa,0,2.376935006,16.92511489
-979,COPPER,baseline,Camada,fom cost|ref_lol,USD / GWa,16.08282526,0,0
-980,COPPER,baseline,Camada,fom cost|refrigerant_recovery,USD / GWa,,0,0
-981,COPPER,baseline,Camada,fom cost|repl_hc,USD / GWa,,0,0
-982,COPPER,baseline,Camada,fom cost|replacement_so2,USD / GWa,0,0,0
-983,COPPER,baseline,Camada,fom cost|solar_i,USD / GWa,65.22401636,382.5399522,980.9590242
-984,COPPER,baseline,Camada,fom cost|solar_pv_ppl,USD / GWa,125.5685218,330.9074367,838.1879762
-985,COPPER,baseline,Camada,fom cost|solar_th_ppl,USD / GWa,0,0,0
-986,COPPER,baseline,Camada,fom cost|stor_ppl,USD / GWa,0,0,0
-987,COPPER,baseline,Camada,fom cost|syn_liq,USD / GWa,936.6314216,1100.685218,1726.510716
-988,COPPER,baseline,Camada,fom cost|syn_liq_ccs,USD / GWa,0,0,0
-989,COPPER,baseline,Camada,fom cost|vertical_stud,USD / GWa,0,0,0
-990,COPPER,baseline,Camada,fom cost|wind_ppf,USD / GWa,0,0,0
-991,COPPER,baseline,Camada,fom cost|wind_ppl,USD / GWa,16.7695,16.7695,8.406346529
-992,COPPER,baseline,Camada,inv cost|adipic_thermal,,0,0,0
-993,COPPER,baseline,Camada,inv cost|ammonia_secloop,,,0,0
-994,COPPER,baseline,Camada,inv cost|bio_hpl,,30.39097237,81.6700217,398.5576359
-995,COPPER,baseline,Camada,inv cost|bio_istig,,179.876079,0,0
-996,COPPER,baseline,Camada,inv cost|bio_istig_ccs,,,0,0
-997,COPPER,baseline,Camada,inv cost|bio_ppl,,285.207859,0,0
-998,COPPER,baseline,Camada,inv cost|bio_ppl_co2scr,,,0,0
-999,COPPER,baseline,Camada,inv cost|biomass_i,,474.8851249,0,0
-1000,COPPER,baseline,Camada,inv cost|biomass_nc,,0,0,0
-1001,COPPER,baseline,Camada,inv cost|c_ppl_co2scr,,0,0,0
-1002,COPPER,baseline,Camada,inv cost|cement_co2scr,,0,0,0
-1003,COPPER,baseline,Camada,inv cost|coal_adv,,409.1430818,0,0
-1004,COPPER,baseline,Camada,inv cost|coal_adv_ccs,,0,0,0
-1005,COPPER,baseline,Camada,inv cost|coal_exp,,,,
-1006,COPPER,baseline,Camada,inv cost|coal_extr,,22.093463,39.50562746,128.766865
-1007,COPPER,baseline,Camada,inv cost|coal_extr_ch4,,5.878533369,0,0
-1008,COPPER,baseline,Camada,inv cost|coal_gas,,0,0,42.50334542
-1009,COPPER,baseline,Camada,inv cost|coal_hpl,,,,
-1010,COPPER,baseline,Camada,inv cost|coal_i,,264.2059301,317.0626457,549.3408889
-1011,COPPER,baseline,Camada,inv cost|coal_ppl,,273.9237328,82.86489898,0
-1012,COPPER,baseline,Camada,inv cost|coal_ppl_u,,342.0365749,0,
-1013,COPPER,baseline,Camada,inv cost|elec_i,,0,0,0
-1014,COPPER,baseline,Camada,inv cost|elec_t_d,,5022.007418,1084.742516,2502.293476
-1015,COPPER,baseline,Camada,inv cost|eth_bio,,0,0,0
-1016,COPPER,baseline,Camada,inv cost|eth_bio_ccs,,,0,0
-1017,COPPER,baseline,Camada,inv cost|eth_exp,,,0,0
-1018,COPPER,baseline,Camada,inv cost|eth_i,,10.39733622,0,0
-1019,COPPER,baseline,Camada,inv cost|foil_exp,,,,
-1020,COPPER,baseline,Camada,inv cost|foil_hpl,,,,
-1021,COPPER,baseline,Camada,inv cost|foil_i,,0.082143096,0.204139625,1.601781895
-1022,COPPER,baseline,Camada,inv cost|foil_ppl,,0,2.139472302,0
-1023,COPPER,baseline,Camada,inv cost|g_ppl_co2scr,,0,0,0
-1024,COPPER,baseline,Camada,inv cost|gas_bio,,0,0,0
-1025,COPPER,baseline,Camada,inv cost|gas_cc,,275.2887739,598.7208558,0
-1026,COPPER,baseline,Camada,inv cost|gas_cc_ccs,,0,0,0
-1027,COPPER,baseline,Camada,inv cost|gas_ct,,54.94590098,275.7851485,2319.968708
-1028,COPPER,baseline,Camada,inv cost|gas_extr_1,,266.249734,68.08532127,0
-1029,COPPER,baseline,Camada,inv cost|gas_extr_2,,622.9332665,779.1401405,198.3788663
-1030,COPPER,baseline,Camada,inv cost|gas_extr_3,,0,0,6.287946732
-1031,COPPER,baseline,Camada,inv cost|gas_extr_4,,0,129.9404599,317.2959604
-1032,COPPER,baseline,Camada,inv cost|gas_extr_5,,0,0,29.35351058
-1033,COPPER,baseline,Camada,inv cost|gas_extr_6,,0,0,747.585399
-1034,COPPER,baseline,Camada,inv cost|gas_hpl,,0,0,0
-1035,COPPER,baseline,Camada,inv cost|gas_i,,176.5486225,0,0
-1036,COPPER,baseline,Camada,inv cost|gas_ppl,,598.0444085,0,0
-1037,COPPER,baseline,Camada,inv cost|gas_t_d,,0,0,0
-1038,COPPER,baseline,Camada,inv cost|gas_t_d_ch4,,1569.805698,554.9704509,648.0723717
-1039,COPPER,baseline,Camada,inv cost|geo_hpl,,0,0,0
-1040,COPPER,baseline,Camada,inv cost|geo_ppl,,0,0,0
-1041,COPPER,baseline,Camada,inv cost|h2_bio,,118.8923235,0,0
-1042,COPPER,baseline,Camada,inv cost|h2_bio_ccs,,,0,0
-1043,COPPER,baseline,Camada,inv cost|h2_coal,,119.1326117,450.560417,1878.66245
-1044,COPPER,baseline,Camada,inv cost|h2_coal_ccs,,0,0,0
-1045,COPPER,baseline,Camada,inv cost|h2_elec,,0,0,0
-1046,COPPER,baseline,Camada,inv cost|h2_fc_I,,,,0
-1047,COPPER,baseline,Camada,inv cost|h2_fc_RC,,,,8.745818448
-1048,COPPER,baseline,Camada,inv cost|h2_fc_trp,,,,1118.942997
-1049,COPPER,baseline,Camada,inv cost|h2_i,,,,0
-1050,COPPER,baseline,Camada,inv cost|h2_liq,,0,0,285.1210029
-1051,COPPER,baseline,Camada,inv cost|h2_smr,,0,0,0
-1052,COPPER,baseline,Camada,inv cost|h2_smr_ccs,,0,0,0
-1053,COPPER,baseline,Camada,inv cost|h2_t_d,,0,0,0
-1054,COPPER,baseline,Camada,inv cost|heat_i,,2.52496678,1.135163604,0
-1055,COPPER,baseline,Camada,inv cost|heat_t_d,,46.98496663,146.1210042,1413.253596
-1056,COPPER,baseline,Camada,inv cost|hp_el_i,,0,0,0
-1057,COPPER,baseline,Camada,inv cost|hp_gas_i,,0,218.4462263,0
-1058,COPPER,baseline,Camada,inv cost|hydro_hc,,0,0,0
-1059,COPPER,baseline,Camada,inv cost|hydro_lc,,2122.489268,0.013936,4.164318
-1060,COPPER,baseline,Camada,inv cost|igcc,,350.5944977,348.1549734,1814.301822
-1061,COPPER,baseline,Camada,inv cost|igcc_ccs,,0,0,0
-1062,COPPER,baseline,Camada,inv cost|landfill_compost1,,0,0,0
-1063,COPPER,baseline,Camada,inv cost|landfill_direct1,,0,0,0
-1064,COPPER,baseline,Camada,inv cost|landfill_ele,,0,0,0
-1065,COPPER,baseline,Camada,inv cost|landfill_flaring,,0,0,0
-1066,COPPER,baseline,Camada,inv cost|landfill_heatprdn,,0,0,0
-1067,COPPER,baseline,Camada,inv cost|landfill_mechbio,,0,0,0
-1068,COPPER,baseline,Camada,inv cost|leak_repair,,,0,0
-1069,COPPER,baseline,Camada,inv cost|leak_repairsf6,,0,0,0
-1070,COPPER,baseline,Camada,inv cost|lh2_exp,,,,0
-1071,COPPER,baseline,Camada,inv cost|lh2_t_d,,0,0,268.1562826
-1072,COPPER,baseline,Camada,inv cost|lignite_extr,,2362.539246,3444.87211,6065.15888
-1073,COPPER,baseline,Camada,inv cost|liq_bio,,391.7747749,0,528.033746
-1074,COPPER,baseline,Camada,inv cost|liq_bio_ccs,,,0,0
-1075,COPPER,baseline,Camada,inv cost|loil_cc,,150.2926819,0,0
-1076,COPPER,baseline,Camada,inv cost|loil_exp,,,,
-1077,COPPER,baseline,Camada,inv cost|loil_i,,0,2.060073981,8.074713895
-1078,COPPER,baseline,Camada,inv cost|loil_ppl,,206.3198828,0,0
-1079,COPPER,baseline,Camada,inv cost|meth_coal,,149.9238104,192.1467145,1041.34574
-1080,COPPER,baseline,Camada,inv cost|meth_coal_ccs,,0,2.251632153,9.7181392
-1081,COPPER,baseline,Camada,inv cost|meth_exp,,,0,0
-1082,COPPER,baseline,Camada,inv cost|meth_i,,0,9.324680507,0
-1083,COPPER,baseline,Camada,inv cost|meth_ng,,0,239.0613743,0
-1084,COPPER,baseline,Camada,inv cost|meth_ng_ccs,,0,0,0
-1085,COPPER,baseline,Camada,inv cost|nitric_catalytic1,,0,0,0
-1086,COPPER,baseline,Camada,inv cost|nitric_catalytic2,,0,0,0
-1087,COPPER,baseline,Camada,inv cost|nitric_catalytic3,,0,0,0
-1088,COPPER,baseline,Camada,inv cost|nitric_catalytic4,,0,0,0
-1089,COPPER,baseline,Camada,inv cost|nitric_catalytic5,,0,0,0
-1090,COPPER,baseline,Camada,inv cost|nitric_catalytic6,,0,0,0
-1091,COPPER,baseline,Camada,inv cost|nitric_catalytic7,,0,0,0
-1092,COPPER,baseline,Camada,inv cost|nuc_hc,,0,0,0
-1093,COPPER,baseline,Camada,inv cost|nuc_lc,,0,0,0
-1094,COPPER,baseline,Camada,inv cost|oil_exp,,,,
-1095,COPPER,baseline,Camada,inv cost|oil_extr_1,,33.85447001,11.59824505,3.551174064
-1096,COPPER,baseline,Camada,inv cost|oil_extr_1_ch4,,0,0,0
-1097,COPPER,baseline,Camada,inv cost|oil_extr_2,,122.6235181,203.8765789,0
-1098,COPPER,baseline,Camada,inv cost|oil_extr_2_ch4,,0,0,0
-1099,COPPER,baseline,Camada,inv cost|oil_extr_3,,0,0,0
-1100,COPPER,baseline,Camada,inv cost|oil_extr_3_ch4,,4.799444449,12.5592656,16.19911296
-1101,COPPER,baseline,Camada,inv cost|oil_extr_4,,0,180.4151292,93.98495124
-1102,COPPER,baseline,Camada,inv cost|oil_extr_4_ch4,,0,0,0
-1103,COPPER,baseline,Camada,inv cost|oil_extr_5,,0,0,0
-1104,COPPER,baseline,Camada,inv cost|oil_extr_6,,0,0,0
-1105,COPPER,baseline,Camada,inv cost|oil_extr_7,,0,0,20.50315801
-1106,COPPER,baseline,Camada,inv cost|po_turbine,,4.88999373,20.07838842,421.8510184
-1107,COPPER,baseline,Camada,inv cost|recycling_gas1,,0,0,0
-1108,COPPER,baseline,Camada,inv cost|ref_hil,,0,0,0
-1109,COPPER,baseline,Camada,inv cost|ref_lol,,28.3057741,0,0
-1110,COPPER,baseline,Camada,inv cost|refrigerant_recovery,,,0,0
-1111,COPPER,baseline,Camada,inv cost|repl_hc,,,0,0
-1112,COPPER,baseline,Camada,inv cost|replacement_so2,,0,0,0
-1113,COPPER,baseline,Camada,inv cost|solar_i,,240.07989,660.971325,1533.577709
-1114,COPPER,baseline,Camada,inv cost|solar_pv_ppl,,1404.934803,625.7951772,2056.114661
-1115,COPPER,baseline,Camada,inv cost|solar_th_ppl,,0,0,0
-1116,COPPER,baseline,Camada,inv cost|stor_ppl,,0,0,0
-1117,COPPER,baseline,Camada,inv cost|syn_liq,,4448.999253,803.8636005,0
-1118,COPPER,baseline,Camada,inv cost|syn_liq_ccs,,0,0,0
-1119,COPPER,baseline,Camada,inv cost|vertical_stud,,0,0,0
-1120,COPPER,baseline,Camada,inv cost|wind_ppf,,0,0,0
-1121,COPPER,baseline,Camada,inv cost|wind_ppl,,0,0,0
-1122,COPPER,baseline,Camada,new capacity|adipic_thermal,,0,0,0
-1123,COPPER,baseline,Camada,new capacity|ammonia_secloop,,,0,0
-1124,COPPER,baseline,Camada,new capacity|bio_hpl,,0.110512627,0.296981897,1.449300494
-1125,COPPER,baseline,Camada,new capacity|bio_istig,,0.162489683,0,0
-1126,COPPER,baseline,Camada,new capacity|bio_istig_ccs,,,0,0
-1127,COPPER,baseline,Camada,new capacity|bio_ppl,,0.241292605,0,0
-1128,COPPER,baseline,Camada,new capacity|bio_ppl_co2scr,,,0,0
-1129,COPPER,baseline,Camada,new capacity|biomass_i,,2.609258928,0,0
-1130,COPPER,baseline,Camada,new capacity|biomass_nc,,0.993075924,1.029522182,0.71411476
-1131,COPPER,baseline,Camada,new capacity|c_ppl_co2scr,,0,0,0
-1132,COPPER,baseline,Camada,new capacity|cement_co2scr,,0,0,0
-1133,COPPER,baseline,Camada,new capacity|coal_adv,,0.348503477,0,0
-1134,COPPER,baseline,Camada,new capacity|coal_adv_ccs,,0,0,0
-1135,COPPER,baseline,Camada,new capacity|coal_exp,,,,
-1136,COPPER,baseline,Camada,new capacity|coal_extr,,0.6312418,0.987640687,2.682643021
-1137,COPPER,baseline,Camada,new capacity|coal_extr_ch4,,0.127794204,0,0
-1138,COPPER,baseline,Camada,new capacity|coal_gas,,0,0,0.057436953
-1139,COPPER,baseline,Camada,new capacity|coal_hpl,,,,
-1140,COPPER,baseline,Camada,new capacity|coal_i,,2.183520083,2.55695682,4.161673401
-1141,COPPER,baseline,Camada,new capacity|coal_ppl,,0.348503477,0.10179963,0
-1142,COPPER,baseline,Camada,new capacity|coal_ppl_u,,0.552563126,0,
-1143,COPPER,baseline,Camada,new capacity|elec_i,,0,0,0
-1144,COPPER,baseline,Camada,new capacity|elec_t_d,,4.483935195,0.968520103,2.234190604
-1145,COPPER,baseline,Camada,new capacity|eth_bio,,0,0,0
-1146,COPPER,baseline,Camada,new capacity|eth_bio_ccs,,,0,0
-1147,COPPER,baseline,Camada,new capacity|eth_exp,,,0,0
-1148,COPPER,baseline,Camada,new capacity|eth_i,,0.152902003,0,0
-1149,COPPER,baseline,Camada,new capacity|foil_exp,,,,
-1150,COPPER,baseline,Camada,new capacity|foil_hpl,,,,
-1151,COPPER,baseline,Camada,new capacity|foil_i,,0.00108083,0.002617175,0.019298577
-1152,COPPER,baseline,Camada,new capacity|foil_ppl,,0,0.002930784,0
-1153,COPPER,baseline,Camada,new capacity|g_ppl_co2scr,,0,0,0
-1154,COPPER,baseline,Camada,new capacity|gas_bio,,0,0,0
-1155,COPPER,baseline,Camada,new capacity|gas_cc,,0.847042381,1.894686253,0
-1156,COPPER,baseline,Camada,new capacity|gas_cc_ccs,,0,0,0
-1157,COPPER,baseline,Camada,new capacity|gas_ct,,0.244204004,1.270899302,10.84097527
-1158,COPPER,baseline,Camada,new capacity|gas_extr_1,,2.802628779,0.716687592,0
-1159,COPPER,baseline,Camada,new capacity|gas_extr_2,,5.288058152,6.614092702,1.684031079
-1160,COPPER,baseline,Camada,new capacity|gas_extr_3,,0,0,0.052399556
-1161,COPPER,baseline,Camada,new capacity|gas_extr_4,,0,1.007290387,2.459658608
-1162,COPPER,baseline,Camada,new capacity|gas_extr_5,,0,0,0.197003427
-1163,COPPER,baseline,Camada,new capacity|gas_extr_6,,0,0,2.009638169
-1164,COPPER,baseline,Camada,new capacity|gas_hpl,,0,0,0
-1165,COPPER,baseline,Camada,new capacity|gas_i,,2.558675688,0,0
-1166,COPPER,baseline,Camada,new capacity|gas_ppl,,1.573801075,0,0
-1167,COPPER,baseline,Camada,new capacity|gas_t_d,,0,0,0
-1168,COPPER,baseline,Camada,new capacity|gas_t_d_ch4,,7.135480448,2.522592959,2.945783508
-1169,COPPER,baseline,Camada,new capacity|geo_hpl,,0,0,0
-1170,COPPER,baseline,Camada,new capacity|geo_ppl,,0,0,0
-1171,COPPER,baseline,Camada,new capacity|h2_bio,,0.120458281,0,0
-1172,COPPER,baseline,Camada,new capacity|h2_bio_ccs,,,0,0
-1173,COPPER,baseline,Camada,new capacity|h2_coal,,0.221025254,0.863142561,3.612812404
-1174,COPPER,baseline,Camada,new capacity|h2_coal_ccs,,0,0,0
-1175,COPPER,baseline,Camada,new capacity|h2_elec,,0,0,0
-1176,COPPER,baseline,Camada,new capacity|h2_fc_I,,,,0
-1177,COPPER,baseline,Camada,new capacity|h2_fc_RC,,,,0.004572977
-1178,COPPER,baseline,Camada,new capacity|h2_fc_trp,,,,0.87760235
-1179,COPPER,baseline,Camada,new capacity|h2_i,,,,0
-1180,COPPER,baseline,Camada,new capacity|h2_liq,,0,0,0.570242006
-1181,COPPER,baseline,Camada,new capacity|h2_smr,,0,0,0
-1182,COPPER,baseline,Camada,new capacity|h2_smr_ccs,,0,0,0
-1183,COPPER,baseline,Camada,new capacity|h2_t_d,,0,0,0
-1184,COPPER,baseline,Camada,new capacity|heat_i,,0.070137966,0.031532322,0
-1185,COPPER,baseline,Camada,new capacity|heat_t_d,,0.117462417,0.36530251,3.533133989
-1186,COPPER,baseline,Camada,new capacity|hp_el_i,,0,0,0
-1187,COPPER,baseline,Camada,new capacity|hp_gas_i,,0,0.484359703,0
-1188,COPPER,baseline,Camada,new capacity|hydro_hc,,0,0,0
-1189,COPPER,baseline,Camada,new capacity|hydro_lc,,1.23328836,8.00E-06,0.002302
-1190,COPPER,baseline,Camada,new capacity|igcc,,0.348503477,0.348503477,1.770050558
-1191,COPPER,baseline,Camada,new capacity|igcc_ccs,,0,0,0
-1192,COPPER,baseline,Camada,new capacity|landfill_compost1,,0,0,0
-1193,COPPER,baseline,Camada,new capacity|landfill_direct1,,0,0,0
-1194,COPPER,baseline,Camada,new capacity|landfill_ele,,0,0,0
-1195,COPPER,baseline,Camada,new capacity|landfill_flaring,,0,0,0
-1196,COPPER,baseline,Camada,new capacity|landfill_heatprdn,,0,0,0
-1197,COPPER,baseline,Camada,new capacity|landfill_mechbio,,0,0,0
-1198,COPPER,baseline,Camada,new capacity|leak_repair,,,0,0
-1199,COPPER,baseline,Camada,new capacity|leak_repairsf6,,0,0,0
-1200,COPPER,baseline,Camada,new capacity|lh2_exp,,,,0
-1201,COPPER,baseline,Camada,new capacity|lh2_t_d,,0,0,4.875568774
-1202,COPPER,baseline,Camada,new capacity|lignite_extr,,18.72994622,25.98197383,41.40181632
-1203,COPPER,baseline,Camada,new capacity|liq_bio,,0.306793089,0,0.404313741
-1204,COPPER,baseline,Camada,new capacity|liq_bio_ccs,,,0,0
-1205,COPPER,baseline,Camada,new capacity|loil_cc,,0.208161609,0,0
-1206,COPPER,baseline,Camada,new capacity|loil_exp,,,,
-1207,COPPER,baseline,Camada,new capacity|loil_i,,0,0.030295206,0.112148804
-1208,COPPER,baseline,Camada,new capacity|loil_ppl,,0.343866471,0,0
-1209,COPPER,baseline,Camada,new capacity|meth_coal,,0.216652905,0.269113046,1.363017985
-1210,COPPER,baseline,Camada,new capacity|meth_coal_ccs,,0,0.003101422,0.012491181
-1211,COPPER,baseline,Camada,new capacity|meth_exp,,,0,0
-1212,COPPER,baseline,Camada,new capacity|meth_i,,0,0.135140297,0
-1213,COPPER,baseline,Camada,new capacity|meth_ng,,0,0.637496998,0
-1214,COPPER,baseline,Camada,new capacity|meth_ng_ccs,,0,0,0
-1215,COPPER,baseline,Camada,new capacity|nitric_catalytic1,,0,0,0
-1216,COPPER,baseline,Camada,new capacity|nitric_catalytic2,,0,0,0
-1217,COPPER,baseline,Camada,new capacity|nitric_catalytic3,,0,0,0
-1218,COPPER,baseline,Camada,new capacity|nitric_catalytic4,,0,0,0
-1219,COPPER,baseline,Camada,new capacity|nitric_catalytic5,,0,0,0
-1220,COPPER,baseline,Camada,new capacity|nitric_catalytic6,,0,0,0
-1221,COPPER,baseline,Camada,new capacity|nitric_catalytic7,,0,0,0
-1222,COPPER,baseline,Camada,new capacity|nuc_hc,,0,0,0
-1223,COPPER,baseline,Camada,new capacity|nuc_lc,,0,0,0
-1224,COPPER,baseline,Camada,new capacity|oil_exp,,1.335196069,4.638954172,3.598050998
-1225,COPPER,baseline,Camada,new capacity|oil_extr_1,,0.322423524,0.110459477,0.033820705
-1226,COPPER,baseline,Camada,new capacity|oil_extr_1_ch4,,0,0,0
-1227,COPPER,baseline,Camada,new capacity|oil_extr_2,,0.980988144,1.631012631,0
-1228,COPPER,baseline,Camada,new capacity|oil_extr_2_ch4,,0,0,0
-1229,COPPER,baseline,Camada,new capacity|oil_extr_3,,0,0,0
-1230,COPPER,baseline,Camada,new capacity|oil_extr_3_ch4,,0.0317844,0.083173944,0.107278894
-1231,COPPER,baseline,Camada,new capacity|oil_extr_4,,0,1.163968576,0.606354524
-1232,COPPER,baseline,Camada,new capacity|oil_extr_4_ch4,,0,0,0
-1233,COPPER,baseline,Camada,new capacity|oil_extr_5,,0,0,0
-1234,COPPER,baseline,Camada,new capacity|oil_extr_6,,0,0,0
-1235,COPPER,baseline,Camada,new capacity|oil_extr_7,,0,0,0.039053634
-1236,COPPER,baseline,Camada,new capacity|po_turbine,,0.032599958,0.133855923,2.812340122
-1237,COPPER,baseline,Camada,new capacity|recycling_gas1,,0,0,0
-1238,COPPER,baseline,Camada,new capacity|ref_hil,,0,0,0
-1239,COPPER,baseline,Camada,new capacity|ref_lol,,1.429584468,0,0
-1240,COPPER,baseline,Camada,new capacity|refrigerant_recovery,,,0,0
-1241,COPPER,baseline,Camada,new capacity|repl_hc,,,0,0
-1242,COPPER,baseline,Camada,new capacity|replacement_so2,,0,0,0
-1243,COPPER,baseline,Camada,new capacity|solar_i,,0.277549006,0.84307567,2.14786794
-1244,COPPER,baseline,Camada,new capacity|solar_pv_ppl,,1.772766025,1.579273895,5.188867424
-1245,COPPER,baseline,Camada,new capacity|solar_th_ppl,,0,0,0
-1246,COPPER,baseline,Camada,new capacity|stor_ppl,,0,0,0
-1247,COPPER,baseline,Camada,new capacity|syn_liq,,4.683157108,0.82026898,0
-1248,COPPER,baseline,Camada,new capacity|syn_liq_ccs,,0,0,0
-1249,COPPER,baseline,Camada,new capacity|vertical_stud,,0,0,0
-1250,COPPER,baseline,Camada,new capacity|wind_ppf,,0,0,0
-1251,COPPER,baseline,Camada,new capacity|wind_ppl,,0,0,0
-1252,COPPER,baseline,Camada,Total Costs|CF4_TCE,USD / GWa,0,0,0
-1253,COPPER,baseline,Camada,Total Costs|CH4_TCE,USD / GWa,0,0,0
-1254,COPPER,baseline,Camada,Total Costs|CH4n_TCE,USD / GWa,0,0,0
-1255,COPPER,baseline,Camada,Total Costs|CH4o_TCE,USD / GWa,0,0,0
-1256,COPPER,baseline,Camada,Total Costs|CO2_TCE,USD / GWa,0,0,0
-1257,COPPER,baseline,Camada,Total Costs|HFC_TCE,USD / GWa,0,0,0
-1258,COPPER,baseline,Camada,Total Costs|HFCo_TCE,USD / GWa,0,0,0
-1259,COPPER,baseline,Camada,Total Costs|LNG_bal,USD / GWa,0,0,0
-1260,COPPER,baseline,Camada,Total Costs|LNG_imp,USD / GWa,0,0,0
-1261,COPPER,baseline,Camada,Total Costs|LNG_regas,USD / GWa,0,0,0
-1262,COPPER,baseline,Camada,Total Costs|N2O_TCE,USD / GWa,0,0,0
-1263,COPPER,baseline,Camada,Total Costs|N2On_TCE,USD / GWa,0,0,0
-1264,COPPER,baseline,Camada,Total Costs|N2Oo_TCE,USD / GWa,0,0,0
-1265,COPPER,baseline,Camada,Total Costs|SF6_TCE,USD / GWa,0,0,0
-1266,COPPER,baseline,Camada,Total Costs|adipic_thermal,USD / GWa,0,0,0
-1267,COPPER,baseline,Camada,Total Costs|ammonia_secloop,USD / GWa,,0,0
-1268,COPPER,baseline,Camada,Total Costs|bco2_tr_dis,USD / GWa,0,0,0
-1269,COPPER,baseline,Camada,Total Costs|bio_extr_a,USD / GWa,5217.462589,7529.788813,8000
-1270,COPPER,baseline,Camada,Total Costs|bio_extr_b,USD / GWa,0,0,0
-1271,COPPER,baseline,Camada,Total Costs|bio_extr_c,USD / GWa,0,0,0
-1272,COPPER,baseline,Camada,Total Costs|bio_extr_d,USD / GWa,0,0,0
-1273,COPPER,baseline,Camada,Total Costs|bio_extr_e,USD / GWa,0,0,0
-1274,COPPER,baseline,Camada,Total Costs|bio_extr_f,USD / GWa,0,0,0
-1275,COPPER,baseline,Camada,Total Costs|bio_extr_g,USD / GWa,0,0,0
-1276,COPPER,baseline,Camada,Total Costs|bio_extr_mpen,USD / GWa,0,0,0
-1277,COPPER,baseline,Camada,Total Costs|bio_hpl,USD / GWa,9.393573279,47.05583645,316.4661383
-1278,COPPER,baseline,Camada,Total Costs|bio_istig,USD / GWa,38.99752391,36.56017867,0
-1279,COPPER,baseline,Camada,Total Costs|bio_istig_ccs,USD / GWa,,0,0
-1280,COPPER,baseline,Camada,Total Costs|bio_ppl,USD / GWa,67.77282615,47.00461863,0
-1281,COPPER,baseline,Camada,Total Costs|bio_ppl_co2scr,USD / GWa,,0,0
-1282,COPPER,baseline,Camada,Total Costs|biomass_i,USD / GWa,613.1758481,614.2083122,0
-1283,COPPER,baseline,Camada,Total Costs|biomass_nc,USD / GWa,358.7360901,386.0708181,267.7930351
-1284,COPPER,baseline,Camada,Total Costs|biomass_rc,USD / GWa,-894.4466365,-2039.452849,-3455.687449
-1285,COPPER,baseline,Camada,Total Costs|biomass_t_d,USD / GWa,401.078561,1362.179763,3175.534139
-1286,COPPER,baseline,Camada,Total Costs|c_ppl_co2scr,USD / GWa,0,0,0
-1287,COPPER,baseline,Camada,Total Costs|cement_CO2,USD / GWa,0,0,0
-1288,COPPER,baseline,Camada,Total Costs|cement_co2scr,USD / GWa,0,0,0
-1289,COPPER,baseline,Camada,Total Costs|co2_tr_dis,USD / GWa,,0.308500804,3.484246231
-1290,COPPER,baseline,Camada,Total Costs|coal_adv,USD / GWa,88.8683866,85.38335183,0
-1291,COPPER,baseline,Camada,Total Costs|coal_adv_ccs,USD / GWa,0,0,0
-1292,COPPER,baseline,Camada,Total Costs|coal_bal,USD / GWa,0,0,0
-1293,COPPER,baseline,Camada,Total Costs|coal_exp,USD / GWa,,,
-1294,COPPER,baseline,Camada,Total Costs|coal_extr,USD / GWa,81.43019128,160.1855117,474.300075
-1295,COPPER,baseline,Camada,Total Costs|coal_extr_ch4,USD / GWa,17.32852978,25.54699613,0
-1296,COPPER,baseline,Camada,Total Costs|coal_gas,USD / GWa,0,0,41.33244295
-1297,COPPER,baseline,Camada,Total Costs|coal_hpl,USD / GWa,,,
-1298,COPPER,baseline,Camada,Total Costs|coal_i,USD / GWa,414.8688159,1176.705275,3690.274355
-1299,COPPER,baseline,Camada,Total Costs|coal_imp,USD / GWa,0,0,0
-1300,COPPER,baseline,Camada,Total Costs|coal_ppl,USD / GWa,63.32559107,118.7971201,50.23588042
-1301,COPPER,baseline,Camada,Total Costs|coal_ppl_u,USD / GWa,74.59602199,0.078645072,
-1302,COPPER,baseline,Camada,Total Costs|coal_rc,USD / GWa,0,0,0
-1303,COPPER,baseline,Camada,Total Costs|coal_t_d,USD / GWa,349.419113,962.4339148,2452.265006
-1304,COPPER,baseline,Camada,Total Costs|coal_t_d-in-06p,USD / GWa,0,0,0
-1305,COPPER,baseline,Camada,Total Costs|coal_t_d-in-SO2,USD / GWa,0,0,0
-1306,COPPER,baseline,Camada,Total Costs|coal_t_d-rc-06p,USD / GWa,0,0,0
-1307,COPPER,baseline,Camada,Total Costs|coal_t_d-rc-SO2,USD / GWa,0,0,0
-1308,COPPER,baseline,Camada,Total Costs|coal_trp,USD / GWa,0,0,0
-1309,COPPER,baseline,Camada,Total Costs|dom_total,USD / GWa,0,0,0
-1310,COPPER,baseline,Camada,Total Costs|elec_exp,USD / GWa,,,
-1311,COPPER,baseline,Camada,Total Costs|elec_i,USD / GWa,0,0,0
-1312,COPPER,baseline,Camada,Total Costs|elec_imp,USD / GWa,0,0,0
-1313,COPPER,baseline,Camada,Total Costs|elec_t_d,USD / GWa,1122.329013,1557.06213,4595.448079
-1314,COPPER,baseline,Camada,Total Costs|elec_trp,USD / GWa,0,0,0
-1315,COPPER,baseline,Camada,Total Costs|eth_bal,USD / GWa,0,0,0
-1316,COPPER,baseline,Camada,Total Costs|eth_bio,USD / GWa,0,0,0
-1317,COPPER,baseline,Camada,Total Costs|eth_bio_ccs,USD / GWa,,0,0
-1318,COPPER,baseline,Camada,Total Costs|eth_exp,USD / GWa,,0,0
-1319,COPPER,baseline,Camada,Total Costs|eth_fc_trp,USD / GWa,0,0,0
-1320,COPPER,baseline,Camada,Total Costs|eth_i,USD / GWa,8.409610178,0,0
-1321,COPPER,baseline,Camada,Total Costs|eth_ic_trp,USD / GWa,0,0,0
-1322,COPPER,baseline,Camada,Total Costs|eth_imp,USD / GWa,,0,0
-1323,COPPER,baseline,Camada,Total Costs|eth_rc,USD / GWa,0,0,0
-1324,COPPER,baseline,Camada,Total Costs|eth_t_d,USD / GWa,0,0,0
-1325,COPPER,baseline,Camada,Total Costs|ethanol_fs,USD / GWa,0,0,0
-1326,COPPER,baseline,Camada,Total Costs|exp_total,USD / GWa,0,0,0
-1327,COPPER,baseline,Camada,Total Costs|flaring_CO2,USD / GWa,0,0,0
-1328,COPPER,baseline,Camada,Total Costs|foil_exp,USD / GWa,,,
-1329,COPPER,baseline,Camada,Total Costs|foil_hpl,USD / GWa,,,
-1330,COPPER,baseline,Camada,Total Costs|foil_i,USD / GWa,0.10267887,0.469441562,5.652603268
-1331,COPPER,baseline,Camada,Total Costs|foil_imp,USD / GWa,0,0,0
-1332,COPPER,baseline,Camada,Total Costs|foil_ppl,USD / GWa,140.7889201,32.52707715,2.532415772
-1333,COPPER,baseline,Camada,Total Costs|foil_rc,USD / GWa,0,0,0
-1334,COPPER,baseline,Camada,Total Costs|foil_t_d,USD / GWa,0,0,0
-1335,COPPER,baseline,Camada,Total Costs|foil_trp,USD / GWa,0,0,0
-1336,COPPER,baseline,Camada,Total Costs|g_ppl_co2scr,USD / GWa,0,0,0
-1337,COPPER,baseline,Camada,Total Costs|gas_bal,USD / GWa,0,0,0
-1338,COPPER,baseline,Camada,Total Costs|gas_bio,USD / GWa,0,0,0
-1339,COPPER,baseline,Camada,Total Costs|gas_cc,USD / GWa,139.9390707,285.8801041,262.442583
-1340,COPPER,baseline,Camada,Total Costs|gas_cc_ccs,USD / GWa,0,0,0
-1341,COPPER,baseline,Camada,Total Costs|gas_ct,USD / GWa,7.965360131,65.21724913,638.8503835
-1342,COPPER,baseline,Camada,Total Costs|gas_extr_1,USD / GWa,280.2628779,71.66875923,0
-1343,COPPER,baseline,Camada,Total Costs|gas_extr_2,USD / GWa,1322.014538,1653.523176,421.0077698
-1344,COPPER,baseline,Camada,Total Costs|gas_extr_3,USD / GWa,0,0,596.6547899
-1345,COPPER,baseline,Camada,Total Costs|gas_extr_4,USD / GWa,0,611.9196561,1739.697023
-1346,COPPER,baseline,Camada,Total Costs|gas_extr_5,USD / GWa,0,0,136.1774838
-1347,COPPER,baseline,Camada,Total Costs|gas_extr_6,USD / GWa,0,0,3542.685886
-1348,COPPER,baseline,Camada,Total Costs|gas_extr_mpen,USD / GWa,0,0,0
-1349,COPPER,baseline,Camada,Total Costs|gas_fs,USD / GWa,0,0,0
-1350,COPPER,baseline,Camada,Total Costs|gas_hpl,USD / GWa,0,0,0
-1351,COPPER,baseline,Camada,Total Costs|gas_i,USD / GWa,140.7271629,60.52908317,0
-1352,COPPER,baseline,Camada,Total Costs|gas_imp,USD / GWa,0,0,0
-1353,COPPER,baseline,Camada,Total Costs|gas_ppl,USD / GWa,172.63543,130.8134906,0
-1354,COPPER,baseline,Camada,Total Costs|gas_rc,USD / GWa,0,0,0
-1355,COPPER,baseline,Camada,Total Costs|gas_t_d,USD / GWa,0,0,0
-1356,COPPER,baseline,Camada,Total Costs|gas_t_d_ch4,USD / GWa,571.908759,874.0556415,2826.764178
-1357,COPPER,baseline,Camada,Total Costs|gas_trp,USD / GWa,0,0,0
-1358,COPPER,baseline,Camada,Total Costs|geo_hpl,USD / GWa,0,0,0
-1359,COPPER,baseline,Camada,Total Costs|geo_ppl,USD / GWa,0,0,0
-1360,COPPER,baseline,Camada,Total Costs|h2_bio,USD / GWa,25.89853044,24.09165622,0
-1361,COPPER,baseline,Camada,Total Costs|h2_bio_ccs,USD / GWa,,0,0
-1362,COPPER,baseline,Camada,Total Costs|h2_coal,USD / GWa,25.41790417,174.6011878,1088.349269
-1363,COPPER,baseline,Camada,Total Costs|h2_coal_ccs,USD / GWa,0,0,0
-1364,COPPER,baseline,Camada,Total Costs|h2_elec,USD / GWa,0,0,0
-1365,COPPER,baseline,Camada,Total Costs|h2_fc_I,USD / GWa,,,0
-1366,COPPER,baseline,Camada,Total Costs|h2_fc_RC,USD / GWa,,,0
-1367,COPPER,baseline,Camada,Total Costs|h2_fc_trp,USD / GWa,,,0
-1368,COPPER,baseline,Camada,Total Costs|h2_i,USD / GWa,,,0
-1369,COPPER,baseline,Camada,Total Costs|h2_liq,USD / GWa,0,0,219.2132065
-1370,COPPER,baseline,Camada,Total Costs|h2_mix,USD / GWa,7.683379328,38.42418963,191.7865206
-1371,COPPER,baseline,Camada,Total Costs|h2_rc,USD / GWa,,,0
-1372,COPPER,baseline,Camada,Total Costs|h2_smr,USD / GWa,0,0,0
-1373,COPPER,baseline,Camada,Total Costs|h2_smr_ccs,USD / GWa,0,0,0
-1374,COPPER,baseline,Camada,Total Costs|h2_t_d,USD / GWa,0,0,149.6558537
-1375,COPPER,baseline,Camada,Total Costs|heat_i,USD / GWa,2.805518645,6.000639853,0
-1376,COPPER,baseline,Camada,Total Costs|heat_rc,USD / GWa,0,0,0
-1377,COPPER,baseline,Camada,Total Costs|heat_t_d,USD / GWa,12.92086582,75.89016224,880.7483118
-1378,COPPER,baseline,Camada,Total Costs|hp_el_i,USD / GWa,0,0,0
-1379,COPPER,baseline,Camada,Total Costs|hp_el_rc,USD / GWa,0,0,0
-1380,COPPER,baseline,Camada,Total Costs|hp_gas_i,USD / GWa,0,181.0928986,0
-1381,COPPER,baseline,Camada,Total Costs|hp_gas_rc,USD / GWa,0,0,0
-1382,COPPER,baseline,Camada,Total Costs|hydro_hc,USD / GWa,0,0,0
-1383,COPPER,baseline,Camada,Total Costs|hydro_lc,USD / GWa,567.5050904,567.5050904,593.900676
-1384,COPPER,baseline,Camada,Total Costs|igcc,USD / GWa,74.92824752,142.8864255,1462.216288
-1385,COPPER,baseline,Camada,Total Costs|igcc_ccs,USD / GWa,0,0,0
-1386,COPPER,baseline,Camada,Total Costs|imp_total,USD / GWa,0,0,0
-1387,COPPER,baseline,Camada,Total Costs|landfill_compost1,USD / GWa,0,0,0
-1388,COPPER,baseline,Camada,Total Costs|landfill_direct1,USD / GWa,0,0,0
-1389,COPPER,baseline,Camada,Total Costs|landfill_ele,USD / GWa,0,0,0
-1390,COPPER,baseline,Camada,Total Costs|landfill_flaring,USD / GWa,0,0,0
-1391,COPPER,baseline,Camada,Total Costs|landfill_heatprdn,USD / GWa,0,0,0
-1392,COPPER,baseline,Camada,Total Costs|landfill_mechbio,USD / GWa,0,0,0
-1393,COPPER,baseline,Camada,Total Costs|leak_repair,USD / GWa,,0,0
-1394,COPPER,baseline,Camada,Total Costs|leak_repairsf6,USD / GWa,0,0,0
-1395,COPPER,baseline,Camada,Total Costs|lh2_bal,USD / GWa,0,0,0
-1396,COPPER,baseline,Camada,Total Costs|lh2_exp,USD / GWa,,,0
-1397,COPPER,baseline,Camada,Total Costs|lh2_imp,USD / GWa,,,0
-1398,COPPER,baseline,Camada,Total Costs|lh2_regas,USD / GWa,,,0
-1399,COPPER,baseline,Camada,Total Costs|lh2_t_d,USD / GWa,0,0,567.8118253
-1400,COPPER,baseline,Camada,Total Costs|lignite_extr,USD / GWa,2067.220406,3447.858918,9123.758963
-1401,COPPER,baseline,Camada,Total Costs|liq_bio,USD / GWa,84.36809952,79.76620319,105.1215727
-1402,COPPER,baseline,Camada,Total Costs|liq_bio_ccs,USD / GWa,,0,0
-1403,COPPER,baseline,Camada,Total Costs|loil_cc,USD / GWa,31.2242414,30.18343335,0
-1404,COPPER,baseline,Camada,Total Costs|loil_exp,USD / GWa,,,
-1405,COPPER,baseline,Camada,Total Costs|loil_fs,USD / GWa,0,0,0
-1406,COPPER,baseline,Camada,Total Costs|loil_i,USD / GWa,0,1.666236309,68.29506368
-1407,COPPER,baseline,Camada,Total Costs|loil_imp,USD / GWa,0,0,0
-1408,COPPER,baseline,Camada,Total Costs|loil_ppl,USD / GWa,48.14130599,0,0
-1409,COPPER,baseline,Camada,Total Costs|loil_rc,USD / GWa,0,0,0
-1410,COPPER,baseline,Camada,Total Costs|loil_t_d,USD / GWa,0,0,0
-1411,COPPER,baseline,Camada,Total Costs|loil_trp,USD / GWa,0,0,0
-1412,COPPER,baseline,Camada,Total Costs|meth_bal,USD / GWa,0,0,0
-1413,COPPER,baseline,Camada,Total Costs|meth_coal,USD / GWa,31.41467126,140.0714849,531.3866348
-1414,COPPER,baseline,Camada,Total Costs|meth_coal_ccs,USD / GWa,0,0.465213255,5.42931523
-1415,COPPER,baseline,Camada,Total Costs|meth_exp,USD / GWa,,0,0
-1416,COPPER,baseline,Camada,Total Costs|meth_fc_trp,USD / GWa,0,0,0
-1417,COPPER,baseline,Camada,Total Costs|meth_i,USD / GWa,0,21.3921665,0
-1418,COPPER,baseline,Camada,Total Costs|meth_ic_trp,USD / GWa,0,0,0
-1419,COPPER,baseline,Camada,Total Costs|meth_imp,USD / GWa,,0,0
-1420,COPPER,baseline,Camada,Total Costs|meth_ng,USD / GWa,0,66.12757518,0
-1421,COPPER,baseline,Camada,Total Costs|meth_ng_ccs,USD / GWa,0,0,0
-1422,COPPER,baseline,Camada,Total Costs|meth_rc,USD / GWa,0,0,0
-1423,COPPER,baseline,Camada,Total Costs|meth_t_d,USD / GWa,0,0,0
-1424,COPPER,baseline,Camada,Total Costs|methanol_fs,USD / GWa,0,0,0
-1425,COPPER,baseline,Camada,Total Costs|nitric_catalytic1,USD / GWa,0,0,0
-1426,COPPER,baseline,Camada,Total Costs|nitric_catalytic2,USD / GWa,0,0,0
-1427,COPPER,baseline,Camada,Total Costs|nitric_catalytic3,USD / GWa,0,0,0
-1428,COPPER,baseline,Camada,Total Costs|nitric_catalytic4,USD / GWa,0,0,0
-1429,COPPER,baseline,Camada,Total Costs|nitric_catalytic5,USD / GWa,0,0,0
-1430,COPPER,baseline,Camada,Total Costs|nitric_catalytic6,USD / GWa,0,0,0
-1431,COPPER,baseline,Camada,Total Costs|nitric_catalytic7,USD / GWa,0,0,0
-1432,COPPER,baseline,Camada,Total Costs|nuc_hc,USD / GWa,0,0,0
-1433,COPPER,baseline,Camada,Total Costs|nuc_lc,USD / GWa,40.85249994,41.17749994,21.96999997
-1434,COPPER,baseline,Camada,Total Costs|oil_bal,USD / GWa,0,0,0
-1435,COPPER,baseline,Camada,Total Costs|oil_exp,USD / GWa,,,
-1436,COPPER,baseline,Camada,Total Costs|oil_extr_1,USD / GWa,32.24235239,11.04594766,3.382070537
-1437,COPPER,baseline,Camada,Total Costs|oil_extr_1_ch4,USD / GWa,0,0,0
-1438,COPPER,baseline,Camada,Total Costs|oil_extr_2,USD / GWa,245.2470361,407.7531577,312.0637208
-1439,COPPER,baseline,Camada,Total Costs|oil_extr_2_ch4,USD / GWa,0,0,0
-1440,COPPER,baseline,Camada,Total Costs|oil_extr_3,USD / GWa,0,0,0
-1441,COPPER,baseline,Camada,Total Costs|oil_extr_3_ch4,USD / GWa,14.30298015,54.85777397,71.62537472
-1442,COPPER,baseline,Camada,Total Costs|oil_extr_4,USD / GWa,0,1387.78795,787.7746736
-1443,COPPER,baseline,Camada,Total Costs|oil_extr_4_ch4,USD / GWa,0,0,0
-1444,COPPER,baseline,Camada,Total Costs|oil_extr_5,USD / GWa,0,0,0
-1445,COPPER,baseline,Camada,Total Costs|oil_extr_6,USD / GWa,0,0,180.3037718
-1446,COPPER,baseline,Camada,Total Costs|oil_extr_7,USD / GWa,0,0,306.7681804
-1447,COPPER,baseline,Camada,Total Costs|oil_extr_mpen,USD / GWa,0,0,0
-1448,COPPER,baseline,Camada,Total Costs|oil_imp,USD / GWa,0,0,0
-1449,COPPER,baseline,Camada,Total Costs|po_turbine,USD / GWa,2.444996865,20.12163408,478.9807617
-1450,COPPER,baseline,Camada,Total Costs|recycling_gas1,USD / GWa,0,0,0
-1451,COPPER,baseline,Camada,Total Costs|ref_hil,USD / GWa,0,2.376935006,16.92511489
-1452,COPPER,baseline,Camada,Total Costs|ref_lol,USD / GWa,16.08282526,0,0
-1453,COPPER,baseline,Camada,Total Costs|refrigerant_recovery,USD / GWa,,0,0
-1454,COPPER,baseline,Camada,Total Costs|repl_hc,USD / GWa,,0,0
-1455,COPPER,baseline,Camada,Total Costs|replacement_so2,USD / GWa,0,0,0
-1456,COPPER,baseline,Camada,Total Costs|solar_curtailment1,USD / GWa,0,0,0
-1457,COPPER,baseline,Camada,Total Costs|solar_curtailment2,USD / GWa,0,0,0
-1458,COPPER,baseline,Camada,Total Costs|solar_curtailment3,USD / GWa,0,0,0
-1459,COPPER,baseline,Camada,Total Costs|solar_i,USD / GWa,65.22401636,382.5399522,980.9590242
-1460,COPPER,baseline,Camada,Total Costs|solar_pv_ppl,USD / GWa,125.5685218,330.9074367,838.1879762
-1461,COPPER,baseline,Camada,Total Costs|solar_rc,USD / GWa,0,0,0
-1462,COPPER,baseline,Camada,Total Costs|solar_th_ppl,USD / GWa,0,0,0
-1463,COPPER,baseline,Camada,Total Costs|sp_coal_I,USD / GWa,0,0,0
-1464,COPPER,baseline,Camada,Total Costs|sp_el_I,USD / GWa,0,0,0
-1465,COPPER,baseline,Camada,Total Costs|sp_el_RC,USD / GWa,0,0,0
-1466,COPPER,baseline,Camada,Total Costs|sp_eth_I,USD / GWa,0,0,0
-1467,COPPER,baseline,Camada,Total Costs|sp_liq_I,USD / GWa,0,0,0
-1468,COPPER,baseline,Camada,Total Costs|sp_meth_I,USD / GWa,0,0,0
-1469,COPPER,baseline,Camada,Total Costs|stor_ppl,USD / GWa,0,0,0
-1470,COPPER,baseline,Camada,Total Costs|syn_liq,USD / GWa,936.6314216,1100.685218,1726.510716
-1471,COPPER,baseline,Camada,Total Costs|syn_liq_ccs,USD / GWa,0,0,0
-1472,COPPER,baseline,Camada,Total Costs|useful_feedstock,USD / GWa,0,0,0
-1473,COPPER,baseline,Camada,Total Costs|useful_industry_sp,USD / GWa,0,0,0
-1474,COPPER,baseline,Camada,Total Costs|useful_industry_th,USD / GWa,0,0,0
-1475,COPPER,baseline,Camada,Total Costs|useful_res_comm_sp,USD / GWa,0,0,0
-1476,COPPER,baseline,Camada,Total Costs|useful_res_comm_th,USD / GWa,0,0,0
-1477,COPPER,baseline,Camada,Total Costs|useful_transport,USD / GWa,0,0,0
-1478,COPPER,baseline,Camada,Total Costs|vertical_stud,USD / GWa,0,0,0
-1479,COPPER,baseline,Camada,Total Costs|wind_curtailment1,USD / GWa,0,0,0
-1480,COPPER,baseline,Camada,Total Costs|wind_curtailment2,USD / GWa,0,0,0
-1481,COPPER,baseline,Camada,Total Costs|wind_curtailment3,USD / GWa,0,0,0
-1482,COPPER,baseline,Camada,Total Costs|wind_ppf,USD / GWa,0,0,0
-1483,COPPER,baseline,Camada,Total Costs|wind_ppl,USD / GWa,16.7695,16.7695,8.406346529
-1484,COPPER,baseline,Camada,vom cost|CF4_TCE,,0,0,0
-1485,COPPER,baseline,Camada,vom cost|CH4_TCE,,0,0,0
-1486,COPPER,baseline,Camada,vom cost|CH4n_TCE,,0,0,0
-1487,COPPER,baseline,Camada,vom cost|CH4o_TCE,,0,0,0
-1488,COPPER,baseline,Camada,vom cost|CO2_TCE,,0,0,0
-1489,COPPER,baseline,Camada,vom cost|HFC_TCE,,0,0,0
-1490,COPPER,baseline,Camada,vom cost|HFCo_TCE,,0,0,0
-1491,COPPER,baseline,Camada,vom cost|LNG_bal,,0,0,0
-1492,COPPER,baseline,Camada,vom cost|LNG_imp,,0,0,0
-1493,COPPER,baseline,Camada,vom cost|LNG_regas,,0,0,0
-1494,COPPER,baseline,Camada,vom cost|N2O_TCE,,0,0,0
-1495,COPPER,baseline,Camada,vom cost|N2On_TCE,,0,0,0
-1496,COPPER,baseline,Camada,vom cost|N2Oo_TCE,,0,0,0
-1497,COPPER,baseline,Camada,vom cost|SF6_TCE,,0,0,0
-1498,COPPER,baseline,Camada,vom cost|adipic_thermal,,0,0,0
-1499,COPPER,baseline,Camada,vom cost|ammonia_secloop,,,0,0
-1500,COPPER,baseline,Camada,vom cost|bco2_tr_dis,,0,0,0
-1501,COPPER,baseline,Camada,vom cost|bio_extr_a,,5217.462589,7529.788813,8000
-1502,COPPER,baseline,Camada,vom cost|bio_extr_b,,0,0,0
-1503,COPPER,baseline,Camada,vom cost|bio_extr_c,,0,0,0
-1504,COPPER,baseline,Camada,vom cost|bio_extr_d,,0,0,0
-1505,COPPER,baseline,Camada,vom cost|bio_extr_e,,0,0,0
-1506,COPPER,baseline,Camada,vom cost|bio_extr_f,,0,0,0
-1507,COPPER,baseline,Camada,vom cost|bio_extr_g,,0,0,0
-1508,COPPER,baseline,Camada,vom cost|bio_extr_mpen,,0,0,0
-1509,COPPER,baseline,Camada,vom cost|bio_hpl,,0,0,0
-1510,COPPER,baseline,Camada,vom cost|bio_istig,,0,0,0
-1511,COPPER,baseline,Camada,vom cost|bio_istig_ccs,,,0,0
-1512,COPPER,baseline,Camada,vom cost|bio_ppl,,0,0,0
-1513,COPPER,baseline,Camada,vom cost|bio_ppl_co2scr,,,0,0
-1514,COPPER,baseline,Camada,vom cost|biomass_i,,0,0,0
-1515,COPPER,baseline,Camada,vom cost|biomass_nc,,358.7360901,386.0708181,267.7930351
-1516,COPPER,baseline,Camada,vom cost|biomass_rc,,-894.4466365,-2039.452849,-3455.687449
-1517,COPPER,baseline,Camada,vom cost|biomass_t_d,,401.078561,1362.179763,3175.534139
-1518,COPPER,baseline,Camada,vom cost|c_ppl_co2scr,,0,0,0
-1519,COPPER,baseline,Camada,vom cost|cement_CO2,,0,0,0
-1520,COPPER,baseline,Camada,vom cost|cement_co2scr,,0,0,0
-1521,COPPER,baseline,Camada,vom cost|co2_tr_dis,,,0.308500804,3.484246231
-1522,COPPER,baseline,Camada,vom cost|coal_adv,,0,0,0
-1523,COPPER,baseline,Camada,vom cost|coal_adv_ccs,,0,0,0
-1524,COPPER,baseline,Camada,vom cost|coal_bal,,0,0,0
-1525,COPPER,baseline,Camada,vom cost|coal_exp,,,,
-1526,COPPER,baseline,Camada,vom cost|coal_extr,,34.08705629,67.05439923,198.5443976
-1527,COPPER,baseline,Camada,vom cost|coal_extr_ch4,,7.253809619,10.69408185,0
-1528,COPPER,baseline,Camada,vom cost|coal_gas,,0,0,0
-1529,COPPER,baseline,Camada,vom cost|coal_hpl,,,,
-1530,COPPER,baseline,Camada,vom cost|coal_i,,0,0,0
-1531,COPPER,baseline,Camada,vom cost|coal_imp,,0,0,0
-1532,COPPER,baseline,Camada,vom cost|coal_ppl,,0,0,0
-1533,COPPER,baseline,Camada,vom cost|coal_ppl_u,,0,0,
-1534,COPPER,baseline,Camada,vom cost|coal_rc,,0,0,0
-1535,COPPER,baseline,Camada,vom cost|coal_t_d,,349.419113,962.4339148,2452.265006
-1536,COPPER,baseline,Camada,vom cost|coal_t_d-in-06p,,0,0,0
-1537,COPPER,baseline,Camada,vom cost|coal_t_d-in-SO2,,0,0,0
-1538,COPPER,baseline,Camada,vom cost|coal_t_d-rc-06p,,0,0,0
-1539,COPPER,baseline,Camada,vom cost|coal_t_d-rc-SO2,,0,0,0
-1540,COPPER,baseline,Camada,vom cost|coal_trp,,0,0,0
-1541,COPPER,baseline,Camada,vom cost|dom_total,,0,0,0
-1542,COPPER,baseline,Camada,vom cost|elec_exp,,,,
-1543,COPPER,baseline,Camada,vom cost|elec_i,,0,0,0
-1544,COPPER,baseline,Camada,vom cost|elec_imp,,0,0,0
-1545,COPPER,baseline,Camada,vom cost|elec_t_d,,310.7367251,431.1003118,1272.331438
-1546,COPPER,baseline,Camada,vom cost|elec_trp,,0,0,0
-1547,COPPER,baseline,Camada,vom cost|eth_bal,,0,0,0
-1548,COPPER,baseline,Camada,vom cost|eth_bio,,0,0,0
-1549,COPPER,baseline,Camada,vom cost|eth_bio_ccs,,,0,0
-1550,COPPER,baseline,Camada,vom cost|eth_exp,,,0,0
-1551,COPPER,baseline,Camada,vom cost|eth_fc_trp,,0,0,0
-1552,COPPER,baseline,Camada,vom cost|eth_i,,0,0,0
-1553,COPPER,baseline,Camada,vom cost|eth_ic_trp,,0,0,0
-1554,COPPER,baseline,Camada,vom cost|eth_imp,,,0,0
-1555,COPPER,baseline,Camada,vom cost|eth_rc,,0,0,0
-1556,COPPER,baseline,Camada,vom cost|eth_t_d,,0,0,0
-1557,COPPER,baseline,Camada,vom cost|ethanol_fs,,0,0,0
-1558,COPPER,baseline,Camada,vom cost|exp_total,,0,0,0
-1559,COPPER,baseline,Camada,vom cost|flaring_CO2,,0,0,0
-1560,COPPER,baseline,Camada,vom cost|foil_exp,,,,
-1561,COPPER,baseline,Camada,vom cost|foil_hpl,,,,
-1562,COPPER,baseline,Camada,vom cost|foil_i,,0,0,0
-1563,COPPER,baseline,Camada,vom cost|foil_imp,,0,0,0
-1564,COPPER,baseline,Camada,vom cost|foil_ppl,,1.097309105,0.003458603,0
-1565,COPPER,baseline,Camada,vom cost|foil_rc,,0,0,0
-1566,COPPER,baseline,Camada,vom cost|foil_t_d,,0,0,0
-1567,COPPER,baseline,Camada,vom cost|foil_trp,,0,0,0
-1568,COPPER,baseline,Camada,vom cost|g_ppl_co2scr,,0,0,0
-1569,COPPER,baseline,Camada,vom cost|gas_bal,,0,0,0
-1570,COPPER,baseline,Camada,vom cost|gas_bio,,0,0,0
-1571,COPPER,baseline,Camada,vom cost|gas_cc,,0,0,0
-1572,COPPER,baseline,Camada,vom cost|gas_cc_ccs,,0,0,0
-1573,COPPER,baseline,Camada,vom cost|gas_ct,,0,0,0
-1574,COPPER,baseline,Camada,vom cost|gas_extr_1,,280.2628779,71.66875923,0
-1575,COPPER,baseline,Camada,vom cost|gas_extr_2,,1322.014538,1653.523176,421.0077698
-1576,COPPER,baseline,Camada,vom cost|gas_extr_3,,0,0,596.6547899
-1577,COPPER,baseline,Camada,vom cost|gas_extr_4,,0,611.9196561,1739.697023
-1578,COPPER,baseline,Camada,vom cost|gas_extr_5,,0,0,136.1774838
-1579,COPPER,baseline,Camada,vom cost|gas_extr_6,,0,0,3542.685886
-1580,COPPER,baseline,Camada,vom cost|gas_extr_mpen,,0,0,0
-1581,COPPER,baseline,Camada,vom cost|gas_fs,,0,0,0
-1582,COPPER,baseline,Camada,vom cost|gas_hpl,,0,0,0
-1583,COPPER,baseline,Camada,vom cost|gas_i,,0,0,0
-1584,COPPER,baseline,Camada,vom cost|gas_imp,,0,0,0
-1585,COPPER,baseline,Camada,vom cost|gas_ppl,,0,0,0
-1586,COPPER,baseline,Camada,vom cost|gas_rc,,0,0,0
-1587,COPPER,baseline,Camada,vom cost|gas_t_d,,0,0,0
-1588,COPPER,baseline,Camada,vom cost|gas_t_d_ch4,,72.42512769,101.409769,284.7100606
-1589,COPPER,baseline,Camada,vom cost|gas_trp,,0,0,0
-1590,COPPER,baseline,Camada,vom cost|geo_hpl,,0,0,0
-1591,COPPER,baseline,Camada,vom cost|geo_ppl,,0,0,0
-1592,COPPER,baseline,Camada,vom cost|h2_bio,,0,0,0
-1593,COPPER,baseline,Camada,vom cost|h2_bio_ccs,,,0,0
-1594,COPPER,baseline,Camada,vom cost|h2_coal,,0,0,0
-1595,COPPER,baseline,Camada,vom cost|h2_coal_ccs,,0,0,0
-1596,COPPER,baseline,Camada,vom cost|h2_elec,,0,0,0
-1597,COPPER,baseline,Camada,vom cost|h2_fc_I,,,,0
-1598,COPPER,baseline,Camada,vom cost|h2_fc_RC,,,,0
-1599,COPPER,baseline,Camada,vom cost|h2_fc_trp,,,,0
-1600,COPPER,baseline,Camada,vom cost|h2_i,,,,0
-1601,COPPER,baseline,Camada,vom cost|h2_liq,,0,0,22.86839552
-1602,COPPER,baseline,Camada,vom cost|h2_mix,,7.683379328,38.42418963,191.7865206
-1603,COPPER,baseline,Camada,vom cost|h2_rc,,,,0
-1604,COPPER,baseline,Camada,vom cost|h2_smr,,0,0,0
-1605,COPPER,baseline,Camada,vom cost|h2_smr_ccs,,0,0,0
-1606,COPPER,baseline,Camada,vom cost|h2_t_d,,0,0,18.37878905
-1607,COPPER,baseline,Camada,vom cost|heat_i,,0,0,0
-1608,COPPER,baseline,Camada,vom cost|heat_rc,,0,0,0
-1609,COPPER,baseline,Camada,vom cost|heat_t_d,,0,0,0
-1610,COPPER,baseline,Camada,vom cost|hp_el_i,,0,0,0
-1611,COPPER,baseline,Camada,vom cost|hp_el_rc,,0,0,0
-1612,COPPER,baseline,Camada,vom cost|hp_gas_i,,0,0,0
-1613,COPPER,baseline,Camada,vom cost|hp_gas_rc,,0,0,0
-1614,COPPER,baseline,Camada,vom cost|hydro_hc,,0,0,0
-1615,COPPER,baseline,Camada,vom cost|hydro_lc,,0,0,0
-1616,COPPER,baseline,Camada,vom cost|igcc,,0,0,0
-1617,COPPER,baseline,Camada,vom cost|igcc_ccs,,0,0,0
-1618,COPPER,baseline,Camada,vom cost|imp_total,,0,0,0
-1619,COPPER,baseline,Camada,vom cost|landfill_compost1,,0,0,0
-1620,COPPER,baseline,Camada,vom cost|landfill_direct1,,0,0,0
-1621,COPPER,baseline,Camada,vom cost|landfill_ele,,0,0,0
-1622,COPPER,baseline,Camada,vom cost|landfill_flaring,,0,0,0
-1623,COPPER,baseline,Camada,vom cost|landfill_heatprdn,,0,0,0
-1624,COPPER,baseline,Camada,vom cost|landfill_mechbio,,0,0,0
-1625,COPPER,baseline,Camada,vom cost|leak_repair,,,0,0
-1626,COPPER,baseline,Camada,vom cost|leak_repairsf6,,0,0,0
-1627,COPPER,baseline,Camada,vom cost|lh2_bal,,0,0,0
-1628,COPPER,baseline,Camada,vom cost|lh2_exp,,,,0
-1629,COPPER,baseline,Camada,vom cost|lh2_imp,,,,0
-1630,COPPER,baseline,Camada,vom cost|lh2_regas,,,,0
-1631,COPPER,baseline,Camada,vom cost|lh2_t_d,,0,0,24.68747102
-1632,COPPER,baseline,Camada,vom cost|lignite_extr,,885.9508005,1477.660128,3910.179328
-1633,COPPER,baseline,Camada,vom cost|liq_bio,,0,0,0
-1634,COPPER,baseline,Camada,vom cost|liq_bio_ccs,,,0,0
-1635,COPPER,baseline,Camada,vom cost|loil_cc,,0,0,0
-1636,COPPER,baseline,Camada,vom cost|loil_exp,,,,
-1637,COPPER,baseline,Camada,vom cost|loil_fs,,0,0,0
-1638,COPPER,baseline,Camada,vom cost|loil_i,,0,0,0
-1639,COPPER,baseline,Camada,vom cost|loil_imp,,0,0,0
-1640,COPPER,baseline,Camada,vom cost|loil_ppl,,0,0,0
-1641,COPPER,baseline,Camada,vom cost|loil_rc,,0,0,0
-1642,COPPER,baseline,Camada,vom cost|loil_t_d,,0,0,0
-1643,COPPER,baseline,Camada,vom cost|loil_trp,,0,0,0
-1644,COPPER,baseline,Camada,vom cost|meth_bal,,0,0,0
-1645,COPPER,baseline,Camada,vom cost|meth_coal,,0,0,0
-1646,COPPER,baseline,Camada,vom cost|meth_coal_ccs,,0,0,0
-1647,COPPER,baseline,Camada,vom cost|meth_exp,,,0,0
-1648,COPPER,baseline,Camada,vom cost|meth_fc_trp,,0,0,0
-1649,COPPER,baseline,Camada,vom cost|meth_i,,0,0,0
-1650,COPPER,baseline,Camada,vom cost|meth_ic_trp,,0,0,0
-1651,COPPER,baseline,Camada,vom cost|meth_imp,,,0,0
-1652,COPPER,baseline,Camada,vom cost|meth_ng,,0,0,0
-1653,COPPER,baseline,Camada,vom cost|meth_ng_ccs,,0,0,0
-1654,COPPER,baseline,Camada,vom cost|meth_rc,,0,0,0
-1655,COPPER,baseline,Camada,vom cost|meth_t_d,,0,0,0
-1656,COPPER,baseline,Camada,vom cost|methanol_fs,,0,0,0
-1657,COPPER,baseline,Camada,vom cost|nitric_catalytic1,,0,0,0
-1658,COPPER,baseline,Camada,vom cost|nitric_catalytic2,,0,0,0
-1659,COPPER,baseline,Camada,vom cost|nitric_catalytic3,,0,0,0
-1660,COPPER,baseline,Camada,vom cost|nitric_catalytic4,,0,0,0
-1661,COPPER,baseline,Camada,vom cost|nitric_catalytic5,,0,0,0
-1662,COPPER,baseline,Camada,vom cost|nitric_catalytic6,,0,0,0
-1663,COPPER,baseline,Camada,vom cost|nitric_catalytic7,,0,0,0
-1664,COPPER,baseline,Camada,vom cost|nuc_hc,,0,0,0
-1665,COPPER,baseline,Camada,vom cost|nuc_lc,,1.689999938,1.689999938,0.844999969
-1666,COPPER,baseline,Camada,vom cost|oil_bal,,0,0,0
-1667,COPPER,baseline,Camada,vom cost|oil_exp,,,,
-1668,COPPER,baseline,Camada,vom cost|oil_extr_1,,32.24235239,11.04594766,3.382070537
-1669,COPPER,baseline,Camada,vom cost|oil_extr_1_ch4,,0,0,0
-1670,COPPER,baseline,Camada,vom cost|oil_extr_2,,245.2470361,407.7531577,312.0637208
-1671,COPPER,baseline,Camada,vom cost|oil_extr_2_ch4,,0,0,0
-1672,COPPER,baseline,Camada,vom cost|oil_extr_3,,0,0,0
-1673,COPPER,baseline,Camada,vom cost|oil_extr_3_ch4,,14.30298015,54.85777397,71.62537472
-1674,COPPER,baseline,Camada,vom cost|oil_extr_4,,0,1387.78795,787.7746736
-1675,COPPER,baseline,Camada,vom cost|oil_extr_4_ch4,,0,0,0
-1676,COPPER,baseline,Camada,vom cost|oil_extr_5,,0,0,0
-1677,COPPER,baseline,Camada,vom cost|oil_extr_6,,0,0,180.3037718
-1678,COPPER,baseline,Camada,vom cost|oil_extr_7,,0,0,306.7681804
-1679,COPPER,baseline,Camada,vom cost|oil_extr_mpen,,0,0,0
-1680,COPPER,baseline,Camada,vom cost|oil_imp,,0,0,0
-1681,COPPER,baseline,Camada,vom cost|po_turbine,,0,0,0
-1682,COPPER,baseline,Camada,vom cost|recycling_gas1,,0,0,0
-1683,COPPER,baseline,Camada,vom cost|ref_hil,,0,0,0
-1684,COPPER,baseline,Camada,vom cost|ref_lol,,0,0,0
-1685,COPPER,baseline,Camada,vom cost|refrigerant_recovery,,,0,0
-1686,COPPER,baseline,Camada,vom cost|repl_hc,,,0,0
-1687,COPPER,baseline,Camada,vom cost|replacement_so2,,0,0,0
-1688,COPPER,baseline,Camada,vom cost|solar_curtailment1,,0,0,0
-1689,COPPER,baseline,Camada,vom cost|solar_curtailment2,,0,0,0
-1690,COPPER,baseline,Camada,vom cost|solar_curtailment3,,0,0,0
-1691,COPPER,baseline,Camada,vom cost|solar_i,,0,0,0
-1692,COPPER,baseline,Camada,vom cost|solar_pv_ppl,,0,0,0
-1693,COPPER,baseline,Camada,vom cost|solar_rc,,0,0,0
-1694,COPPER,baseline,Camada,vom cost|solar_th_ppl,,0,0,0
-1695,COPPER,baseline,Camada,vom cost|sp_coal_I,,0,0,0
-1696,COPPER,baseline,Camada,vom cost|sp_el_I,,0,0,0
-1697,COPPER,baseline,Camada,vom cost|sp_el_RC,,0,0,0
-1698,COPPER,baseline,Camada,vom cost|sp_eth_I,,0,0,0
-1699,COPPER,baseline,Camada,vom cost|sp_liq_I,,0,0,0
-1700,COPPER,baseline,Camada,vom cost|sp_meth_I,,0,0,0
-1701,COPPER,baseline,Camada,vom cost|stor_ppl,,0,0,0
-1702,COPPER,baseline,Camada,vom cost|syn_liq,,0,0,0
-1703,COPPER,baseline,Camada,vom cost|syn_liq_ccs,,0,0,0
-1704,COPPER,baseline,Camada,vom cost|useful_feedstock,,0,0,0
-1705,COPPER,baseline,Camada,vom cost|useful_industry_sp,,0,0,0
-1706,COPPER,baseline,Camada,vom cost|useful_industry_th,,0,0,0
-1707,COPPER,baseline,Camada,vom cost|useful_res_comm_sp,,0,0,0
-1708,COPPER,baseline,Camada,vom cost|useful_res_comm_th,,0,0,0
-1709,COPPER,baseline,Camada,vom cost|useful_transport,,0,0,0
-1710,COPPER,baseline,Camada,vom cost|vertical_stud,,0,0,0
-1711,COPPER,baseline,Camada,vom cost|wind_curtailment1,,0,0,0
-1712,COPPER,baseline,Camada,vom cost|wind_curtailment2,,0,0,0
-1713,COPPER,baseline,Camada,vom cost|wind_curtailment3,,0,0,0
-1714,COPPER,baseline,Camada,vom cost|wind_ppf,,0,0,0
-1715,COPPER,baseline,Camada,vom cost|wind_ppl,,0,0,0
-1716,COPPER,baseline,Camada,Final Energy|biomass|biom_stove|M1,,6.612625593,6.362528017,0
-1717,COPPER,baseline,Camada,Final Energy|biomass|biomass_i|M1,,16.00017182,14.85250686,0
-1718,COPPER,baseline,Camada,Final Energy|biomass|biomass_rc|M1,,55.90291478,113.3029414,157.0767069
-1719,COPPER,baseline,Camada,Final Energy|biomass|ntbiom_stove|M1,,1.7,1.7,1.7
-1720,COPPER,baseline,Camada,Final Energy|coal|coal_i|M1,,14.4825305,38.2812006,96.10089113
-1721,COPPER,baseline,Camada,Final Energy|coal|coal_rc|M1,,0,0,0
-1722,COPPER,baseline,Camada,Final Energy|coal|coal_trp|M1,,0,0,0
-1723,COPPER,baseline,Camada,Final Energy|coal|sp_coal_I|M1,,2.988425155,9.840495139,26.51235916
-1724,COPPER,baseline,Camada,Final Energy|d_heat|heat_i|M1,,0.239945673,0.586528707,0
-1725,COPPER,baseline,Camada,Final Energy|d_heat|heat_rc|M1,,0.065456599,1.207238698,20.81768661
-1726,COPPER,baseline,Camada,Final Energy|electr|elec_i|M1,,0,0,0
-1727,COPPER,baseline,Camada,Final Energy|electr|elec_trp|M1,,0.000753208,1.400678885,12.58369729
-1728,COPPER,baseline,Camada,Final Energy|electr|electr_stove|M1,,0,0,0
-1729,COPPER,baseline,Camada,Final Energy|electr|hp_el_i|M1,,0,0,0
-1730,COPPER,baseline,Camada,Final Energy|electr|hp_el_rc|M1,,0.043408378,0.594288228,11.81016882
-1731,COPPER,baseline,Camada,Final Energy|electr|hp_gas_i|M1,,0,0.030653745,0
-1732,COPPER,baseline,Camada,Final Energy|electr|hp_gas_rc|M1,,0.001808682,0.02476201,0.861200682
-1733,COPPER,baseline,Camada,Final Energy|electr|sp_el_I|M1,,4.168376099,1.272470553,0
-1734,COPPER,baseline,Camada,Final Energy|electr|sp_el_RC|M1,,8.116475685,13.78430129,25.26389943
-1735,COPPER,baseline,Camada,Final Energy|ethanol|eth_fc_trp|M1,,0.238002931,0,1.801217757
-1736,COPPER,baseline,Camada,Final Energy|ethanol|eth_ic_trp|M1,,0,0,0
-1737,COPPER,baseline,Camada,Final Energy|ethanol|eth_i|M1,,0.629027197,0,0
-1738,COPPER,baseline,Camada,Final Energy|ethanol|eth_rc|M1,,0.142790714,1.366763243,0
-1739,COPPER,baseline,Camada,Final Energy|ethanol|ethanol_fs|M1,,0.356942401,0,0
-1740,COPPER,baseline,Camada,Final Energy|ethanol|sp_eth_I|M1,,0,0,0
-1741,COPPER,baseline,Camada,Final Energy|fueloil|foil_i|M1,,0.005953726,0.025491814,0.272364124
-1742,COPPER,baseline,Camada,Final Energy|fueloil|foil_rc|M1,,0,0,0
-1743,COPPER,baseline,Camada,Final Energy|fueloil|foil_trp|M1,,0,0,0
-1744,COPPER,baseline,Camada,Final Energy|gas|gas_fs|M1,,4.074394282,7.531185507,13.80732522
-1745,COPPER,baseline,Camada,Final Energy|gas|gas_i|M1,,12.22896401,5.037631643,0
-1746,COPPER,baseline,Camada,Final Energy|gas|gas_rc|M1,,7.641710839,13.41467128,28.73463799
-1747,COPPER,baseline,Camada,Final Energy|gas|gas_stove|M1,,0,3.248860361,11.98190289
-1748,COPPER,baseline,Camada,Final Energy|gas|gas_trp|M1,,0.956764716,2.35427737,0
-1749,COPPER,baseline,Camada,Final Energy|gas|hp_gas_i|M1,,0,1.226149789,0
-1750,COPPER,baseline,Camada,Final Energy|gas|hp_gas_rc|M1,,0.072347298,0.990480394,34.4480265
-1751,COPPER,baseline,Camada,Final Energy|hydrogen|h2_fc_I|M1,,,,0
-1752,COPPER,baseline,Camada,Final Energy|hydrogen|h2_fc_RC|M1,,,,0.066428017
-1753,COPPER,baseline,Camada,Final Energy|hydrogen|h2_fc_trp|M1,,,,0.000493749
-1754,COPPER,baseline,Camada,Final Energy|hydrogen|h2_i|M1,,,,0
-1755,COPPER,baseline,Camada,Final Energy|hydrogen|h2_rc|M1,,,,2.558619527
-1756,COPPER,baseline,Camada,Final Energy|lh2|h2_fc_trp|M1,,,,4.937494204
-1757,COPPER,baseline,Camada,Final Energy|lightoil|loil_fs|M1,,0.295470187,0,0
-1758,COPPER,baseline,Camada,Final Energy|lightoil|loil_i|M1,,0,0.156284788,5.210304031
-1759,COPPER,baseline,Camada,Final Energy|lightoil|loil_rc|M1,,3.231255695,3.242928379,18.65908094
-1760,COPPER,baseline,Camada,Final Energy|lightoil|loil_trp|M1,,20.58201373,22.0715827,12.847282
-1761,COPPER,baseline,Camada,Final Energy|lightoil|oil_stove|M1,,1.882953668,0,0
-1762,COPPER,baseline,Camada,Final Energy|lightoil|sp_liq_I|M1,,0,0,0
-1763,COPPER,baseline,Camada,Final Energy|methanol|meth_fc_trp|M1,,0.4654556,4.804116035,8.87632897
-1764,COPPER,baseline,Camada,Final Energy|methanol|meth_ic_trp|M1,,0,0,0
-1765,COPPER,baseline,Camada,Final Energy|methanol|meth_i|M1,,0,1.560595677,0
-1766,COPPER,baseline,Camada,Final Energy|methanol|meth_rc|M1,,0.142790714,1.880658895,7.061903467
-1767,COPPER,baseline,Camada,Final Energy|methanol|methanol_fs|M1,,0.356942401,0,0
-1768,COPPER,baseline,Camada,Final Energy|methanol|sp_meth_I|M1,,0,0,0
-1769,COPPER,baseline,Camada,Primary Energy|LNG|LNG_bal|M1,,0,0,0
-1770,COPPER,baseline,Camada,Primary Energy|biomass|bio_hpl|M1,,0.286032692,1.448366969,7.333485786
-1771,COPPER,baseline,Camada,Primary Energy|biomass|bio_istig_ccs|M1,,,0,0
-1772,COPPER,baseline,Camada,Primary Energy|biomass|bio_istig|M1,,1.86643564,1.86643564,0
-1773,COPPER,baseline,Camada,Primary Energy|biomass|bio_ppl|M1,,4.08559592,1.691961238,0
-1774,COPPER,baseline,Camada,Primary Energy|biomass|biomass_nc|M1,,39.85956404,42.89675593,29.75478054
-1775,COPPER,baseline,Camada,Primary Energy|biomass|biomass_t_d|M1,,80.21571219,136.2179763,158.7767069
-1776,COPPER,baseline,Camada,Primary Energy|biomass|eth_bio_ccs|M1,,,0,0
-1777,COPPER,baseline,Camada,Primary Energy|biomass|eth_bio|M1,,0,0,0
-1778,COPPER,baseline,Camada,Primary Energy|biomass|gas_bio|M1,,0,0,0
-1779,COPPER,baseline,Camada,Primary Energy|biomass|h2_bio_ccs|M1,,,0,0
-1780,COPPER,baseline,Camada,Primary Energy|biomass|h2_bio|M1,,0.985567758,0.985567758,0
-1781,COPPER,baseline,Camada,Primary Energy|biomass|liq_bio_ccs|M1,,,0,0
-1782,COPPER,baseline,Camada,Primary Energy|biomass|liq_bio|M1,,3.137656481,3.137656481,4.135026749
-1783,COPPER,baseline,Camada,Primary Energy|coal|coal_bal|M1,,87.70041768,140.1314415,335.882326
-1784,COPPER,baseline,Camada,Primary Energy|coal|coal_exp|M1,,,,
-1785,COPPER,baseline,Camada,Primary Energy|crudeoil|oil_bal|M1,,0,0,0
-1786,COPPER,baseline,Camada,Primary Energy|crudeoil|oil_exp|M1,,6.675980343,23.19477086,17.99025499
-1787,COPPER,baseline,Camada,Primary Energy|ethanol|eth_bal|M1,,1.380568865,1.380568865,1.819411787
-1788,COPPER,baseline,Camada,Primary Energy|ethanol|eth_exp|M1,,,0,0
-1789,COPPER,baseline,Camada,Primary Energy|gas|gas_bal|M1,,26.44482348,39.19725138,61.66409266
-1790,COPPER,baseline,Camada,Primary Energy|gas|gas_extr_1|M1,,14.0131439,3.583437962,0
-1791,COPPER,baseline,Camada,Primary Energy|lh2|lh2_bal|M1,,0,0,5.197362506
-1792,COPPER,baseline,Camada,Primary Energy|lh2|lh2_exp|M1,,,,0
-1793,COPPER,baseline,Camada,Primary Energy|methanol|meth_bal|M1,,0.974938048,8.328656772,16.0992239
-1794,COPPER,baseline,Camada,Primary Energy|methanol|meth_exp|M1,,,0,0
-1795,COPPER,baseline,Camada,Primary Energy|renewable|biomass|bio_extr_a|M1,,130.4365647,188.2447203,200
-1796,COPPER,baseline,Camada,Primary Energy|renewable|biomass|bio_extr_b|M1,,0,0,0
-1797,COPPER,baseline,Camada,Primary Energy|renewable|biomass|bio_extr_c|M1,,0,0,0
-1798,COPPER,baseline,Camada,Primary Energy|renewable|biomass|bio_extr_d|M1,,0,0,0
-1799,COPPER,baseline,Camada,Primary Energy|renewable|biomass|bio_extr_e|M1,,0,0,0
-1800,COPPER,baseline,Camada,Primary Energy|renewable|biomass|bio_extr_f|M1,,0,0,0
-1801,COPPER,baseline,Camada,Primary Energy|renewable|biomass|bio_extr_g|M1,,0,0,0
-1802,COPPER,baseline,Camada,Primary Energy|renewable|hydro|hydro_hc|M1,,0,0,0
-1803,COPPER,baseline,Camada,Primary Energy|renewable|hydro|hydro_lc|M1,,3.8817,3.8817,3.8817
-1804,COPPER,baseline,Camada,Primary Energy|renewable|solar_pv|solar_pv_ppl|M1,,3.292675716,14.06152844,43.95816971
-1805,COPPER,baseline,Camada,Primary Energy|renewable|solar_th|solar_th_ppl|M1,,0,0,0
-1806,COPPER,baseline,Camada,Primary Energy|renewable|wind|wind_ppf|M1,,0,0,0
-1807,COPPER,baseline,Camada,Primary Energy|renewable|wind|wind_ppl|M1,,0.097568,0.097568,0.097568
-1808,COPPER,baseline,Camada,in|resource|coal|coal_extr_ch4|M1,,0.575073901,0.806570897,0
-1809,COPPER,baseline,Camada,in|resource|coal|coal_extr|M1,,2.840588024,5.587866603,15.58323171
-1810,COPPER,baseline,Camada,in|resource|crude_1|oil_extr_1_ch4|M1,,0,0,0
-1811,COPPER,baseline,Camada,in|resource|crude_1|oil_extr_1|M1,,1.661976834,0.569378714,0.174333523
-1812,COPPER,baseline,Camada,in|resource|crude_2|oil_extr_2_ch4|M1,,0,0,0
-1813,COPPER,baseline,Camada,in|resource|crude_2|oil_extr_2|M1,,5.109313057,8.494857129,6.501327269
-1814,COPPER,baseline,Camada,in|resource|crude_3|oil_extr_3_ch4|M1,,0.169065958,0.64843704,0.846635629
-1815,COPPER,baseline,Camada,in|resource|crude_3|oil_extr_3|M1,,0,0,0
-1816,COPPER,baseline,Camada,in|resource|crude_4|oil_extr_4_ch4|M1,,0,0,0
-1817,COPPER,baseline,Camada,in|resource|crude_4|oil_extr_4|M1,,0,15.41986685,8.753052346
-1818,COPPER,baseline,Camada,in|resource|crude_5|oil_extr_5|M1,,0,0,0
-1819,COPPER,baseline,Camada,in|resource|crude_6|oil_extr_6|M1,,0,0,1.849269488
-1820,COPPER,baseline,Camada,in|resource|crude_7|oil_extr_7|M1,,0,0,2.840446047
-1821,COPPER,baseline,Camada,in|resource|gas_1|gas_extr_1|M1,,14.44653929,3.694265733,0
-1822,COPPER,baseline,Camada,in|resource|gas_2|gas_extr_2|M1,,27.54196849,34.44839818,8.77099487
-1823,COPPER,baseline,Camada,in|resource|gas_3|gas_extr_3|M1,,0,0,7.93423917
-1824,COPPER,baseline,Camada,in|resource|gas_4|gas_extr_4|M1,,0,6.579781539,18.70642043
-1825,COPPER,baseline,Camada,in|resource|gas_5|gas_extr_5|M1,,0,0,1.233491678
-1826,COPPER,baseline,Camada,in|resource|gas_6|gas_extr_6|M1,,0,0,30.27936799
-1827,COPPER,baseline,Camada,in|resource|lignite|lignite_extr|M1,,84.28475576,133.737004,320.2990943
-1828,COPPER,baseline,Camada,in|secondary|LNG|LNG_regas|M1,,0,0,0
-1829,COPPER,baseline,Camada,in|secondary|coal|coal_adv_ccs|M1,,,0,0
-1830,COPPER,baseline,Camada,in|secondary|coal|coal_adv|M1,,3.151361293,3.151361293,0
-1831,COPPER,baseline,Camada,in|secondary|coal|coal_gas|M1,,0,0,0.870156698
-1832,COPPER,baseline,Camada,in|secondary|coal|coal_hpl|M1,,,,
-1833,COPPER,baseline,Camada,in|secondary|coal|coal_ppl_u|M1,,6.192517459,0,
-1834,COPPER,baseline,Camada,in|secondary|coal|coal_ppl|M1,,4.166157384,3.566967692,0
-1835,COPPER,baseline,Camada,in|secondary|coal|coal_t_d-in-06p|M1,,0,0,0
-1836,COPPER,baseline,Camada,in|secondary|coal|coal_t_d-in-SO2|M1,,0,0,0
-1837,COPPER,baseline,Camada,in|secondary|coal|coal_t_d-rc-06p|M1,,0,0,0
-1838,COPPER,baseline,Camada,in|secondary|coal|coal_t_d-rc-SO2|M1,,0,0,0
-1839,COPPER,baseline,Camada,in|secondary|coal|coal_t_d|M1,,17.47095565,48.12169574,122.6132503
-1840,COPPER,baseline,Camada,in|secondary|coal|h2_coal_ccs|M1,,0,0,0
-1841,COPPER,baseline,Camada,in|secondary|coal|h2_coal|M1,,1.657689319,11.90462584,77.73922959
-1842,COPPER,baseline,Camada,in|secondary|coal|igcc_ccs|M1,,,0,0
-1843,COPPER,baseline,Camada,in|secondary|coal|igcc|M1,,3.526523343,7.053046686,72.17676351
-1844,COPPER,baseline,Camada,in|secondary|coal|meth_coal_ccs|M1,,0,0.026839225,0.303125523
-1845,COPPER,baseline,Camada,in|secondary|coal|meth_coal|M1,,1.874880807,8.359703547,30.65691955
-1846,COPPER,baseline,Camada,in|secondary|coal|syn_liq_ccs|M1,,0,0,0
-1847,COPPER,baseline,Camada,in|secondary|coal|syn_liq|M1,,47.89592324,56.28503751,84.08331107
-1848,COPPER,baseline,Camada,in|secondary|crudeoil|ref_hil|M1,,0,1.069620725,0.100981511
-1849,COPPER,baseline,Camada,in|secondary|crudeoil|ref_lol|M1,,7.147922491,0,0
-1850,COPPER,baseline,Camada,in|secondary|d_heat|heat_t_d|M1,,0.314847685,1.849244644,21.46153138
-1851,COPPER,baseline,Camada,in|secondary|electr|bio_ppl_co2scr|M1,,,0,0
-1852,COPPER,baseline,Camada,in|secondary|electr|c_ppl_co2scr|M1,,,0,0
-1853,COPPER,baseline,Camada,in|secondary|electr|elec_exp|M1,,,,
-1854,COPPER,baseline,Camada,in|secondary|electr|elec_t_d|M1,,24.66164484,32.89837555,90.1595371
-1855,COPPER,baseline,Camada,in|secondary|electr|eth_bio_ccs|M1,,,0,0
-1856,COPPER,baseline,Camada,in|secondary|electr|eth_bio|M1,,0,0,0
-1857,COPPER,baseline,Camada,in|secondary|electr|g_ppl_co2scr|M1,,,0,0
-1858,COPPER,baseline,Camada,in|secondary|electr|gas_bio|M1,,0,0,0
-1859,COPPER,baseline,Camada,in|secondary|electr|h2_bio_ccs|M1,,,0,0
-1860,COPPER,baseline,Camada,in|secondary|electr|h2_bio|M1,,0,0,0
-1861,COPPER,baseline,Camada,in|secondary|electr|h2_coal_ccs|M1,,0,0,0
-1862,COPPER,baseline,Camada,in|secondary|electr|h2_coal|M1,,0,0,0
-1863,COPPER,baseline,Camada,in|secondary|electr|h2_elec|M1,,0,0,0
-1864,COPPER,baseline,Camada,in|secondary|electr|h2_liq|M1,,0,0,1.247366973
-1865,COPPER,baseline,Camada,in|secondary|electr|h2_smr_ccs|M1,,0,0,0
-1866,COPPER,baseline,Camada,in|secondary|electr|h2_smr|M1,,0,0,0
-1867,COPPER,baseline,Camada,in|secondary|electr|meth_coal_ccs|M1,,0,0,0
-1868,COPPER,baseline,Camada,in|secondary|electr|meth_coal|M1,,0,0,0
-1869,COPPER,baseline,Camada,in|secondary|electr|meth_ng_ccs|M1,,0,0,0
-1870,COPPER,baseline,Camada,in|secondary|electr|meth_ng|M1,,0,0,0
-1871,COPPER,baseline,Camada,in|secondary|electr|po_turbine|M1,,0.014343982,0.120729803,3.00161281
-1872,COPPER,baseline,Camada,in|secondary|electr|solar_curtailment1|M1,,0,0,0
-1873,COPPER,baseline,Camada,in|secondary|electr|solar_curtailment2|M1,,0,0,0
-1874,COPPER,baseline,Camada,in|secondary|electr|solar_curtailment3|M1,,0,0,0
-1875,COPPER,baseline,Camada,in|secondary|electr|stor_ppl|M1,,0,0,0
-1876,COPPER,baseline,Camada,in|secondary|electr|wind_curtailment1|M1,,0,0,0
-1877,COPPER,baseline,Camada,in|secondary|electr|wind_curtailment2|M1,,0,0,0
-1878,COPPER,baseline,Camada,in|secondary|electr|wind_curtailment3|M1,,0,0,0
-1879,COPPER,baseline,Camada,in|secondary|ethanol|eth_t_d|M1,,1.380568865,1.380568865,1.819411787
-1880,COPPER,baseline,Camada,in|secondary|fueloil|foil_exp|M1,,,,
-1881,COPPER,baseline,Camada,in|secondary|fueloil|foil_hpl|M1,,,,
-1882,COPPER,baseline,Camada,in|secondary|fueloil|foil_ppl|M1,,6.858181805,0.021616268,0
-1883,COPPER,baseline,Camada,in|secondary|fueloil|foil_t_d|M1,,0.008755479,0.031864767,0.275115264
-1884,COPPER,baseline,Camada,in|secondary|gas|gas_cc_ccs|M1,,,0,0
-1885,COPPER,baseline,Camada,in|secondary|gas|gas_cc|M1,,0.958959865,2.371350421,0
-1886,COPPER,baseline,Camada,in|secondary|gas|gas_ct|M1,,0.721143204,5.099006303,17.42024725
-1887,COPPER,baseline,Camada,in|secondary|gas|gas_hpl|M1,,0,0,0
-1888,COPPER,baseline,Camada,in|secondary|gas|gas_ppl|M1,,0,0,0
-1889,COPPER,baseline,Camada,in|secondary|gas|gas_t_d_ch4|M1,,26.8539594,34.95683177,92.2944995
-1890,COPPER,baseline,Camada,in|secondary|gas|gas_t_d|M1,,0,0,0
-1891,COPPER,baseline,Camada,in|secondary|gas|h2_smr_ccs|M1,,0,0,0
-1892,COPPER,baseline,Camada,in|secondary|gas|h2_smr|M1,,0,0,0
-1893,COPPER,baseline,Camada,in|secondary|gas|meth_ng_ccs|M1,,0,0,0
-1894,COPPER,baseline,Camada,in|secondary|gas|meth_ng|M1,,0,6.612757186,0
-1895,COPPER,baseline,Camada,in|secondary|hydrogen|h2_liq|M1,,0,0,5.197362506
-1896,COPPER,baseline,Camada,in|secondary|hydrogen|h2_mix|M1,,1.536675866,7.684837926,38.35730412
-1897,COPPER,baseline,Camada,in|secondary|hydrogen|h2_t_d|M1,,0,0,3.088872238
-1898,COPPER,baseline,Camada,in|secondary|lh2|lh2_regas|M1,,,,0
-1899,COPPER,baseline,Camada,in|secondary|lh2|lh2_t_d|M1,,0,0,5.197362506
-1900,COPPER,baseline,Camada,in|secondary|lightoil|loil_cc|M1,,1.701320844,0,0
-1901,COPPER,baseline,Camada,in|secondary|lightoil|loil_exp|M1,,,,
-1902,COPPER,baseline,Camada,in|secondary|lightoil|loil_ppl|M1,,2.793914977,0,0
-1903,COPPER,baseline,Camada,in|secondary|lightoil|loil_t_d|M1,,26.25423436,25.72807538,37.08754058
-1904,COPPER,baseline,Camada,in|secondary|methanol|meth_t_d|M1,,0.974938048,8.328656772,16.0992239
-1905,COPPER,baseline,Camada,in|secondary|u5|nuc_hc|M1,,0,0,0
-1906,COPPER,baseline,Camada,in|secondary|u5|nuc_lc|M1,,0.408557488,0.408557488,0.204278744
-1907,COPPER,baseline,Camada,out|export|coal|coal_exp|M1,,,,
-1908,COPPER,baseline,Camada,out|export|crudeoil|oil_exp|M1,,,,
-1909,COPPER,baseline,Camada,out|export|electr|elec_exp|M1,,,,
-1910,COPPER,baseline,Camada,out|export|ethanol|eth_exp|M1,,,0,0
-1911,COPPER,baseline,Camada,out|export|fueloil|foil_exp|M1,,,,
-1912,COPPER,baseline,Camada,out|export|lh2|lh2_exp|M1,,,,0
-1913,COPPER,baseline,Camada,out|export|lightoil|loil_exp|M1,,,,
-1914,COPPER,baseline,Camada,out|export|methanol|meth_exp|M1,,,0,0
-1915,COPPER,baseline,Camada,out|final|biomass|biomass_t_d|M1,,80.21571219,136.2179763,158.7767069
-1916,COPPER,baseline,Camada,out|final|coal|coal_t_d-in-06p|M1,,0,0,0
-1917,COPPER,baseline,Camada,out|final|coal|coal_t_d-in-SO2|M1,,0,0,0
-1918,COPPER,baseline,Camada,out|final|coal|coal_t_d-rc-06p|M1,,0,0,0
-1919,COPPER,baseline,Camada,out|final|coal|coal_t_d-rc-SO2|M1,,0,0,0
-1920,COPPER,baseline,Camada,out|final|coal|coal_t_d|M1,,17.47095565,48.12169574,122.6132503
-1921,COPPER,baseline,Camada,out|final|d_heat|heat_t_d|M1,,0.305402272,1.793767405,20.81768661
-1922,COPPER,baseline,Camada,out|final|electr|elec_t_d|M1,,12.33082205,17.10715471,50.48934126
-1923,COPPER,baseline,Camada,out|final|electr|h2_fc_trp|M1,,,,0.029624965
-1924,COPPER,baseline,Camada,out|final|ethanol|eth_t_d|M1,,1.366763243,1.366763243,1.801217757
-1925,COPPER,baseline,Camada,out|final|fueloil|foil_t_d|M1,,0.005953726,0.025491814,0.272364124
-1926,COPPER,baseline,Camada,out|final|gas|gas_t_d_ch4|M1,,24.97418114,33.80325635,88.9718926
-1927,COPPER,baseline,Camada,out|final|gas|gas_t_d|M1,,0,0,0
-1928,COPPER,baseline,Camada,out|final|gas|landfill_direct1|M1,,0,0,0
-1929,COPPER,baseline,Camada,out|final|gas|landfill_heatprdn|M1,,0,0,0
-1930,COPPER,baseline,Camada,out|final|hydrogen|h2_t_d|M1,,0,0,2.625541293
-1931,COPPER,baseline,Camada,out|final|lh2|lh2_t_d|M1,,0,0,4.937494204
-1932,COPPER,baseline,Camada,out|final|lightoil|loil_t_d|M1,,25.99169328,25.47079587,36.71666697
-1933,COPPER,baseline,Camada,out|final|methanol|meth_t_d|M1,,0.965188714,8.245370607,15.93823244
-1934,COPPER,baseline,Camada,out|primary|biomass|bio_extr_a|M1,,130.4365647,188.2447203,200
-1935,COPPER,baseline,Camada,out|primary|biomass|bio_extr_b|M1,,0,0,0
-1936,COPPER,baseline,Camada,out|primary|biomass|bio_extr_c|M1,,0,0,0
-1937,COPPER,baseline,Camada,out|primary|biomass|bio_extr_d|M1,,0,0,0
-1938,COPPER,baseline,Camada,out|primary|biomass|bio_extr_e|M1,,0,0,0
-1939,COPPER,baseline,Camada,out|primary|biomass|bio_extr_f|M1,,0,0,0
-1940,COPPER,baseline,Camada,out|primary|biomass|bio_extr_g|M1,,0,0,0
-1941,COPPER,baseline,Camada,out|primary|coal|coal_extr_ch4|M1,,0.575073901,0.806570897,0
-1942,COPPER,baseline,Camada,out|primary|coal|coal_extr|M1,,2.840588024,5.587866603,15.58323171
-1943,COPPER,baseline,Camada,out|primary|coal|lignite_extr|M1,,84.28475576,133.737004,320.2990943
-1944,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_1_ch4|M1,,0,0,0
-1945,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_1|M1,,1.61211762,0.552297383,0.169103527
-1946,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_2_ch4|M1,,0,0,0
-1947,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_2|M1,,4.904940722,8.155063155,6.241274417
-1948,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_3_ch4|M1,,0.158922002,0.609530822,0.795837497
-1949,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_3|M1,,0,0,0
-1950,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_4_ch4|M1,,0,0,0
-1951,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_4|M1,,0,13.8778795,7.877746736
-1952,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_5|M1,,0,0,0
-1953,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_6|M1,,0,0,1.202025145
-1954,COPPER,baseline,Camada,out|primary|crudeoil|oil_extr_7|M1,,0,0,1.704267669
-1955,COPPER,baseline,Camada,out|primary|dumagr|HFCo_TCE|M1,,0,0,0
-1956,COPPER,baseline,Camada,out|primary|dumagr|N2Oo_TCE|M1,,0,0,0
-1957,COPPER,baseline,Camada,out|primary|ethanol|eth_bio_ccs|M1,,,0,0
-1958,COPPER,baseline,Camada,out|primary|ethanol|eth_bio|M1,,0,0,0
-1959,COPPER,baseline,Camada,out|primary|ethanol|liq_bio_ccs|M1,,,0,0
-1960,COPPER,baseline,Camada,out|primary|ethanol|liq_bio|M1,,1.380568865,1.380568865,1.819411787
-1961,COPPER,baseline,Camada,out|primary|gas|coal_extr_ch4|M1,,0.004025517,0.005645996,0
-1962,COPPER,baseline,Camada,out|primary|gas|gas_extr_1|M1,,14.0131439,3.583437962,0
-1963,COPPER,baseline,Camada,out|primary|gas|gas_extr_2|M1,,26.44029076,33.07046351,8.420155396
-1964,COPPER,baseline,Camada,out|primary|gas|gas_extr_3|M1,,0,0,7.458184873
-1965,COPPER,baseline,Camada,out|primary|gas|gas_extr_4|M1,,0,6.119196561,17.39697023
-1966,COPPER,baseline,Camada,out|primary|gas|gas_extr_5|M1,,0,0,1.134812365
-1967,COPPER,baseline,Camada,out|primary|gas|gas_extr_6|M1,,0,0,27.25142989
-1968,COPPER,baseline,Camada,out|primary|gas|oil_extr_1_ch4|M1,,0,0,0
-1969,COPPER,baseline,Camada,out|primary|gas|oil_extr_2_ch4|M1,,0,0,0
-1970,COPPER,baseline,Camada,out|primary|gas|oil_extr_3_ch4|M1,,0.000507198,0.001945311,0.002539907
-1971,COPPER,baseline,Camada,out|primary|gas|oil_extr_4_ch4|M1,,0,0,0
-1972,COPPER,baseline,Camada,out|primary|lh2|h2_liq|M1,,0,0,5.197362506
-1973,COPPER,baseline,Camada,out|primary|methanol|meth_coal_ccs|M1,,0,0.013956397,0.157625277
-1974,COPPER,baseline,Camada,out|primary|methanol|meth_coal|M1,,0.974938048,4.347045969,15.94159862
-1975,COPPER,baseline,Camada,out|primary|methanol|meth_ng_ccs|M1,,0,0,0
-1976,COPPER,baseline,Camada,out|primary|methanol|meth_ng|M1,,0,3.967654406,0
-1977,COPPER,baseline,Camada,out|secondary|LNG|LNG_bal|M1,,0,0,0
-1978,COPPER,baseline,Camada,out|secondary|LNG|LNG_imp|M1,,0,0,0
-1979,COPPER,baseline,Camada,out|secondary|coal|coal_bal|M1,,84.19240419,137.3288139,335.882326
-1980,COPPER,baseline,Camada,out|secondary|coal|coal_imp|M1,,1.74360431,1.140463582,52.56043026
-1981,COPPER,baseline,Camada,out|secondary|crudeoil|oil_bal|M1,,0,0,0
-1982,COPPER,baseline,Camada,out|secondary|crudeoil|oil_imp|M1,,7.147922491,1.069620725,0.100981511
-1983,COPPER,baseline,Camada,out|secondary|d_heat|bio_hpl|M1,,0.243127778,1.245595638,6.453467553
-1984,COPPER,baseline,Camada,out|secondary|d_heat|coal_hpl|M1,,,,
-1985,COPPER,baseline,Camada,out|secondary|d_heat|foil_hpl|M1,,,,
-1986,COPPER,baseline,Camada,out|secondary|d_heat|gas_hpl|M1,,0,0,0
-1987,COPPER,baseline,Camada,out|secondary|d_heat|geo_hpl|M1,,0,0,0
-1988,COPPER,baseline,Camada,out|secondary|d_heat|po_turbine|M1,,0.071719908,0.603649006,15.00806383
-1989,COPPER,baseline,Camada,out|secondary|electr|bio_istig_ccs|M1,,,0,0
-1990,COPPER,baseline,Camada,out|secondary|electr|bio_istig|M1,,0.690581172,0.690581172,0
-1991,COPPER,baseline,Camada,out|secondary|electr|bio_ppl|M1,,1.225678805,0.507588383,0
-1992,COPPER,baseline,Camada,out|secondary|electr|coal_adv_ccs|M1,,,0,0
-1993,COPPER,baseline,Camada,out|secondary|electr|coal_adv|M1,,1.481139818,1.481139818,0
-1994,COPPER,baseline,Camada,out|secondary|electr|coal_ppl_u|M1,,1.795830093,0,
-1995,COPPER,baseline,Camada,out|secondary|electr|coal_ppl|M1,,1.583139821,1.355447736,0
-1996,COPPER,baseline,Camada,out|secondary|electr|elec_imp|M1,,0,0,0
-1997,COPPER,baseline,Camada,out|secondary|electr|eth_bio_ccs|M1,,,0,0
-1998,COPPER,baseline,Camada,out|secondary|electr|eth_bio|M1,,0,0,0
-1999,COPPER,baseline,Camada,out|secondary|electr|foil_ppl|M1,,2.743272722,0.008646507,0
-2000,COPPER,baseline,Camada,out|secondary|electr|gas_cc_ccs|M1,,,0,0
-2001,COPPER,baseline,Camada,out|secondary|electr|gas_cc|M1,,0.506330813,1.283612008,0
-2002,COPPER,baseline,Camada,out|secondary|electr|gas_ct|M1,,0.288457281,2.039602521,6.968098901
-2003,COPPER,baseline,Camada,out|secondary|electr|gas_ppl|M1,,0,0,0
-2004,COPPER,baseline,Camada,out|secondary|electr|geo_ppl|M1,,0,0,0
-2005,COPPER,baseline,Camada,out|secondary|electr|h2_bio_ccs|M1,,,0,0
-2006,COPPER,baseline,Camada,out|secondary|electr|h2_bio|M1,,0.049278388,0.049278388,0
-2007,COPPER,baseline,Camada,out|secondary|electr|h2_coal_ccs|M1,,0,0,0
-2008,COPPER,baseline,Camada,out|secondary|electr|h2_coal|M1,,0.066307578,0.47618507,3.10956942
-2009,COPPER,baseline,Camada,out|secondary|electr|h2_smr_ccs|M1,,0,0,0
-2010,COPPER,baseline,Camada,out|secondary|electr|h2_smr|M1,,0,0,0
-2011,COPPER,baseline,Camada,out|secondary|electr|hydro_hc|M1,,0,0,0
-2012,COPPER,baseline,Camada,out|secondary|electr|hydro_lc|M1,,3.8817,3.8817,3.8817
-2013,COPPER,baseline,Camada,out|secondary|electr|igcc_ccs|M1,,,0,0
-2014,COPPER,baseline,Camada,out|secondary|electr|igcc|M1,,1.481139818,2.962279636,30.31424096
-2015,COPPER,baseline,Camada,out|secondary|electr|liq_bio_ccs|M1,,,0,0
-2016,COPPER,baseline,Camada,out|secondary|electr|liq_bio|M1,,0.15688283,0.15688283,0.206751346
-2017,COPPER,baseline,Camada,out|secondary|electr|loil_cc|M1,,0.884686864,0,0
-2018,COPPER,baseline,Camada,out|secondary|electr|loil_ppl|M1,,1.117565991,0,0
-2019,COPPER,baseline,Camada,out|secondary|electr|meth_coal_ccs|M1,,0,0.000268392,0.003031255
-2020,COPPER,baseline,Camada,out|secondary|electr|meth_coal|M1,,0.037497619,0.167194082,0.613138431
-2021,COPPER,baseline,Camada,out|secondary|electr|meth_ng_ccs|M1,,0,0,0
-2022,COPPER,baseline,Camada,out|secondary|electr|meth_ng|M1,,0,0,0
-2023,COPPER,baseline,Camada,out|secondary|electr|nuc_hc|M1,,0,0,0
-2024,COPPER,baseline,Camada,out|secondary|electr|nuc_lc|M1,,0.422499985,0.422499985,0.211249992
-2025,COPPER,baseline,Camada,out|secondary|electr|solar_pv_ppl|M1,,3.292675716,14.06152844,43.95816971
-2026,COPPER,baseline,Camada,out|secondary|electr|solar_th_ppl|M1,,0,0,0
-2027,COPPER,baseline,Camada,out|secondary|electr|syn_liq_ccs|M1,,0,0,0
-2028,COPPER,baseline,Camada,out|secondary|electr|syn_liq|M1,,2.873755508,3.377102383,5.044998863
-2029,COPPER,baseline,Camada,out|secondary|electr|wind_ppf|M1,,0,0,0
-2030,COPPER,baseline,Camada,out|secondary|electr|wind_ppl|M1,,0.097568,0.097568,0.097568
-2031,COPPER,baseline,Camada,out|secondary|ethanol|eth_bal|M1,,1.380568865,1.380568865,1.819411787
-2032,COPPER,baseline,Camada,out|secondary|ethanol|eth_imp|M1,,,0,0
-2033,COPPER,baseline,Camada,out|secondary|exports|bco2_tr_dis|M1,,0,0,0
-2034,COPPER,baseline,Camada,out|secondary|exports|bio_extr_mpen|M1,,130.4365647,188.2447203,200
-2035,COPPER,baseline,Camada,out|secondary|exports|bio_ppl_co2scr|M1,,,0,0
-2036,COPPER,baseline,Camada,out|secondary|exports|c_ppl_co2scr|M1,,,0,0
-2037,COPPER,baseline,Camada,out|secondary|exports|cement_CO2|M1,,25.52265371,42.73665508,81.74658113
-2038,COPPER,baseline,Camada,out|secondary|exports|cement_co2scr|M1,,0,0,0
-2039,COPPER,baseline,Camada,out|secondary|exports|co2_tr_dis|M1,,,0.012050812,0.136103366
-2040,COPPER,baseline,Camada,out|secondary|exports|dom_total|M1,,0,0,0
-2041,COPPER,baseline,Camada,out|secondary|exports|exp_total|M1,,0,0,0
-2042,COPPER,baseline,Camada,out|secondary|exports|flaring_CO2|M1,,0,0,0
-2043,COPPER,baseline,Camada,out|secondary|exports|g_ppl_co2scr|M1,,,0,0
-2044,COPPER,baseline,Camada,out|secondary|exports|gas_extr_mpen|M1,,40.45343466,42.77309803,61.66155275
-2045,COPPER,baseline,Camada,out|secondary|exports|imp_total|M1,,0,0,0
-2046,COPPER,baseline,Camada,out|secondary|exports|oil_extr_mpen|M1,,6.675980343,23.19477086,17.99025499
-2047,COPPER,baseline,Camada,out|secondary|exports|stor_ppl|M1,,0,0,0
-2048,COPPER,baseline,Camada,out|secondary|fueloil|foil_imp|M1,,4.936998226,0,0.270066188
-2049,COPPER,baseline,Camada,out|secondary|fueloil|ref_hil|M1,,0,0.053481035,0.005049075
-2050,COPPER,baseline,Camada,out|secondary|fueloil|ref_lol|M1,,1.929939057,0,0
-2051,COPPER,baseline,Camada,out|secondary|gas|LNG_regas|M1,,0,0,0
-2052,COPPER,baseline,Camada,out|secondary|gas|coal_gas|M1,,0,0,0.661319097
-2053,COPPER,baseline,Camada,out|secondary|gas|gas_bal|M1,,26.44482348,39.19725138,61.66409266
-2054,COPPER,baseline,Camada,out|secondary|gas|gas_bio|M1,,0,0,0
-2055,COPPER,baseline,Camada,out|secondary|gas|gas_imp|M1,,0.552563126,2.157856371,9.032030875
-2056,COPPER,baseline,Camada,out|secondary|gas|h2_mix|M1,,1.536675866,7.684837926,38.35730412
-2057,COPPER,baseline,Camada,out|secondary|gas|landfill_ele|M1,,0,0,0
-2058,COPPER,baseline,Camada,out|secondary|hydrogen|h2_bio_ccs|M1,,,0,0
-2059,COPPER,baseline,Camada,out|secondary|hydrogen|h2_bio|M1,,0.542062251,0.542062251,0
-2060,COPPER,baseline,Camada,out|secondary|hydrogen|h2_coal_ccs|M1,,0,0,0
-2061,COPPER,baseline,Camada,out|secondary|hydrogen|h2_coal|M1,,0.994613615,7.142775676,46.64353887
-2062,COPPER,baseline,Camada,out|secondary|hydrogen|h2_elec|M1,,0,0,0
-2063,COPPER,baseline,Camada,out|secondary|hydrogen|h2_smr_ccs|M1,,0,0,0
-2064,COPPER,baseline,Camada,out|secondary|hydrogen|h2_smr|M1,,0,0,0
-2065,COPPER,baseline,Camada,out|secondary|hydrogen|lh2_regas|M1,,,,0
-2066,COPPER,baseline,Camada,out|secondary|lh2|lh2_bal|M1,,0,0,5.197362506
-2067,COPPER,baseline,Camada,out|secondary|lh2|lh2_imp|M1,,,,0
-2068,COPPER,baseline,Camada,out|secondary|lightoil|loil_imp|M1,,5.172072874,0,0
-2069,COPPER,baseline,Camada,out|secondary|lightoil|ref_hil|M1,,0,0.96265864,0.090883359
-2070,COPPER,baseline,Camada,out|secondary|lightoil|ref_lol|M1,,4.503190878,0,0
-2071,COPPER,baseline,Camada,out|secondary|lightoil|syn_liq_ccs|M1,,0,0,0
-2072,COPPER,baseline,Camada,out|secondary|lightoil|syn_liq|M1,,21.07420643,24.76541674,36.99665722
-2073,COPPER,baseline,Camada,out|secondary|methanol|meth_bal|M1,,0.974938048,8.328656772,16.0992239
-2074,COPPER,baseline,Camada,out|secondary|methanol|meth_imp|M1,,,0,0
-2075,COPPER,baseline,Camada,out|secondary|u5|u5_imp|M1,,0.408557488,0.408557488,0.204278744
-2076,COPPER,baseline,Camada,Useful Energy|i_feed|ethanol_fs|M1,,0.356942401,0,0
-2077,COPPER,baseline,Camada,Useful Energy|i_feed|gas_fs|M1,,4.074394282,7.531185507,13.80732522
-2078,COPPER,baseline,Camada,Useful Energy|i_feed|loil_fs|M1,,0.295470187,0,0
-2079,COPPER,baseline,Camada,Useful Energy|i_feed|methanol_fs|M1,,0.356942401,0,0
-2080,COPPER,baseline,Camada,Useful Energy|i_spec|h2_fc_I|M1,,,,0
-2081,COPPER,baseline,Camada,Useful Energy|i_spec|sp_coal_I|M1,,2.988425155,9.840495139,26.51235916
-2082,COPPER,baseline,Camada,Useful Energy|i_spec|sp_el_I|M1,,3.209649627,0.992526998,0
-2083,COPPER,baseline,Camada,Useful Energy|i_spec|sp_eth_I|M1,,0,0,0
-2084,COPPER,baseline,Camada,Useful Energy|i_spec|sp_liq_I|M1,,0,0,0
-2085,COPPER,baseline,Camada,Useful Energy|i_spec|sp_meth_I|M1,,0,0,0
-2086,COPPER,baseline,Camada,Useful Energy|i_therm|biomass_i|M1,,8.480091205,8.317403923,0
-2087,COPPER,baseline,Camada,Useful Energy|i_therm|coal_i|M1,,7.096440011,20.67184867,61.50457032
-2088,COPPER,baseline,Camada,Useful Energy|i_therm|elec_i|M1,,0,0,0
-2089,COPPER,baseline,Camada,Useful Energy|i_therm|eth_i|M1,,0.496931492,0,0
-2090,COPPER,baseline,Camada,Useful Energy|i_therm|foil_i|M1,,0.003512698,0.016059842,0.193378526
-2091,COPPER,baseline,Camada,Useful Energy|i_therm|gas_i|M1,,8.315695682,3.57671842,0
-2092,COPPER,baseline,Camada,Useful Energy|i_therm|h2_fc_I|M1,,,,0
-2093,COPPER,baseline,Camada,Useful Energy|i_therm|h2_i|M1,,,,0
-2094,COPPER,baseline,Camada,Useful Energy|i_therm|heat_i|M1,,0.227948382,0.557202252,0
-2095,COPPER,baseline,Camada,Useful Energy|i_therm|hp_el_i|M1,,0,0,0
-2096,COPPER,baseline,Camada,Useful Energy|i_therm|hp_gas_i|M1,,0,2.452299578,0
-2097,COPPER,baseline,Camada,Useful Energy|i_therm|loil_i|M1,,0,0.098459415,3.699315814
-2098,COPPER,baseline,Camada,Useful Energy|i_therm|meth_i|M1,,0,1.26408252,0
-2099,COPPER,baseline,Camada,Useful Energy|i_therm|solar_i|M1,,0.902034236,5.782580461,16.34931647
-2100,COPPER,baseline,Camada,Useful Energy|non-comm|biomass_nc|M1,,4.783147868,5.147610908,3.570573801
-2101,COPPER,baseline,Camada,Useful Energy|nt_cooking|electr_stove|M1,,0,0,0
-2102,COPPER,baseline,Camada,Useful Energy|nt_cooking|gas_stove|M1,,0,2.320614544,8.558502068
-2103,COPPER,baseline,Camada,Useful Energy|nt_cooking|ntbiom_stove|M1,,1,1,1
-2104,COPPER,baseline,Camada,Useful Energy|nt_cooking|oil_stove|M1,,1.141184041,0,0
-2105,COPPER,baseline,Camada,Useful Energy|rc_spec|h2_fc_RC|M1,,,,0.019928406
-2106,COPPER,baseline,Camada,Useful Energy|rc_spec|sp_el_RC|M1,,3.40891982,6.616464873,15.15834002
-2107,COPPER,baseline,Camada,Useful Energy|rc_therm|biomass_rc|M1,,22.36116591,50.98632121,86.39218623
-2108,COPPER,baseline,Camada,Useful Energy|rc_therm|coal_rc|M1,,0,0,0
-2109,COPPER,baseline,Camada,Useful Energy|rc_therm|eth_rc|M1,,0.108520944,1.079742976,0
-2110,COPPER,baseline,Camada,Useful Energy|rc_therm|foil_rc|M1,,0,0,0
-2111,COPPER,baseline,Camada,Useful Energy|rc_therm|gas_rc|M1,,4.737860686,8.58538962,20.68894014
-2112,COPPER,baseline,Camada,Useful Energy|rc_therm|h2_fc_RC|M1,,,,0.019928406
-2113,COPPER,baseline,Camada,Useful Energy|rc_therm|h2_rc|M1,,,,2.430688463
-2114,COPPER,baseline,Camada,Useful Energy|rc_therm|heat_rc|M1,,0.065456599,1.207238698,20.81768661
-2115,COPPER,baseline,Camada,Useful Energy|rc_therm|hp_el_rc|M1,,0.108520944,1.485720547,29.5254216
-2116,COPPER,baseline,Camada,Useful Energy|rc_therm|hp_gas_rc|M1,,0.108520944,1.485720547,51.67203821
-2117,COPPER,baseline,Camada,Useful Energy|rc_therm|loil_rc|M1,,1.615627848,1.783610555,12.1284024
-2118,COPPER,baseline,Camada,Useful Energy|rc_therm|meth_rc|M1,,0.108520944,1.485720547,6.002617697
-2119,COPPER,baseline,Camada,Useful Energy|rc_therm|solar_rc|M1,,0.108520944,1.485720547,60.43834013
-2120,COPPER,baseline,Camada,Useful Energy|t_cooking|biom_stove|M1,,3.574392213,3.439204334,0
-2121,COPPER,baseline,Camada,Useful Energy|transport|coal_trp|M1,,0,0,0
-2122,COPPER,baseline,Camada,Useful Energy|transport|elec_trp|M1,,0.002259623,4.202036529,37.75109076
-2123,COPPER,baseline,Camada,Useful Energy|transport|eth_fc_trp|M1,,0.357004386,0,2.701826555
-2124,COPPER,baseline,Camada,Useful Energy|transport|eth_ic_trp|M1,,0,0,0
-2125,COPPER,baseline,Camada,Useful Energy|transport|foil_trp|M1,,0,0,0
-2126,COPPER,baseline,Camada,Useful Energy|transport|gas_trp|M1,,0.956764716,2.35427737,0
-2127,COPPER,baseline,Camada,Useful Energy|transport|h2_fc_trp|M1,,,,8.887489143
-2128,COPPER,baseline,Camada,Useful Energy|transport|loil_trp|M1,,20.58201373,22.0715827,12.847282
-2129,COPPER,baseline,Camada,Useful Energy|transport|meth_fc_trp|M1,,0.698183379,7.206173837,13.31449306
-2130,COPPER,baseline,Camada,Useful Energy|transport|meth_ic_trp|M1,,0,0,0
-2131,COPPER,baseline,Camada,out|export|coal|coal_exp|M1,,,,
-2132,COPPER,baseline,Camada,out|export|crudeoil|oil_exp|M1,,6.675980343,23.19477086,17.99025499
-2133,COPPER,baseline,Camada,out|export|electr|elec_exp|M1,,,,
-2134,COPPER,baseline,Camada,out|export|ethanol|eth_exp|M1,,,0,0
-2135,COPPER,baseline,Camada,out|export|fueloil|foil_exp|M1,,,,
-2136,COPPER,baseline,Camada,out|export|lh2|lh2_exp|M1,,,,0
-2137,COPPER,baseline,Camada,out|export|lightoil|loil_exp|M1,,,,
-2138,COPPER,baseline,Camada,out|export|methanol|meth_exp|M1,,,0,0
-2139,COPPER,baseline,Camada,out|stocks|puq|nuc_hc|M1,,0,0,0
-2140,COPPER,baseline,Camada,out|stocks|puq|nuc_lc|M1,,0.094217499,0.094217499,0.047108749
-2141,COPPER,baseline,Camada,out|stocks|u5q|nuc_hc|M1,,0,0,0
-2142,COPPER,baseline,Camada,out|stocks|u5q|nuc_lc|M1,,0.117454994,0.117454994,0.058727497
-2143,COPPER,baseline,Camada,out|stocks|uq|nuc_hc|M1,,0,0,0
-2144,COPPER,baseline,Camada,out|stocks|uq|nuc_lc|M1,,90.41499668,90.41499668,45.20749834
+0,COPPER,CTax0,British Columbia,capacity|gas cc,MW,480.2,1411.176759,3692.836606
+1,COPPER,CTax0,British Columbia,capacity|gas sc,MW,46,0,0
+2,COPPER,CTax0,British Columbia,capacity|coal,MW,0,0,0
+3,COPPER,CTax0,British Columbia,capacity|nuclear,MW,0,0,0
+4,COPPER,CTax0,British Columbia,capacity|hydro,MW,16577.33,0,0
+5,COPPER,CTax0,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+6,COPPER,CTax0,British Columbia,capacity|solar,MW,1.05,1.05,1.05
+7,COPPER,CTax0,British Columbia,capacity|waste,MW,1092.84,0,0
+8,COPPER,CTax0,British Columbia,capacity|diesel,MW,0,0,0
+9,COPPER,CTax50,British Columbia,capacity|gas cc,MW,480.2,677.6991354,3354.741021
+10,COPPER,CTax50,British Columbia,capacity|gas sc,MW,46,0,0
+11,COPPER,CTax50,British Columbia,capacity|coal,MW,0,0,0
+12,COPPER,CTax50,British Columbia,capacity|nuclear,MW,0,0,0
+13,COPPER,CTax50,British Columbia,capacity|hydro,MW,16577.33,0,0
+14,COPPER,CTax50,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+15,COPPER,CTax50,British Columbia,capacity|solar,MW,1.05,1.05,1.05
+16,COPPER,CTax50,British Columbia,capacity|waste,MW,1092.84,356.04,244.34
+17,COPPER,CTax50,British Columbia,capacity|diesel,MW,0,0,0
+18,COPPER,CTax100,British Columbia,capacity|gas cc,MW,480.2,598.0801606,2360.087256
+19,COPPER,CTax100,British Columbia,capacity|gas sc,MW,46,0,0
+20,COPPER,CTax100,British Columbia,capacity|coal,MW,0,0,0
+21,COPPER,CTax100,British Columbia,capacity|nuclear,MW,0,0,0
+22,COPPER,CTax100,British Columbia,capacity|hydro,MW,16577.33,0,0
+23,COPPER,CTax100,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+24,COPPER,CTax100,British Columbia,capacity|solar,MW,1.05,1.05,2.1
+25,COPPER,CTax100,British Columbia,capacity|waste,MW,1092.84,356.04,244.34
+26,COPPER,CTax100,British Columbia,capacity|diesel,MW,0,0,0
+27,COPPER,CTax150,British Columbia,capacity|gas cc,MW,480.2,480.2,480.2
+28,COPPER,CTax150,British Columbia,capacity|gas sc,MW,46,0,0
+29,COPPER,CTax150,British Columbia,capacity|coal,MW,0,0,0
+30,COPPER,CTax150,British Columbia,capacity|nuclear,MW,0,0,0
+31,COPPER,CTax150,British Columbia,capacity|hydro,MW,16577.33,0,0
+32,COPPER,CTax150,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+33,COPPER,CTax150,British Columbia,capacity|solar,MW,1.05,1.05,2.1
+34,COPPER,CTax150,British Columbia,capacity|waste,MW,1092.84,356.04,244.34
+35,COPPER,CTax150,British Columbia,capacity|diesel,MW,0,0,0
+36,COPPER,CTax200,British Columbia,capacity|gas cc,MW,480.2,1050.096759,3409.208456
+37,COPPER,CTax200,British Columbia,capacity|gas sc,MW,46,0,0
+38,COPPER,CTax200,British Columbia,capacity|coal,MW,0,0,0
+39,COPPER,CTax200,British Columbia,capacity|nuclear,MW,0,0,0
+40,COPPER,CTax200,British Columbia,capacity|hydro,MW,16577.33,0,0
+41,COPPER,CTax200,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+42,COPPER,CTax200,British Columbia,capacity|solar,MW,1.05,1.05,1.05
+43,COPPER,CTax200,British Columbia,capacity|waste,MW,1092.84,356.04,244.34
+44,COPPER,CTax200,British Columbia,capacity|diesel,MW,0,0,0
+45,COPPER,CTax0,Alberta,capacity|gas cc,MW,6781,9810.574979,15738.92733
+46,COPPER,CTax0,Alberta,capacity|gas sc,MW,923.4,0,0
+47,COPPER,CTax0,Alberta,capacity|coal,MW,5066,3270,1610
+48,COPPER,CTax0,Alberta,capacity|nuclear,MW,0,0,0
+49,COPPER,CTax0,Alberta,capacity|hydro,MW,907.4,0,0
+50,COPPER,CTax0,Alberta,capacity|wind,MW,1555.8,1229.3,1229.3
+51,COPPER,CTax0,Alberta,capacity|solar,MW,19,19,19
+52,COPPER,CTax0,Alberta,capacity|waste,MW,423,0,-2.23E-11
+53,COPPER,CTax0,Alberta,capacity|diesel,MW,0,0,0
+54,COPPER,CTax50,Alberta,capacity|gas cc,MW,6781,11083.44738,14170.10269
+55,COPPER,CTax50,Alberta,capacity|gas sc,MW,923.4,0,426.8108805
+56,COPPER,CTax50,Alberta,capacity|coal,MW,5066,0,0
+57,COPPER,CTax50,Alberta,capacity|nuclear,MW,0,0,0
+58,COPPER,CTax50,Alberta,capacity|hydro,MW,907.4,0,0
+59,COPPER,CTax50,Alberta,capacity|wind,MW,1555.8,6381.16432,7413.225376
+60,COPPER,CTax50,Alberta,capacity|solar,MW,19,19,19
+61,COPPER,CTax50,Alberta,capacity|waste,MW,423,423,423
+62,COPPER,CTax50,Alberta,capacity|diesel,MW,0,0,0
+63,COPPER,CTax100,Alberta,capacity|gas cc,MW,6781,6482,6482
+64,COPPER,CTax100,Alberta,capacity|gas sc,MW,923.4,923.4,923.4
+65,COPPER,CTax100,Alberta,capacity|coal,MW,5066,0,0
+66,COPPER,CTax100,Alberta,capacity|nuclear,MW,0,0,0
+67,COPPER,CTax100,Alberta,capacity|hydro,MW,907.4,0,0
+68,COPPER,CTax100,Alberta,capacity|wind,MW,1555.8,10138.19026,12354.67983
+69,COPPER,CTax100,Alberta,capacity|solar,MW,19,19,38
+70,COPPER,CTax100,Alberta,capacity|waste,MW,423,423,423
+71,COPPER,CTax100,Alberta,capacity|diesel,MW,0,0,0
+72,COPPER,CTax150,Alberta,capacity|gas cc,MW,6781,6482,6482
+73,COPPER,CTax150,Alberta,capacity|gas sc,MW,923.4,0,0
+74,COPPER,CTax150,Alberta,capacity|coal,MW,5066,0,0
+75,COPPER,CTax150,Alberta,capacity|nuclear,MW,0,0,0
+76,COPPER,CTax150,Alberta,capacity|hydro,MW,907.4,0,0
+77,COPPER,CTax150,Alberta,capacity|wind,MW,1555.8,9737.090127,13726.39228
+78,COPPER,CTax150,Alberta,capacity|solar,MW,19,19,38
+79,COPPER,CTax150,Alberta,capacity|waste,MW,423,423,423
+80,COPPER,CTax150,Alberta,capacity|diesel,MW,0,0,0
+81,COPPER,CTax200,Alberta,capacity|gas cc,MW,6781,12949.12449,16896.14688
+82,COPPER,CTax200,Alberta,capacity|gas sc,MW,923.4,0,0
+83,COPPER,CTax200,Alberta,capacity|coal,MW,5066,0,0
+84,COPPER,CTax200,Alberta,capacity|nuclear,MW,0,0,0
+85,COPPER,CTax200,Alberta,capacity|hydro,MW,907.4,0,0
+86,COPPER,CTax200,Alberta,capacity|wind,MW,1555.8,1578.3,1920.3
+87,COPPER,CTax200,Alberta,capacity|solar,MW,19,19,19
+88,COPPER,CTax200,Alberta,capacity|waste,MW,423,423,423
+89,COPPER,CTax200,Alberta,capacity|diesel,MW,0,0,0
+90,COPPER,CTax0,Saskatchewan,capacity|gas cc,MW,1048,1732.440839,3093.024022
+91,COPPER,CTax0,Saskatchewan,capacity|gas sc,MW,707,0,0
+92,COPPER,CTax0,Saskatchewan,capacity|coal,MW,1928,1374,1374
+93,COPPER,CTax0,Saskatchewan,capacity|nuclear,MW,0,0,0
+94,COPPER,CTax0,Saskatchewan,capacity|hydro,MW,888,0,0
+95,COPPER,CTax0,Saskatchewan,capacity|wind,MW,221,503.5,503.5
+96,COPPER,CTax0,Saskatchewan,capacity|solar,MW,0,60,60
+97,COPPER,CTax0,Saskatchewan,capacity|waste,MW,20,0,-6.79E-13
+98,COPPER,CTax0,Saskatchewan,capacity|diesel,MW,0,0,0
+99,COPPER,CTax50,Saskatchewan,capacity|gas cc,MW,1048,1398,1398
+100,COPPER,CTax50,Saskatchewan,capacity|gas sc,MW,707,546.8795031,707
+101,COPPER,CTax50,Saskatchewan,capacity|coal,MW,1928,0,0
+102,COPPER,CTax50,Saskatchewan,capacity|nuclear,MW,0,0,0
+103,COPPER,CTax50,Saskatchewan,capacity|hydro,MW,888,0,0
+104,COPPER,CTax50,Saskatchewan,capacity|wind,MW,221,4178.337448,7502.004696
+105,COPPER,CTax50,Saskatchewan,capacity|solar,MW,0,60,60
+106,COPPER,CTax50,Saskatchewan,capacity|waste,MW,20,20,20
+107,COPPER,CTax50,Saskatchewan,capacity|diesel,MW,0,0,0
+108,COPPER,CTax100,Saskatchewan,capacity|gas cc,MW,1048,1398,1398
+109,COPPER,CTax100,Saskatchewan,capacity|gas sc,MW,707,425.6381233,707
+110,COPPER,CTax100,Saskatchewan,capacity|coal,MW,1928,0,0
+111,COPPER,CTax100,Saskatchewan,capacity|nuclear,MW,0,0,0
+112,COPPER,CTax100,Saskatchewan,capacity|hydro,MW,888,0,0
+113,COPPER,CTax100,Saskatchewan,capacity|wind,MW,221,12476.87612,22446.10253
+114,COPPER,CTax100,Saskatchewan,capacity|solar,MW,0,60,68.35272648
+115,COPPER,CTax100,Saskatchewan,capacity|waste,MW,20,20,20
+116,COPPER,CTax100,Saskatchewan,capacity|diesel,MW,0,0,0
+117,COPPER,CTax150,Saskatchewan,capacity|gas cc,MW,1048,0,1398
+118,COPPER,CTax150,Saskatchewan,capacity|gas sc,MW,707,0,0
+119,COPPER,CTax150,Saskatchewan,capacity|coal,MW,1928,0,0
+120,COPPER,CTax150,Saskatchewan,capacity|nuclear,MW,0,0,0
+121,COPPER,CTax150,Saskatchewan,capacity|hydro,MW,888,0,0
+122,COPPER,CTax150,Saskatchewan,capacity|wind,MW,221,20433.05369,29020.27459
+123,COPPER,CTax150,Saskatchewan,capacity|solar,MW,0,60,60
+124,COPPER,CTax150,Saskatchewan,capacity|waste,MW,20,20,20
+125,COPPER,CTax150,Saskatchewan,capacity|diesel,MW,0,0,0
+126,COPPER,CTax200,Saskatchewan,capacity|gas cc,MW,1048,3047.094863,4160.161118
+127,COPPER,CTax200,Saskatchewan,capacity|gas sc,MW,707,0,0
+128,COPPER,CTax200,Saskatchewan,capacity|coal,MW,1928,0,0
+129,COPPER,CTax200,Saskatchewan,capacity|nuclear,MW,0,0,0
+130,COPPER,CTax200,Saskatchewan,capacity|hydro,MW,888,0,0
+131,COPPER,CTax200,Saskatchewan,capacity|wind,MW,221,675.5,1179
+132,COPPER,CTax200,Saskatchewan,capacity|solar,MW,0,60,60
+133,COPPER,CTax200,Saskatchewan,capacity|waste,MW,20,20,20
+134,COPPER,CTax200,Saskatchewan,capacity|diesel,MW,0,0,0
+135,COPPER,CTax0,Manitoba,capacity|gas cc,MW,0,206.0689057,788.244375
+136,COPPER,CTax0,Manitoba,capacity|gas sc,MW,412,27.11748193,0
+137,COPPER,CTax0,Manitoba,capacity|coal,MW,0,0,0
+138,COPPER,CTax0,Manitoba,capacity|nuclear,MW,0,0,0
+139,COPPER,CTax0,Manitoba,capacity|hydro,MW,4790,0,0
+140,COPPER,CTax0,Manitoba,capacity|wind,MW,258,258,396
+141,COPPER,CTax0,Manitoba,capacity|solar,MW,0,0,0
+142,COPPER,CTax0,Manitoba,capacity|waste,MW,0,0,0
+143,COPPER,CTax0,Manitoba,capacity|diesel,MW,0,0,0
+144,COPPER,CTax50,Manitoba,capacity|gas cc,MW,0,0,0
+145,COPPER,CTax50,Manitoba,capacity|gas sc,MW,412,0,88.26854818
+146,COPPER,CTax50,Manitoba,capacity|coal,MW,0,0,0
+147,COPPER,CTax50,Manitoba,capacity|nuclear,MW,0,0,0
+148,COPPER,CTax50,Manitoba,capacity|hydro,MW,4790,0,0
+149,COPPER,CTax50,Manitoba,capacity|wind,MW,258,959.6241997,2424.712071
+150,COPPER,CTax50,Manitoba,capacity|solar,MW,0,0,0
+151,COPPER,CTax50,Manitoba,capacity|waste,MW,0,0,0
+152,COPPER,CTax50,Manitoba,capacity|diesel,MW,0,0,0
+153,COPPER,CTax100,Manitoba,capacity|gas cc,MW,0,0,0
+154,COPPER,CTax100,Manitoba,capacity|gas sc,MW,412,0,412
+155,COPPER,CTax100,Manitoba,capacity|coal,MW,0,0,0
+156,COPPER,CTax100,Manitoba,capacity|nuclear,MW,0,0,0
+157,COPPER,CTax100,Manitoba,capacity|hydro,MW,4790,0,0
+158,COPPER,CTax100,Manitoba,capacity|wind,MW,258,2362.373923,5058.303298
+159,COPPER,CTax100,Manitoba,capacity|solar,MW,0,0,0
+160,COPPER,CTax100,Manitoba,capacity|waste,MW,0,0,0
+161,COPPER,CTax100,Manitoba,capacity|diesel,MW,0,0,0
+162,COPPER,CTax150,Manitoba,capacity|gas cc,MW,0,0,0
+163,COPPER,CTax150,Manitoba,capacity|gas sc,MW,412,0,0
+164,COPPER,CTax150,Manitoba,capacity|coal,MW,0,0,0
+165,COPPER,CTax150,Manitoba,capacity|nuclear,MW,0,0,0
+166,COPPER,CTax150,Manitoba,capacity|hydro,MW,4790,0,0
+167,COPPER,CTax150,Manitoba,capacity|wind,MW,258,4378.159387,4948.424971
+168,COPPER,CTax150,Manitoba,capacity|solar,MW,0,0,0
+169,COPPER,CTax150,Manitoba,capacity|waste,MW,0,0,0
+170,COPPER,CTax150,Manitoba,capacity|diesel,MW,0,0,0
+171,COPPER,CTax200,Manitoba,capacity|gas cc,MW,0,129.7372768,316.6109865
+172,COPPER,CTax200,Manitoba,capacity|gas sc,MW,412,31.25946886,0
+173,COPPER,CTax200,Manitoba,capacity|coal,MW,0,0,0
+174,COPPER,CTax200,Manitoba,capacity|nuclear,MW,0,0,0
+175,COPPER,CTax200,Manitoba,capacity|hydro,MW,4790,0,0
+176,COPPER,CTax200,Manitoba,capacity|wind,MW,258,393.9596696,1349.514678
+177,COPPER,CTax200,Manitoba,capacity|solar,MW,0,0,0
+178,COPPER,CTax200,Manitoba,capacity|waste,MW,0,0,0
+179,COPPER,CTax200,Manitoba,capacity|diesel,MW,0,0,0
+180,COPPER,CTax0,Ontario,capacity|gas cc,MW,2464.779,1919.847553,4732.248897
+181,COPPER,CTax0,Ontario,capacity|gas sc,MW,8336.15,2844.45,900
+182,COPPER,CTax0,Ontario,capacity|coal,MW,0,0,0
+183,COPPER,CTax0,Ontario,capacity|nuclear,MW,12139,13020,13020
+184,COPPER,CTax0,Ontario,capacity|hydro,MW,9545.743,0,0
+185,COPPER,CTax0,Ontario,capacity|wind,MW,5220.67,4404.87,4840.97
+186,COPPER,CTax0,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+187,COPPER,CTax0,Ontario,capacity|waste,MW,632.35,0,0
+188,COPPER,CTax0,Ontario,capacity|diesel,MW,965.5,0,0
+189,COPPER,CTax50,Ontario,capacity|gas cc,MW,2464.779,1410.679,974.4799656
+190,COPPER,CTax50,Ontario,capacity|gas sc,MW,8336.15,2723.328785,900
+191,COPPER,CTax50,Ontario,capacity|coal,MW,0,0,0
+192,COPPER,CTax50,Ontario,capacity|nuclear,MW,12139,13020,13020
+193,COPPER,CTax50,Ontario,capacity|hydro,MW,9545.743,0,0
+194,COPPER,CTax50,Ontario,capacity|wind,MW,5220.67,5465.189124,16121.50932
+195,COPPER,CTax50,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+196,COPPER,CTax50,Ontario,capacity|waste,MW,632.35,322.85,246.5
+197,COPPER,CTax50,Ontario,capacity|diesel,MW,965.5,0,0
+198,COPPER,CTax100,Ontario,capacity|gas cc,MW,2464.779,1410.679,1202.822818
+199,COPPER,CTax100,Ontario,capacity|gas sc,MW,8336.15,2723.328785,900
+200,COPPER,CTax100,Ontario,capacity|coal,MW,0,0,0
+201,COPPER,CTax100,Ontario,capacity|nuclear,MW,12139,13020,13020
+202,COPPER,CTax100,Ontario,capacity|hydro,MW,9545.743,0,0
+203,COPPER,CTax100,Ontario,capacity|wind,MW,5220.67,5462.990098,14919.47755
+204,COPPER,CTax100,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+205,COPPER,CTax100,Ontario,capacity|waste,MW,632.35,322.85,246.5
+206,COPPER,CTax100,Ontario,capacity|diesel,MW,965.5,0,0
+207,COPPER,CTax150,Ontario,capacity|gas cc,MW,2464.779,1410.679,1206.916182
+208,COPPER,CTax150,Ontario,capacity|gas sc,MW,8336.15,2723.328785,900
+209,COPPER,CTax150,Ontario,capacity|coal,MW,0,0,0
+210,COPPER,CTax150,Ontario,capacity|nuclear,MW,12139,13020,13020
+211,COPPER,CTax150,Ontario,capacity|hydro,MW,9545.743,0,0
+212,COPPER,CTax150,Ontario,capacity|wind,MW,5220.67,5464.396267,14789.03273
+213,COPPER,CTax150,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+214,COPPER,CTax150,Ontario,capacity|waste,MW,632.35,322.85,246.5
+215,COPPER,CTax150,Ontario,capacity|diesel,MW,965.5,0,0
+216,COPPER,CTax200,Ontario,capacity|gas cc,MW,2464.779,1487.301005,3672.213563
+217,COPPER,CTax200,Ontario,capacity|gas sc,MW,8336.15,2723.328785,900
+218,COPPER,CTax200,Ontario,capacity|coal,MW,0,0,0
+219,COPPER,CTax200,Ontario,capacity|nuclear,MW,12139,13020,13020
+220,COPPER,CTax200,Ontario,capacity|hydro,MW,9545.743,0,0
+221,COPPER,CTax200,Ontario,capacity|wind,MW,5220.67,5142.677222,8066.498719
+222,COPPER,CTax200,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+223,COPPER,CTax200,Ontario,capacity|waste,MW,632.35,322.85,246.5
+224,COPPER,CTax200,Ontario,capacity|diesel,MW,965.5,0,0
+225,COPPER,CTax0,New Brunswick,capacity|gas cc,MW,416,358.3900317,1378.132527
+226,COPPER,CTax0,New Brunswick,capacity|gas sc,MW,0,0,0
+227,COPPER,CTax0,New Brunswick,capacity|coal,MW,466,466,0
+228,COPPER,CTax0,New Brunswick,capacity|nuclear,MW,630,630,630
+229,COPPER,CTax0,New Brunswick,capacity|hydro,MW,945,0,0
+230,COPPER,CTax0,New Brunswick,capacity|wind,MW,294,150,150
+231,COPPER,CTax0,New Brunswick,capacity|solar,MW,0,0,0
+232,COPPER,CTax0,New Brunswick,capacity|waste,MW,130.7,0,0
+233,COPPER,CTax0,New Brunswick,capacity|diesel,MW,1472,1132.958819,5
+234,COPPER,CTax50,New Brunswick,capacity|gas cc,MW,416,533.4385616,1408.847298
+235,COPPER,CTax50,New Brunswick,capacity|gas sc,MW,0,0,0
+236,COPPER,CTax50,New Brunswick,capacity|coal,MW,466,0,0
+237,COPPER,CTax50,New Brunswick,capacity|nuclear,MW,630,630,630
+238,COPPER,CTax50,New Brunswick,capacity|hydro,MW,945,0,0
+239,COPPER,CTax50,New Brunswick,capacity|wind,MW,294,150,150
+240,COPPER,CTax50,New Brunswick,capacity|solar,MW,0,0,0
+241,COPPER,CTax50,New Brunswick,capacity|waste,MW,130.7,130.7,130.7
+242,COPPER,CTax50,New Brunswick,capacity|diesel,MW,1472,799.8471302,5
+243,COPPER,CTax100,New Brunswick,capacity|gas cc,MW,416,508.2995341,1400.674685
+244,COPPER,CTax100,New Brunswick,capacity|gas sc,MW,0,0,0
+245,COPPER,CTax100,New Brunswick,capacity|coal,MW,466,0,0
+246,COPPER,CTax100,New Brunswick,capacity|nuclear,MW,630,630,630
+247,COPPER,CTax100,New Brunswick,capacity|hydro,MW,945,0,0
+248,COPPER,CTax100,New Brunswick,capacity|wind,MW,294,150,150
+249,COPPER,CTax100,New Brunswick,capacity|solar,MW,0,0,0
+250,COPPER,CTax100,New Brunswick,capacity|waste,MW,130.7,130.7,130.7
+251,COPPER,CTax100,New Brunswick,capacity|diesel,MW,1472,823.6017999,5
+252,COPPER,CTax150,New Brunswick,capacity|gas cc,MW,416,553.1485349,1392.154089
+253,COPPER,CTax150,New Brunswick,capacity|gas sc,MW,0,0,0
+254,COPPER,CTax150,New Brunswick,capacity|coal,MW,466,0,0
+255,COPPER,CTax150,New Brunswick,capacity|nuclear,MW,630,630,630
+256,COPPER,CTax150,New Brunswick,capacity|hydro,MW,945,0,0
+257,COPPER,CTax150,New Brunswick,capacity|wind,MW,294,150,150
+258,COPPER,CTax150,New Brunswick,capacity|solar,MW,0,0,0
+259,COPPER,CTax150,New Brunswick,capacity|waste,MW,130.7,130.7,130.7
+260,COPPER,CTax150,New Brunswick,capacity|diesel,MW,1472,775.6874728,5
+261,COPPER,CTax200,New Brunswick,capacity|gas cc,MW,416,562.3073164,1162.14299
+262,COPPER,CTax200,New Brunswick,capacity|gas sc,MW,0,0,0
+263,COPPER,CTax200,New Brunswick,capacity|coal,MW,466,0,0
+264,COPPER,CTax200,New Brunswick,capacity|nuclear,MW,630,630,630
+265,COPPER,CTax200,New Brunswick,capacity|hydro,MW,945,0,0
+266,COPPER,CTax200,New Brunswick,capacity|wind,MW,294,150,150
+267,COPPER,CTax200,New Brunswick,capacity|solar,MW,0,0,0
+268,COPPER,CTax200,New Brunswick,capacity|waste,MW,130.7,130.7,130.7
+269,COPPER,CTax200,New Brunswick,capacity|diesel,MW,1472,1117.878193,5
+270,COPPER,CTax0,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+271,COPPER,CTax0,Newfoundland and Labrador,capacity|gas sc,MW,334.4,295.7,295.7
+272,COPPER,CTax0,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+273,COPPER,CTax0,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+274,COPPER,CTax0,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+275,COPPER,CTax0,Newfoundland and Labrador,capacity|wind,MW,0,0,0
+276,COPPER,CTax0,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+277,COPPER,CTax0,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+278,COPPER,CTax0,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+279,COPPER,CTax50,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+280,COPPER,CTax50,Newfoundland and Labrador,capacity|gas sc,MW,334.4,139.5020491,295.7
+281,COPPER,CTax50,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+282,COPPER,CTax50,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+283,COPPER,CTax50,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+284,COPPER,CTax50,Newfoundland and Labrador,capacity|wind,MW,0,27,1119.893473
+285,COPPER,CTax50,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+286,COPPER,CTax50,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+287,COPPER,CTax50,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+288,COPPER,CTax100,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+289,COPPER,CTax100,Newfoundland and Labrador,capacity|gas sc,MW,334.4,89.34221038,295.7
+290,COPPER,CTax100,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+291,COPPER,CTax100,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+292,COPPER,CTax100,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+293,COPPER,CTax100,Newfoundland and Labrador,capacity|wind,MW,0,27,1119.893473
+294,COPPER,CTax100,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+295,COPPER,CTax100,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+296,COPPER,CTax100,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+297,COPPER,CTax150,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+298,COPPER,CTax150,Newfoundland and Labrador,capacity|gas sc,MW,334.4,70.60698481,295.7
+299,COPPER,CTax150,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+300,COPPER,CTax150,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+301,COPPER,CTax150,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+302,COPPER,CTax150,Newfoundland and Labrador,capacity|wind,MW,0,27,1119.893473
+303,COPPER,CTax150,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+304,COPPER,CTax150,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+305,COPPER,CTax150,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+306,COPPER,CTax200,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+307,COPPER,CTax200,Newfoundland and Labrador,capacity|gas sc,MW,334.4,236.2980863,295.7
+308,COPPER,CTax200,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+309,COPPER,CTax200,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+310,COPPER,CTax200,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+311,COPPER,CTax200,Newfoundland and Labrador,capacity|wind,MW,0,0,0
+312,COPPER,CTax200,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+313,COPPER,CTax200,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+314,COPPER,CTax200,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+315,COPPER,CTax0,Nova Scotia,capacity|gas cc,MW,143,143,938.998261
+316,COPPER,CTax0,Nova Scotia,capacity|gas sc,MW,204,204,204
+317,COPPER,CTax0,Nova Scotia,capacity|coal,MW,1228,852.8820768,0
+318,COPPER,CTax0,Nova Scotia,capacity|nuclear,MW,0,0,0
+319,COPPER,CTax0,Nova Scotia,capacity|hydro,MW,395.65,0,0
+320,COPPER,CTax0,Nova Scotia,capacity|wind,MW,609.12,568.22,568.22
+321,COPPER,CTax0,Nova Scotia,capacity|solar,MW,0,0,0
+322,COPPER,CTax0,Nova Scotia,capacity|waste,MW,94.2,0,0
+323,COPPER,CTax0,Nova Scotia,capacity|diesel,MW,350,0,0
+324,COPPER,CTax50,Nova Scotia,capacity|gas cc,MW,143,143,143
+325,COPPER,CTax50,Nova Scotia,capacity|gas sc,MW,204,204,204
+326,COPPER,CTax50,Nova Scotia,capacity|coal,MW,1228,0,0
+327,COPPER,CTax50,Nova Scotia,capacity|nuclear,MW,0,0,0
+328,COPPER,CTax50,Nova Scotia,capacity|hydro,MW,395.65,0,0
+329,COPPER,CTax50,Nova Scotia,capacity|wind,MW,609.12,1004.377358,957.3124787
+330,COPPER,CTax50,Nova Scotia,capacity|solar,MW,0,0,0
+331,COPPER,CTax50,Nova Scotia,capacity|waste,MW,94.2,94.2,94.2
+332,COPPER,CTax50,Nova Scotia,capacity|diesel,MW,350,-1.99E-13,0
+333,COPPER,CTax100,Nova Scotia,capacity|gas cc,MW,143,143,143
+334,COPPER,CTax100,Nova Scotia,capacity|gas sc,MW,204,204,204
+335,COPPER,CTax100,Nova Scotia,capacity|coal,MW,1228,0,0
+336,COPPER,CTax100,Nova Scotia,capacity|nuclear,MW,0,0,0
+337,COPPER,CTax100,Nova Scotia,capacity|hydro,MW,395.65,0,0
+338,COPPER,CTax100,Nova Scotia,capacity|wind,MW,609.12,1027.228839,1014.911924
+339,COPPER,CTax100,Nova Scotia,capacity|solar,MW,0,0,0
+340,COPPER,CTax100,Nova Scotia,capacity|waste,MW,94.2,94.2,94.2
+341,COPPER,CTax100,Nova Scotia,capacity|diesel,MW,350,0,0
+342,COPPER,CTax150,Nova Scotia,capacity|gas cc,MW,143,149.3514716,143
+343,COPPER,CTax150,Nova Scotia,capacity|gas sc,MW,204,204,204
+344,COPPER,CTax150,Nova Scotia,capacity|coal,MW,1228,0,0
+345,COPPER,CTax150,Nova Scotia,capacity|nuclear,MW,0,0,0
+346,COPPER,CTax150,Nova Scotia,capacity|hydro,MW,395.65,0,0
+347,COPPER,CTax150,Nova Scotia,capacity|wind,MW,609.12,925.8280577,1066.720054
+348,COPPER,CTax150,Nova Scotia,capacity|solar,MW,0,0,0
+349,COPPER,CTax150,Nova Scotia,capacity|waste,MW,94.2,94.2,94.2
+350,COPPER,CTax150,Nova Scotia,capacity|diesel,MW,350,0,0
+351,COPPER,CTax200,Nova Scotia,capacity|gas cc,MW,143,813.0082078,835.069599
+352,COPPER,CTax200,Nova Scotia,capacity|gas sc,MW,204,204,204
+353,COPPER,CTax200,Nova Scotia,capacity|coal,MW,1228,0,0
+354,COPPER,CTax200,Nova Scotia,capacity|nuclear,MW,0,0,0
+355,COPPER,CTax200,Nova Scotia,capacity|hydro,MW,395.65,0,0
+356,COPPER,CTax200,Nova Scotia,capacity|wind,MW,609.12,569.82,597.8
+357,COPPER,CTax200,Nova Scotia,capacity|solar,MW,0,0,0
+358,COPPER,CTax200,Nova Scotia,capacity|waste,MW,94.2,94.2,94.2
+359,COPPER,CTax200,Nova Scotia,capacity|diesel,MW,350,0,0
+360,COPPER,CTax0,Prince Edward Island,capacity|gas cc,MW,0,0,0
+361,COPPER,CTax0,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+362,COPPER,CTax0,Prince Edward Island,capacity|coal,MW,0,0,0
+363,COPPER,CTax0,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+364,COPPER,CTax0,Prince Edward Island,capacity|hydro,MW,0,0,0
+365,COPPER,CTax0,Prince Edward Island,capacity|wind,MW,203.6,0,0
+366,COPPER,CTax0,Prince Edward Island,capacity|solar,MW,0,,
+367,COPPER,CTax0,Prince Edward Island,capacity|waste,MW,1.2,,
+368,COPPER,CTax0,Prince Edward Island,capacity|diesel,MW,55,,
+369,COPPER,CTax50,Prince Edward Island,capacity|gas cc,MW,0,0,0
+370,COPPER,CTax50,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+371,COPPER,CTax50,Prince Edward Island,capacity|coal,MW,0,0,0
+372,COPPER,CTax50,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+373,COPPER,CTax50,Prince Edward Island,capacity|hydro,MW,0,0,0
+374,COPPER,CTax50,Prince Edward Island,capacity|wind,MW,203.6,0,0
+375,COPPER,CTax50,Prince Edward Island,capacity|solar,MW,0,,
+376,COPPER,CTax50,Prince Edward Island,capacity|waste,MW,1.2,,
+377,COPPER,CTax50,Prince Edward Island,capacity|diesel,MW,55,,
+378,COPPER,CTax100,Prince Edward Island,capacity|gas cc,MW,0,0,0
+379,COPPER,CTax100,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+380,COPPER,CTax100,Prince Edward Island,capacity|coal,MW,0,0,0
+381,COPPER,CTax100,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+382,COPPER,CTax100,Prince Edward Island,capacity|hydro,MW,0,0,0
+383,COPPER,CTax100,Prince Edward Island,capacity|wind,MW,203.6,0,0
+384,COPPER,CTax100,Prince Edward Island,capacity|solar,MW,0,,
+385,COPPER,CTax100,Prince Edward Island,capacity|waste,MW,1.2,,
+386,COPPER,CTax100,Prince Edward Island,capacity|diesel,MW,55,,
+387,COPPER,CTax150,Prince Edward Island,capacity|gas cc,MW,0,0,0
+388,COPPER,CTax150,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+389,COPPER,CTax150,Prince Edward Island,capacity|coal,MW,0,0,0
+390,COPPER,CTax150,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+391,COPPER,CTax150,Prince Edward Island,capacity|hydro,MW,0,0,0
+392,COPPER,CTax150,Prince Edward Island,capacity|wind,MW,203.6,0,0
+393,COPPER,CTax150,Prince Edward Island,capacity|solar,MW,0,,
+394,COPPER,CTax150,Prince Edward Island,capacity|waste,MW,1.2,,
+395,COPPER,CTax150,Prince Edward Island,capacity|diesel,MW,55,,
+396,COPPER,CTax200,Prince Edward Island,capacity|gas cc,MW,0,0,0
+397,COPPER,CTax200,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+398,COPPER,CTax200,Prince Edward Island,capacity|coal,MW,0,0,0
+399,COPPER,CTax200,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+400,COPPER,CTax200,Prince Edward Island,capacity|hydro,MW,0,0,0
+401,COPPER,CTax200,Prince Edward Island,capacity|wind,MW,203.6,0,0
+402,COPPER,CTax200,Prince Edward Island,capacity|solar,MW,0,,
+403,COPPER,CTax200,Prince Edward Island,capacity|waste,MW,1.2,,
+404,COPPER,CTax200,Prince Edward Island,capacity|diesel,MW,55,,
+405,COPPER,CTax0,Quebec,capacity|gas cc,MW,917.3,1264.314826,4729.091892
+406,COPPER,CTax0,Quebec,capacity|gas sc,MW,10906,0,0
+407,COPPER,CTax0,Quebec,capacity|coal,MW,27434,0,0
+408,COPPER,CTax0,Quebec,capacity|nuclear,MW,0,0,0
+409,COPPER,CTax0,Quebec,capacity|hydro,MW,1369.7,0,0
+410,COPPER,CTax0,Quebec,capacity|wind,MW,466,3306.7,3306.7
+411,COPPER,CTax0,Quebec,capacity|solar,MW,630,33.4,33.4
+412,COPPER,CTax0,Quebec,capacity|waste,MW,416,-3.92E-12,0
+413,COPPER,CTax0,Quebec,capacity|diesel,MW,0,0,0
+414,COPPER,CTax50,Quebec,capacity|gas cc,MW,917.3,965.5,1363.184333
+415,COPPER,CTax50,Quebec,capacity|gas sc,MW,10906,0,0
+416,COPPER,CTax50,Quebec,capacity|coal,MW,27434,0,0
+417,COPPER,CTax50,Quebec,capacity|nuclear,MW,0,0,0
+418,COPPER,CTax50,Quebec,capacity|hydro,MW,1369.7,0,0
+419,COPPER,CTax50,Quebec,capacity|wind,MW,466,3592.324755,6487.989594
+420,COPPER,CTax50,Quebec,capacity|solar,MW,630,33.4,33.4
+421,COPPER,CTax50,Quebec,capacity|waste,MW,416,524.75,524.75
+422,COPPER,CTax50,Quebec,capacity|diesel,MW,0,0,0
+423,COPPER,CTax100,Quebec,capacity|gas cc,MW,917.3,965.5,965.5
+424,COPPER,CTax100,Quebec,capacity|gas sc,MW,10906,0,0
+425,COPPER,CTax100,Quebec,capacity|coal,MW,27434,0,0
+426,COPPER,CTax100,Quebec,capacity|nuclear,MW,0,0,0
+427,COPPER,CTax100,Quebec,capacity|hydro,MW,1369.7,0,0
+428,COPPER,CTax100,Quebec,capacity|wind,MW,466,3721.876118,8310.914037
+429,COPPER,CTax100,Quebec,capacity|solar,MW,630,33.4,33.4
+430,COPPER,CTax100,Quebec,capacity|waste,MW,416,524.75,524.75
+431,COPPER,CTax100,Quebec,capacity|diesel,MW,0,0,0
+432,COPPER,CTax150,Quebec,capacity|gas cc,MW,917.3,965.5,965.5
+433,COPPER,CTax150,Quebec,capacity|gas sc,MW,10906,0,0
+434,COPPER,CTax150,Quebec,capacity|coal,MW,27434,0,0
+435,COPPER,CTax150,Quebec,capacity|nuclear,MW,0,0,0
+436,COPPER,CTax150,Quebec,capacity|hydro,MW,1369.7,0,0
+437,COPPER,CTax150,Quebec,capacity|wind,MW,466,3779.828936,8378.25182
+438,COPPER,CTax150,Quebec,capacity|solar,MW,630,33.4,33.4
+439,COPPER,CTax150,Quebec,capacity|waste,MW,416,524.75,524.75
+440,COPPER,CTax150,Quebec,capacity|diesel,MW,0,0,0
+441,COPPER,CTax200,Quebec,capacity|gas cc,MW,917.3,965.5,3888.759902
+442,COPPER,CTax200,Quebec,capacity|gas sc,MW,10906,0,0
+443,COPPER,CTax200,Quebec,capacity|coal,MW,27434,0,0
+444,COPPER,CTax200,Quebec,capacity|nuclear,MW,0,0,0
+445,COPPER,CTax200,Quebec,capacity|hydro,MW,1369.7,0,0
+446,COPPER,CTax200,Quebec,capacity|wind,MW,466,3306.7,3426.7
+447,COPPER,CTax200,Quebec,capacity|solar,MW,630,33.4,33.4
+448,COPPER,CTax200,Quebec,capacity|waste,MW,416,480.0028998,312.65
+449,COPPER,CTax200,Quebec,capacity|diesel,MW,0,0,0
+450,COPPER,CTax0,Canada,capacity|gas cc,MW,12298.479,17073.10159,35404.49261
+451,COPPER,CTax0,Canada,capacity|gas sc,MW,11066.95,3460.267482,1448.7
+452,COPPER,CTax0,Canada,capacity|coal,MW,8688,5962.882077,2984
+453,COPPER,CTax0,Canada,capacity|nuclear,MW,2367,13650,13650
+454,COPPER,CTax0,Canada,capacity|hydro,MW,2871.59,84293.68,82527.81
+455,COPPER,CTax0,Canada,capacity|wind,MW,12799,11138.5,11722.6
+456,COPPER,CTax0,Canada,capacity|solar,MW,13042.2,1955.05,1955.05
+457,COPPER,CTax0,Canada,capacity|waste,MW,1785.15,-3.92E-12,-2.30E-11
+458,COPPER,CTax0,Canada,capacity|diesel,MW,83964.323,1132.958819,5
+459,COPPER,CTax50,Canada,capacity|gas cc,MW,12298.479,16211.76407,22890.28198
+460,COPPER,CTax50,Canada,capacity|gas sc,MW,11066.95,3702.710338,2670.779429
+461,COPPER,CTax50,Canada,capacity|coal,MW,8688,0,0
+462,COPPER,CTax50,Canada,capacity|nuclear,MW,2367,13650,13650
+463,COPPER,CTax50,Canada,capacity|hydro,MW,2871.59,84474.68,83745.11
+464,COPPER,CTax50,Canada,capacity|wind,MW,12799,24080.19315,44488.13973
+465,COPPER,CTax50,Canada,capacity|solar,MW,13042.2,1955.05,1955.05
+466,COPPER,CTax50,Canada,capacity|waste,MW,1785.15,1872.74,1684.69
+467,COPPER,CTax50,Canada,capacity|diesel,MW,83964.323,799.8471302,5
+468,COPPER,CTax100,Canada,capacity|gas cc,MW,12298.479,11505.55869,14035.73464
+469,COPPER,CTax100,Canada,capacity|gas sc,MW,11066.95,4454.709119,3491.1
+470,COPPER,CTax100,Canada,capacity|coal,MW,8688,0,0
+471,COPPER,CTax100,Canada,capacity|nuclear,MW,2367,13650,13650
+472,COPPER,CTax100,Canada,capacity|hydro,MW,2871.59,84522.68,84831.28
+473,COPPER,CTax100,Canada,capacity|wind,MW,12799,37737.0743,67683.28898
+474,COPPER,CTax100,Canada,capacity|solar,MW,13042.2,1955.05,1983.452726
+475,COPPER,CTax100,Canada,capacity|waste,MW,1785.15,1872.74,1684.69
+476,COPPER,CTax100,Canada,capacity|diesel,MW,83964.323,823.6017999,5
+477,COPPER,CTax150,Canada,capacity|gas cc,MW,12298.479,10041.17011,12150.75063
+478,COPPER,CTax150,Canada,capacity|gas sc,MW,11066.95,3086.93577,1448.7
+479,COPPER,CTax150,Canada,capacity|coal,MW,8688,0,0
+480,COPPER,CTax150,Canada,capacity|nuclear,MW,2367,13650,13650
+481,COPPER,CTax150,Canada,capacity|hydro,MW,2871.59,84525.68,86146.28
+482,COPPER,CTax150,Canada,capacity|wind,MW,12799,47289.70862,75597.72239
+483,COPPER,CTax150,Canada,capacity|solar,MW,13042.2,1955.05,1975.1
+484,COPPER,CTax150,Canada,capacity|waste,MW,1785.15,1872.74,1684.69
+485,COPPER,CTax150,Canada,capacity|diesel,MW,83964.323,775.6874728,5
+486,COPPER,CTax200,Canada,capacity|gas cc,MW,12298.479,21018.73871,34434.30757
+487,COPPER,CTax200,Canada,capacity|gas sc,MW,11066.95,3283.886341,1448.7
+488,COPPER,CTax200,Canada,capacity|coal,MW,8688,0,0
+489,COPPER,CTax200,Canada,capacity|nuclear,MW,2367,13650,13650
+490,COPPER,CTax200,Canada,capacity|hydro,MW,2871.59,84461.68,82981.31
+491,COPPER,CTax200,Canada,capacity|wind,MW,12799,12928.61147,17870.44893
+492,COPPER,CTax200,Canada,capacity|solar,MW,13042.2,1955.05,1955.05
+493,COPPER,CTax200,Canada,capacity|waste,MW,1785.15,1827.9929,1472.59
+494,COPPER,CTax200,Canada,capacity|diesel,MW,83964.323,1117.878193,5
+495,COPPER,CTax0,Canada,Emissions|Carbon,Mtonne,0.001729665,79.89018183,0
+496,COPPER,CTax50,Canada,Emissions|Carbon,Mtonne,0,36.21654799,0
+497,COPPER,CTax100,Canada,Emissions|Carbon,Mtonne,0.016497231,20.4435975,0.072038889
+498,COPPER,CTax150,Canada,Emissions|Carbon,Mtonne,0.008895042,9.276173421,0
+499,COPPER,CTax200,Canada,Emissions|Carbon,Mtonne,0,50.1475653,0
+500,COPPER,CTax0,British Columbia,Emissions|Carbon,Mtonne,0.001729665,3.567224178,9.334887316
+501,COPPER,CTax50,British Columbia,Emissions|Carbon,Mtonne,0.001729665,1.713112639,8.480236944
+502,COPPER,CTax100,British Columbia,Emissions|Carbon,Mtonne,0.001729665,1.423830286,5.96591481
+503,COPPER,CTax150,British Columbia,Emissions|Carbon,Mtonne,0.001729665,1.106402134,1.213867108
+504,COPPER,CTax200,British Columbia,Emissions|Carbon,Mtonne,0.001729665,2.654472959,8.617921715
+505,COPPER,CTax0,Alberta,Emissions|Carbon,Mtonne,0,46.21732562,50.33058888
+506,COPPER,CTax50,Alberta,Emissions|Carbon,Mtonne,0,28.01714329,35.86873592
+507,COPPER,CTax100,Alberta,Emissions|Carbon,Mtonne,0,15.066021,13.7950598
+508,COPPER,CTax150,Alberta,Emissions|Carbon,Mtonne,0,5.207730352,6.448267061
+509,COPPER,CTax200,Alberta,Emissions|Carbon,Mtonne,0,32.73327008,42.71069752
+510,COPPER,CTax0,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,13.37873132,16.81806321
+511,COPPER,CTax50,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,3.196910598,3.173187751
+512,COPPER,CTax100,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,0.932376666,0.993391269
+513,COPPER,CTax150,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,0,0.883478872
+514,COPPER,CTax200,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,7.702557742,10.51620729
+515,COPPER,CTax0,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0.476365545,1.992552935
+516,COPPER,CTax50,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0,0.010140392
+517,COPPER,CTax100,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0,0.047331031
+518,COPPER,CTax150,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0,0
+519,COPPER,CTax200,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0.283125615,0.800340821
+520,COPPER,CTax0,Ontario,Emissions|Carbon,Mtonne,0,3.022589327,11.51773487
+521,COPPER,CTax50,Ontario,Emissions|Carbon,Mtonne,0,1.453343343,0.74271342
+522,COPPER,CTax100,Ontario,Emissions|Carbon,Mtonne,0,1.345775645,0.863527897
+523,COPPER,CTax150,Ontario,Emissions|Carbon,Mtonne,0,1.264416464,0.866114735
+524,COPPER,CTax200,Ontario,Emissions|Carbon,Mtonne,0,1.910113885,7.49367838
+525,COPPER,CTax0,Quebec,Emissions|Carbon,Mtonne,0.002654061,2.338670125,11.9543713
+526,COPPER,CTax50,Quebec,Emissions|Carbon,Mtonne,0.002654061,0.610156545,1.112245353
+527,COPPER,CTax100,Quebec,Emissions|Carbon,Mtonne,0.002654061,0.610156545,0.638823427
+528,COPPER,CTax150,Quebec,Emissions|Carbon,Mtonne,0.002654061,0.610156545,0.617557597
+529,COPPER,CTax200,Quebec,Emissions|Carbon,Mtonne,0.002654061,0.965501449,9.830149385
+530,COPPER,CTax0,New Brunswick,Emissions|Carbon,Mtonne,0,4.287957105,3.485149269
+531,COPPER,CTax50,New Brunswick,Emissions|Carbon,Mtonne,0,0.911018478,1.941449275
+532,COPPER,CTax100,New Brunswick,Emissions|Carbon,Mtonne,0,0.867412935,1.188370225
+533,COPPER,CTax150,New Brunswick,Emissions|Carbon,Mtonne,0,0.900228091,1.131513783
+534,COPPER,CTax200,New Brunswick,Emissions|Carbon,Mtonne,0,1.746837044,2.939163026
+535,COPPER,CTax0,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.033970354,0.033970354
+536,COPPER,CTax50,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.016026155,0.033970354
+537,COPPER,CTax100,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.010263735,0.033970354
+538,COPPER,CTax150,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.008111411,0.033970354
+539,COPPER,CTax200,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.027146194,0.033970354
+540,COPPER,CTax0,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,5.982577674,2.39706987
+541,COPPER,CTax50,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,0.283907978,0.259009068
+542,COPPER,CTax100,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,0.174491013,0.17728321
+543,COPPER,CTax150,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,0.165872204,0.16512057
+544,COPPER,CTax200,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,2.07858761,2.134355201
+545,COPPER,CTax0,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.584770577,0.796813429
+546,COPPER,CTax50,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.014928965,0.100499496
+547,COPPER,CTax100,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.013269674,0.077381579
+548,COPPER,CTax150,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.01325622,0.068279997
+549,COPPER,CTax200,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.045952724,0.172158575
