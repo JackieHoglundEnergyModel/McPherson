@@ -13,10 +13,10 @@ sample_rate=5
 rundaynum=365
 cap_cost_alter=(365/rundaynum)*sample_rate
 runhours=rundaynum*24
-foryear=2030
+foryear=2050
 refyear=2018
 #carbon tax in dollars per tonne co2
-ctax=200
+ctax=0
 recon=True
 
 yearhours=pd.read_csv(r'hours.csv',header=None)
@@ -772,6 +772,7 @@ del M
 
 import matplotlib.pyplot as plt
 
+"""
 # Pie chart, where the slices will be ordered and plotted counter-clockwise:
 labels =list(Canada_gen_outline.keys())
 sizes = list(Canada_gen_outline.values())
@@ -811,7 +812,45 @@ for i, p in enumerate(wedges):
 
 ax.set_title("Matplotlib bakery: A donut")
 
-plt.show() 
-with open('outline'+'_fy'+str(foryear)+'_ct'+str(ctax)+'_rd'+str(rundaynum)+'_sr'+str(sample_rate)+'_recon.csv','w') as csv_writer:
+plt.show()
+"""
+
+
+#Provincial generation outline:
+for AP in ap:
+    if AP=="Ontario":
+        with open(AP+'_fy'+str(foryear)+'_ct'+str(ctax)+'_rd'+str(rundaynum)+'_sr'+str(sample_rate)+'_recon.csv','w') as csv_writer:
+            for ALP in allplants:
+                csv_writer.write("%s,%s\n"%(ALP,Total_generation_ABA['Ontario.a.'+ALP]+Total_generation_ABA['Ontario.b.'+ALP]))
+    elif AP=="Quebec":
+        with open(AP + '_fy' + str(foryear) + '_ct' + str(ctax) + '_rd' + str(rundaynum) + '_sr' + str(sample_rate) + '_recon.csv', 'w') as csv_writer:
+            for ALP in allplants:
+                csv_writer.write("%s,%s\n" % (ALP, Total_generation_ABA['Quebec.a.' + ALP] + Total_generation_ABA['Quebec.b.' + ALP]))
+    elif AP=="Newfoundland and Labrador":
+        with open(AP + '_fy' + str(foryear) + '_ct' + str(ctax) + '_rd' + str(rundaynum) + '_sr' + str(sample_rate) + '_recon.csv', 'w') as csv_writer:
+            for ALP in allplants:
+                csv_writer.write("%s,%s\n" % (ALP, Total_generation_ABA['Newfoundland and Labrador.a.' + ALP] + Total_generation_ABA['Newfoundland and Labrador.b.' + ALP]))
+    if not AP=="Ontario" and not AP=="Quebec" and not AP == "Newfoundland and Labrador":
+        with open(AP+'_fy'+str(foryear)+'_ct'+str(ctax)+'_rd'+str(rundaynum)+'_sr'+str(sample_rate)+'_recon.csv','w') as csv_writer:
+            for ALP in allplants:
+                csv_writer.write("%s,%s\n"%(ALP,Total_generation_ABA[AP+'.a.'+ALP]))
+
+
+#Federal generation outline
+with open('Canada_outline'+'_fy'+str(foryear)+'_ct'+str(ctax)+'_rd'+str(rundaynum)+'_sr'+str(sample_rate)+'_recon.csv','w') as csv_writer:
     for key in Canada_gen_outline.keys():
         csv_writer.write("%s,%s\n"%(key,Canada_gen_outline[key]))
+
+
+#Provincial and Narional carbon emission:
+with open('carbon_emission'+'_fy'+str(foryear)+'_ct'+str(ctax)+'_rd'+str(rundaynum)+'_sr'+str(sample_rate)+'_recon.csv','w') as csv_writer:
+    for ABA in aba:
+        if ABA=='Ontario.a':
+            csv_writer.write("%s,%s\n" % ('Ontario.a',Carbon_ABA['Ontario.a']+Carbon_ABA['Ontario.b']))
+        elif ABA=='Quebec.a':
+            csv_writer.write("%s,%s\n" % ('Quebec.a', Carbon_ABA['Quebec.a'] + Carbon_ABA['Quebec.b']))
+        elif ABA=='Newfoundland and Labrador.a':
+            csv_writer.write("%s,%s\n" % ('Newfoundland and Labrador.a', Carbon_ABA['Newfoundland and Labrador.a'] + Carbon_ABA['Newfoundland and Labrador.b']))
+        if not ABA=='Ontario.a' and not ABA=='Ontario.b' and not ABA=='Quebec.a' and not ABA=='Quebec.b' and not ABA=='Newfoundland and Labrador.a' and not ABA=='Newfoundland and Labrador.b':
+            csv_writer.write("%s,%s\n" % (ABA,Carbon_ABA[ABA]))
+    csv_writer.write("%s,%s\n" % ('Canada',sum(Carbon_ABA.values())))
