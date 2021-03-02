@@ -1,0 +1,551 @@
+,Model,Scenario,Region,Variable,Unit,2020,2030,2050
+0,COPPER,CTax0,British Columbia,capacity|gas cc,MW,480.2,1411.176759,3692.836606
+1,COPPER,CTax0,British Columbia,capacity|gas sc,MW,46,0,0
+2,COPPER,CTax0,British Columbia,capacity|coal,MW,0,0,0
+3,COPPER,CTax0,British Columbia,capacity|nuclear,MW,0,0,0
+4,COPPER,CTax0,British Columbia,capacity|hydro,MW,16577.33,0,0
+5,COPPER,CTax0,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+6,COPPER,CTax0,British Columbia,capacity|solar,MW,1.05,1.05,1.05
+7,COPPER,CTax0,British Columbia,capacity|waste,MW,1092.84,0,0
+8,COPPER,CTax0,British Columbia,capacity|diesel,MW,0,0,0
+9,COPPER,CTax50,British Columbia,capacity|gas cc,MW,480.2,677.6991354,3354.741021
+10,COPPER,CTax50,British Columbia,capacity|gas sc,MW,46,0,0
+11,COPPER,CTax50,British Columbia,capacity|coal,MW,0,0,0
+12,COPPER,CTax50,British Columbia,capacity|nuclear,MW,0,0,0
+13,COPPER,CTax50,British Columbia,capacity|hydro,MW,16577.33,0,0
+14,COPPER,CTax50,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+15,COPPER,CTax50,British Columbia,capacity|solar,MW,1.05,1.05,1.05
+16,COPPER,CTax50,British Columbia,capacity|waste,MW,1092.84,356.04,244.34
+17,COPPER,CTax50,British Columbia,capacity|diesel,MW,0,0,0
+18,COPPER,CTax100,British Columbia,capacity|gas cc,MW,480.2,598.0801606,2360.087256
+19,COPPER,CTax100,British Columbia,capacity|gas sc,MW,46,0,0
+20,COPPER,CTax100,British Columbia,capacity|coal,MW,0,0,0
+21,COPPER,CTax100,British Columbia,capacity|nuclear,MW,0,0,0
+22,COPPER,CTax100,British Columbia,capacity|hydro,MW,16577.33,0,0
+23,COPPER,CTax100,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+24,COPPER,CTax100,British Columbia,capacity|solar,MW,1.05,1.05,2.1
+25,COPPER,CTax100,British Columbia,capacity|waste,MW,1092.84,356.04,244.34
+26,COPPER,CTax100,British Columbia,capacity|diesel,MW,0,0,0
+27,COPPER,CTax150,British Columbia,capacity|gas cc,MW,480.2,480.2,480.2
+28,COPPER,CTax150,British Columbia,capacity|gas sc,MW,46,0,0
+29,COPPER,CTax150,British Columbia,capacity|coal,MW,0,0,0
+30,COPPER,CTax150,British Columbia,capacity|nuclear,MW,0,0,0
+31,COPPER,CTax150,British Columbia,capacity|hydro,MW,16577.33,0,0
+32,COPPER,CTax150,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+33,COPPER,CTax150,British Columbia,capacity|solar,MW,1.05,1.05,2.1
+34,COPPER,CTax150,British Columbia,capacity|waste,MW,1092.84,356.04,244.34
+35,COPPER,CTax150,British Columbia,capacity|diesel,MW,0,0,0
+36,COPPER,CTax200,British Columbia,capacity|gas cc,MW,480.2,1050.096759,3409.208456
+37,COPPER,CTax200,British Columbia,capacity|gas sc,MW,46,0,0
+38,COPPER,CTax200,British Columbia,capacity|coal,MW,0,0,0
+39,COPPER,CTax200,British Columbia,capacity|nuclear,MW,0,0,0
+40,COPPER,CTax200,British Columbia,capacity|hydro,MW,16577.33,0,0
+41,COPPER,CTax200,British Columbia,capacity|wind,MW,712.81,625.31,625.31
+42,COPPER,CTax200,British Columbia,capacity|solar,MW,1.05,1.05,1.05
+43,COPPER,CTax200,British Columbia,capacity|waste,MW,1092.84,356.04,244.34
+44,COPPER,CTax200,British Columbia,capacity|diesel,MW,0,0,0
+45,COPPER,CTax0,Alberta,capacity|gas cc,MW,6781,9810.574979,15738.92733
+46,COPPER,CTax0,Alberta,capacity|gas sc,MW,923.4,0,0
+47,COPPER,CTax0,Alberta,capacity|coal,MW,5066,3270,1610
+48,COPPER,CTax0,Alberta,capacity|nuclear,MW,0,0,0
+49,COPPER,CTax0,Alberta,capacity|hydro,MW,907.4,0,0
+50,COPPER,CTax0,Alberta,capacity|wind,MW,1555.8,1229.3,1229.3
+51,COPPER,CTax0,Alberta,capacity|solar,MW,19,19,19
+52,COPPER,CTax0,Alberta,capacity|waste,MW,423,0,-2.23E-11
+53,COPPER,CTax0,Alberta,capacity|diesel,MW,0,0,0
+54,COPPER,CTax50,Alberta,capacity|gas cc,MW,6781,11083.44738,14170.10269
+55,COPPER,CTax50,Alberta,capacity|gas sc,MW,923.4,0,426.8108805
+56,COPPER,CTax50,Alberta,capacity|coal,MW,5066,0,0
+57,COPPER,CTax50,Alberta,capacity|nuclear,MW,0,0,0
+58,COPPER,CTax50,Alberta,capacity|hydro,MW,907.4,0,0
+59,COPPER,CTax50,Alberta,capacity|wind,MW,1555.8,6381.16432,7413.225376
+60,COPPER,CTax50,Alberta,capacity|solar,MW,19,19,19
+61,COPPER,CTax50,Alberta,capacity|waste,MW,423,423,423
+62,COPPER,CTax50,Alberta,capacity|diesel,MW,0,0,0
+63,COPPER,CTax100,Alberta,capacity|gas cc,MW,6781,6482,6482
+64,COPPER,CTax100,Alberta,capacity|gas sc,MW,923.4,923.4,923.4
+65,COPPER,CTax100,Alberta,capacity|coal,MW,5066,0,0
+66,COPPER,CTax100,Alberta,capacity|nuclear,MW,0,0,0
+67,COPPER,CTax100,Alberta,capacity|hydro,MW,907.4,0,0
+68,COPPER,CTax100,Alberta,capacity|wind,MW,1555.8,10138.19026,12354.67983
+69,COPPER,CTax100,Alberta,capacity|solar,MW,19,19,38
+70,COPPER,CTax100,Alberta,capacity|waste,MW,423,423,423
+71,COPPER,CTax100,Alberta,capacity|diesel,MW,0,0,0
+72,COPPER,CTax150,Alberta,capacity|gas cc,MW,6781,6482,6482
+73,COPPER,CTax150,Alberta,capacity|gas sc,MW,923.4,0,0
+74,COPPER,CTax150,Alberta,capacity|coal,MW,5066,0,0
+75,COPPER,CTax150,Alberta,capacity|nuclear,MW,0,0,0
+76,COPPER,CTax150,Alberta,capacity|hydro,MW,907.4,0,0
+77,COPPER,CTax150,Alberta,capacity|wind,MW,1555.8,9737.090127,13726.39228
+78,COPPER,CTax150,Alberta,capacity|solar,MW,19,19,38
+79,COPPER,CTax150,Alberta,capacity|waste,MW,423,423,423
+80,COPPER,CTax150,Alberta,capacity|diesel,MW,0,0,0
+81,COPPER,CTax200,Alberta,capacity|gas cc,MW,6781,12949.12449,16896.14688
+82,COPPER,CTax200,Alberta,capacity|gas sc,MW,923.4,0,0
+83,COPPER,CTax200,Alberta,capacity|coal,MW,5066,0,0
+84,COPPER,CTax200,Alberta,capacity|nuclear,MW,0,0,0
+85,COPPER,CTax200,Alberta,capacity|hydro,MW,907.4,0,0
+86,COPPER,CTax200,Alberta,capacity|wind,MW,1555.8,1578.3,1920.3
+87,COPPER,CTax200,Alberta,capacity|solar,MW,19,19,19
+88,COPPER,CTax200,Alberta,capacity|waste,MW,423,423,423
+89,COPPER,CTax200,Alberta,capacity|diesel,MW,0,0,0
+90,COPPER,CTax0,Saskatchewan,capacity|gas cc,MW,1048,1732.440839,3093.024022
+91,COPPER,CTax0,Saskatchewan,capacity|gas sc,MW,707,0,0
+92,COPPER,CTax0,Saskatchewan,capacity|coal,MW,1928,1374,1374
+93,COPPER,CTax0,Saskatchewan,capacity|nuclear,MW,0,0,0
+94,COPPER,CTax0,Saskatchewan,capacity|hydro,MW,888,0,0
+95,COPPER,CTax0,Saskatchewan,capacity|wind,MW,221,503.5,503.5
+96,COPPER,CTax0,Saskatchewan,capacity|solar,MW,0,60,60
+97,COPPER,CTax0,Saskatchewan,capacity|waste,MW,20,0,-6.79E-13
+98,COPPER,CTax0,Saskatchewan,capacity|diesel,MW,0,0,0
+99,COPPER,CTax50,Saskatchewan,capacity|gas cc,MW,1048,1398,1398
+100,COPPER,CTax50,Saskatchewan,capacity|gas sc,MW,707,546.8795031,707
+101,COPPER,CTax50,Saskatchewan,capacity|coal,MW,1928,0,0
+102,COPPER,CTax50,Saskatchewan,capacity|nuclear,MW,0,0,0
+103,COPPER,CTax50,Saskatchewan,capacity|hydro,MW,888,0,0
+104,COPPER,CTax50,Saskatchewan,capacity|wind,MW,221,4178.337448,7502.004696
+105,COPPER,CTax50,Saskatchewan,capacity|solar,MW,0,60,60
+106,COPPER,CTax50,Saskatchewan,capacity|waste,MW,20,20,20
+107,COPPER,CTax50,Saskatchewan,capacity|diesel,MW,0,0,0
+108,COPPER,CTax100,Saskatchewan,capacity|gas cc,MW,1048,1398,1398
+109,COPPER,CTax100,Saskatchewan,capacity|gas sc,MW,707,425.6381233,707
+110,COPPER,CTax100,Saskatchewan,capacity|coal,MW,1928,0,0
+111,COPPER,CTax100,Saskatchewan,capacity|nuclear,MW,0,0,0
+112,COPPER,CTax100,Saskatchewan,capacity|hydro,MW,888,0,0
+113,COPPER,CTax100,Saskatchewan,capacity|wind,MW,221,12476.87612,22446.10253
+114,COPPER,CTax100,Saskatchewan,capacity|solar,MW,0,60,68.35272648
+115,COPPER,CTax100,Saskatchewan,capacity|waste,MW,20,20,20
+116,COPPER,CTax100,Saskatchewan,capacity|diesel,MW,0,0,0
+117,COPPER,CTax150,Saskatchewan,capacity|gas cc,MW,1048,0,1398
+118,COPPER,CTax150,Saskatchewan,capacity|gas sc,MW,707,0,0
+119,COPPER,CTax150,Saskatchewan,capacity|coal,MW,1928,0,0
+120,COPPER,CTax150,Saskatchewan,capacity|nuclear,MW,0,0,0
+121,COPPER,CTax150,Saskatchewan,capacity|hydro,MW,888,0,0
+122,COPPER,CTax150,Saskatchewan,capacity|wind,MW,221,20433.05369,29020.27459
+123,COPPER,CTax150,Saskatchewan,capacity|solar,MW,0,60,60
+124,COPPER,CTax150,Saskatchewan,capacity|waste,MW,20,20,20
+125,COPPER,CTax150,Saskatchewan,capacity|diesel,MW,0,0,0
+126,COPPER,CTax200,Saskatchewan,capacity|gas cc,MW,1048,3047.094863,4160.161118
+127,COPPER,CTax200,Saskatchewan,capacity|gas sc,MW,707,0,0
+128,COPPER,CTax200,Saskatchewan,capacity|coal,MW,1928,0,0
+129,COPPER,CTax200,Saskatchewan,capacity|nuclear,MW,0,0,0
+130,COPPER,CTax200,Saskatchewan,capacity|hydro,MW,888,0,0
+131,COPPER,CTax200,Saskatchewan,capacity|wind,MW,221,675.5,1179
+132,COPPER,CTax200,Saskatchewan,capacity|solar,MW,0,60,60
+133,COPPER,CTax200,Saskatchewan,capacity|waste,MW,20,20,20
+134,COPPER,CTax200,Saskatchewan,capacity|diesel,MW,0,0,0
+135,COPPER,CTax0,Manitoba,capacity|gas cc,MW,0,206.0689057,788.244375
+136,COPPER,CTax0,Manitoba,capacity|gas sc,MW,412,27.11748193,0
+137,COPPER,CTax0,Manitoba,capacity|coal,MW,0,0,0
+138,COPPER,CTax0,Manitoba,capacity|nuclear,MW,0,0,0
+139,COPPER,CTax0,Manitoba,capacity|hydro,MW,4790,0,0
+140,COPPER,CTax0,Manitoba,capacity|wind,MW,258,258,396
+141,COPPER,CTax0,Manitoba,capacity|solar,MW,0,0,0
+142,COPPER,CTax0,Manitoba,capacity|waste,MW,0,0,0
+143,COPPER,CTax0,Manitoba,capacity|diesel,MW,0,0,0
+144,COPPER,CTax50,Manitoba,capacity|gas cc,MW,0,0,0
+145,COPPER,CTax50,Manitoba,capacity|gas sc,MW,412,0,88.26854818
+146,COPPER,CTax50,Manitoba,capacity|coal,MW,0,0,0
+147,COPPER,CTax50,Manitoba,capacity|nuclear,MW,0,0,0
+148,COPPER,CTax50,Manitoba,capacity|hydro,MW,4790,0,0
+149,COPPER,CTax50,Manitoba,capacity|wind,MW,258,959.6241997,2424.712071
+150,COPPER,CTax50,Manitoba,capacity|solar,MW,0,0,0
+151,COPPER,CTax50,Manitoba,capacity|waste,MW,0,0,0
+152,COPPER,CTax50,Manitoba,capacity|diesel,MW,0,0,0
+153,COPPER,CTax100,Manitoba,capacity|gas cc,MW,0,0,0
+154,COPPER,CTax100,Manitoba,capacity|gas sc,MW,412,0,412
+155,COPPER,CTax100,Manitoba,capacity|coal,MW,0,0,0
+156,COPPER,CTax100,Manitoba,capacity|nuclear,MW,0,0,0
+157,COPPER,CTax100,Manitoba,capacity|hydro,MW,4790,0,0
+158,COPPER,CTax100,Manitoba,capacity|wind,MW,258,2362.373923,5058.303298
+159,COPPER,CTax100,Manitoba,capacity|solar,MW,0,0,0
+160,COPPER,CTax100,Manitoba,capacity|waste,MW,0,0,0
+161,COPPER,CTax100,Manitoba,capacity|diesel,MW,0,0,0
+162,COPPER,CTax150,Manitoba,capacity|gas cc,MW,0,0,0
+163,COPPER,CTax150,Manitoba,capacity|gas sc,MW,412,0,0
+164,COPPER,CTax150,Manitoba,capacity|coal,MW,0,0,0
+165,COPPER,CTax150,Manitoba,capacity|nuclear,MW,0,0,0
+166,COPPER,CTax150,Manitoba,capacity|hydro,MW,4790,0,0
+167,COPPER,CTax150,Manitoba,capacity|wind,MW,258,4378.159387,4948.424971
+168,COPPER,CTax150,Manitoba,capacity|solar,MW,0,0,0
+169,COPPER,CTax150,Manitoba,capacity|waste,MW,0,0,0
+170,COPPER,CTax150,Manitoba,capacity|diesel,MW,0,0,0
+171,COPPER,CTax200,Manitoba,capacity|gas cc,MW,0,129.7372768,316.6109865
+172,COPPER,CTax200,Manitoba,capacity|gas sc,MW,412,31.25946886,0
+173,COPPER,CTax200,Manitoba,capacity|coal,MW,0,0,0
+174,COPPER,CTax200,Manitoba,capacity|nuclear,MW,0,0,0
+175,COPPER,CTax200,Manitoba,capacity|hydro,MW,4790,0,0
+176,COPPER,CTax200,Manitoba,capacity|wind,MW,258,393.9596696,1349.514678
+177,COPPER,CTax200,Manitoba,capacity|solar,MW,0,0,0
+178,COPPER,CTax200,Manitoba,capacity|waste,MW,0,0,0
+179,COPPER,CTax200,Manitoba,capacity|diesel,MW,0,0,0
+180,COPPER,CTax0,Ontario,capacity|gas cc,MW,2464.779,1919.847553,4732.248897
+181,COPPER,CTax0,Ontario,capacity|gas sc,MW,8336.15,2844.45,900
+182,COPPER,CTax0,Ontario,capacity|coal,MW,0,0,0
+183,COPPER,CTax0,Ontario,capacity|nuclear,MW,12139,13020,13020
+184,COPPER,CTax0,Ontario,capacity|hydro,MW,9545.743,0,0
+185,COPPER,CTax0,Ontario,capacity|wind,MW,5220.67,4404.87,4840.97
+186,COPPER,CTax0,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+187,COPPER,CTax0,Ontario,capacity|waste,MW,632.35,0,0
+188,COPPER,CTax0,Ontario,capacity|diesel,MW,965.5,0,0
+189,COPPER,CTax50,Ontario,capacity|gas cc,MW,2464.779,1410.679,974.4799656
+190,COPPER,CTax50,Ontario,capacity|gas sc,MW,8336.15,2723.328785,900
+191,COPPER,CTax50,Ontario,capacity|coal,MW,0,0,0
+192,COPPER,CTax50,Ontario,capacity|nuclear,MW,12139,13020,13020
+193,COPPER,CTax50,Ontario,capacity|hydro,MW,9545.743,0,0
+194,COPPER,CTax50,Ontario,capacity|wind,MW,5220.67,5465.189124,16121.50932
+195,COPPER,CTax50,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+196,COPPER,CTax50,Ontario,capacity|waste,MW,632.35,322.85,246.5
+197,COPPER,CTax50,Ontario,capacity|diesel,MW,965.5,0,0
+198,COPPER,CTax100,Ontario,capacity|gas cc,MW,2464.779,1410.679,1202.822818
+199,COPPER,CTax100,Ontario,capacity|gas sc,MW,8336.15,2723.328785,900
+200,COPPER,CTax100,Ontario,capacity|coal,MW,0,0,0
+201,COPPER,CTax100,Ontario,capacity|nuclear,MW,12139,13020,13020
+202,COPPER,CTax100,Ontario,capacity|hydro,MW,9545.743,0,0
+203,COPPER,CTax100,Ontario,capacity|wind,MW,5220.67,5462.990098,14919.47755
+204,COPPER,CTax100,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+205,COPPER,CTax100,Ontario,capacity|waste,MW,632.35,322.85,246.5
+206,COPPER,CTax100,Ontario,capacity|diesel,MW,965.5,0,0
+207,COPPER,CTax150,Ontario,capacity|gas cc,MW,2464.779,1410.679,1206.916182
+208,COPPER,CTax150,Ontario,capacity|gas sc,MW,8336.15,2723.328785,900
+209,COPPER,CTax150,Ontario,capacity|coal,MW,0,0,0
+210,COPPER,CTax150,Ontario,capacity|nuclear,MW,12139,13020,13020
+211,COPPER,CTax150,Ontario,capacity|hydro,MW,9545.743,0,0
+212,COPPER,CTax150,Ontario,capacity|wind,MW,5220.67,5464.396267,14789.03273
+213,COPPER,CTax150,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+214,COPPER,CTax150,Ontario,capacity|waste,MW,632.35,322.85,246.5
+215,COPPER,CTax150,Ontario,capacity|diesel,MW,965.5,0,0
+216,COPPER,CTax200,Ontario,capacity|gas cc,MW,2464.779,1487.301005,3672.213563
+217,COPPER,CTax200,Ontario,capacity|gas sc,MW,8336.15,2723.328785,900
+218,COPPER,CTax200,Ontario,capacity|coal,MW,0,0,0
+219,COPPER,CTax200,Ontario,capacity|nuclear,MW,12139,13020,13020
+220,COPPER,CTax200,Ontario,capacity|hydro,MW,9545.743,0,0
+221,COPPER,CTax200,Ontario,capacity|wind,MW,5220.67,5142.677222,8066.498719
+222,COPPER,CTax200,Ontario,capacity|solar,MW,1765.1,1841.6,1841.6
+223,COPPER,CTax200,Ontario,capacity|waste,MW,632.35,322.85,246.5
+224,COPPER,CTax200,Ontario,capacity|diesel,MW,965.5,0,0
+225,COPPER,CTax0,New Brunswick,capacity|gas cc,MW,416,358.3900317,1378.132527
+226,COPPER,CTax0,New Brunswick,capacity|gas sc,MW,0,0,0
+227,COPPER,CTax0,New Brunswick,capacity|coal,MW,466,466,0
+228,COPPER,CTax0,New Brunswick,capacity|nuclear,MW,630,630,630
+229,COPPER,CTax0,New Brunswick,capacity|hydro,MW,945,0,0
+230,COPPER,CTax0,New Brunswick,capacity|wind,MW,294,150,150
+231,COPPER,CTax0,New Brunswick,capacity|solar,MW,0,0,0
+232,COPPER,CTax0,New Brunswick,capacity|waste,MW,130.7,0,0
+233,COPPER,CTax0,New Brunswick,capacity|diesel,MW,1472,1132.958819,5
+234,COPPER,CTax50,New Brunswick,capacity|gas cc,MW,416,533.4385616,1408.847298
+235,COPPER,CTax50,New Brunswick,capacity|gas sc,MW,0,0,0
+236,COPPER,CTax50,New Brunswick,capacity|coal,MW,466,0,0
+237,COPPER,CTax50,New Brunswick,capacity|nuclear,MW,630,630,630
+238,COPPER,CTax50,New Brunswick,capacity|hydro,MW,945,0,0
+239,COPPER,CTax50,New Brunswick,capacity|wind,MW,294,150,150
+240,COPPER,CTax50,New Brunswick,capacity|solar,MW,0,0,0
+241,COPPER,CTax50,New Brunswick,capacity|waste,MW,130.7,130.7,130.7
+242,COPPER,CTax50,New Brunswick,capacity|diesel,MW,1472,799.8471302,5
+243,COPPER,CTax100,New Brunswick,capacity|gas cc,MW,416,508.2995341,1400.674685
+244,COPPER,CTax100,New Brunswick,capacity|gas sc,MW,0,0,0
+245,COPPER,CTax100,New Brunswick,capacity|coal,MW,466,0,0
+246,COPPER,CTax100,New Brunswick,capacity|nuclear,MW,630,630,630
+247,COPPER,CTax100,New Brunswick,capacity|hydro,MW,945,0,0
+248,COPPER,CTax100,New Brunswick,capacity|wind,MW,294,150,150
+249,COPPER,CTax100,New Brunswick,capacity|solar,MW,0,0,0
+250,COPPER,CTax100,New Brunswick,capacity|waste,MW,130.7,130.7,130.7
+251,COPPER,CTax100,New Brunswick,capacity|diesel,MW,1472,823.6017999,5
+252,COPPER,CTax150,New Brunswick,capacity|gas cc,MW,416,553.1485349,1392.154089
+253,COPPER,CTax150,New Brunswick,capacity|gas sc,MW,0,0,0
+254,COPPER,CTax150,New Brunswick,capacity|coal,MW,466,0,0
+255,COPPER,CTax150,New Brunswick,capacity|nuclear,MW,630,630,630
+256,COPPER,CTax150,New Brunswick,capacity|hydro,MW,945,0,0
+257,COPPER,CTax150,New Brunswick,capacity|wind,MW,294,150,150
+258,COPPER,CTax150,New Brunswick,capacity|solar,MW,0,0,0
+259,COPPER,CTax150,New Brunswick,capacity|waste,MW,130.7,130.7,130.7
+260,COPPER,CTax150,New Brunswick,capacity|diesel,MW,1472,775.6874728,5
+261,COPPER,CTax200,New Brunswick,capacity|gas cc,MW,416,562.3073164,1162.14299
+262,COPPER,CTax200,New Brunswick,capacity|gas sc,MW,0,0,0
+263,COPPER,CTax200,New Brunswick,capacity|coal,MW,466,0,0
+264,COPPER,CTax200,New Brunswick,capacity|nuclear,MW,630,630,630
+265,COPPER,CTax200,New Brunswick,capacity|hydro,MW,945,0,0
+266,COPPER,CTax200,New Brunswick,capacity|wind,MW,294,150,150
+267,COPPER,CTax200,New Brunswick,capacity|solar,MW,0,0,0
+268,COPPER,CTax200,New Brunswick,capacity|waste,MW,130.7,130.7,130.7
+269,COPPER,CTax200,New Brunswick,capacity|diesel,MW,1472,1117.878193,5
+270,COPPER,CTax0,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+271,COPPER,CTax0,Newfoundland and Labrador,capacity|gas sc,MW,334.4,295.7,295.7
+272,COPPER,CTax0,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+273,COPPER,CTax0,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+274,COPPER,CTax0,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+275,COPPER,CTax0,Newfoundland and Labrador,capacity|wind,MW,0,0,0
+276,COPPER,CTax0,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+277,COPPER,CTax0,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+278,COPPER,CTax0,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+279,COPPER,CTax50,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+280,COPPER,CTax50,Newfoundland and Labrador,capacity|gas sc,MW,334.4,139.5020491,295.7
+281,COPPER,CTax50,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+282,COPPER,CTax50,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+283,COPPER,CTax50,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+284,COPPER,CTax50,Newfoundland and Labrador,capacity|wind,MW,0,27,1119.893473
+285,COPPER,CTax50,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+286,COPPER,CTax50,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+287,COPPER,CTax50,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+288,COPPER,CTax100,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+289,COPPER,CTax100,Newfoundland and Labrador,capacity|gas sc,MW,334.4,89.34221038,295.7
+290,COPPER,CTax100,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+291,COPPER,CTax100,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+292,COPPER,CTax100,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+293,COPPER,CTax100,Newfoundland and Labrador,capacity|wind,MW,0,27,1119.893473
+294,COPPER,CTax100,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+295,COPPER,CTax100,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+296,COPPER,CTax100,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+297,COPPER,CTax150,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+298,COPPER,CTax150,Newfoundland and Labrador,capacity|gas sc,MW,334.4,70.60698481,295.7
+299,COPPER,CTax150,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+300,COPPER,CTax150,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+301,COPPER,CTax150,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+302,COPPER,CTax150,Newfoundland and Labrador,capacity|wind,MW,0,27,1119.893473
+303,COPPER,CTax150,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+304,COPPER,CTax150,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+305,COPPER,CTax150,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+306,COPPER,CTax200,Newfoundland and Labrador,capacity|gas cc,MW,0,0,0
+307,COPPER,CTax200,Newfoundland and Labrador,capacity|gas sc,MW,334.4,236.2980863,295.7
+308,COPPER,CTax200,Newfoundland and Labrador,capacity|coal,MW,0,0,0
+309,COPPER,CTax200,Newfoundland and Labrador,capacity|nuclear,MW,490,0,0
+310,COPPER,CTax200,Newfoundland and Labrador,capacity|hydro,MW,17.6,0,0
+311,COPPER,CTax200,Newfoundland and Labrador,capacity|wind,MW,0,0,0
+312,COPPER,CTax200,Newfoundland and Labrador,capacity|solar,MW,54,0,0
+313,COPPER,CTax200,Newfoundland and Labrador,capacity|waste,MW,0,0,0
+314,COPPER,CTax200,Newfoundland and Labrador,capacity|diesel,MW,1311.7,0,0
+315,COPPER,CTax0,Nova Scotia,capacity|gas cc,MW,143,143,938.998261
+316,COPPER,CTax0,Nova Scotia,capacity|gas sc,MW,204,204,204
+317,COPPER,CTax0,Nova Scotia,capacity|coal,MW,1228,852.8820768,0
+318,COPPER,CTax0,Nova Scotia,capacity|nuclear,MW,0,0,0
+319,COPPER,CTax0,Nova Scotia,capacity|hydro,MW,395.65,0,0
+320,COPPER,CTax0,Nova Scotia,capacity|wind,MW,609.12,568.22,568.22
+321,COPPER,CTax0,Nova Scotia,capacity|solar,MW,0,0,0
+322,COPPER,CTax0,Nova Scotia,capacity|waste,MW,94.2,0,0
+323,COPPER,CTax0,Nova Scotia,capacity|diesel,MW,350,0,0
+324,COPPER,CTax50,Nova Scotia,capacity|gas cc,MW,143,143,143
+325,COPPER,CTax50,Nova Scotia,capacity|gas sc,MW,204,204,204
+326,COPPER,CTax50,Nova Scotia,capacity|coal,MW,1228,0,0
+327,COPPER,CTax50,Nova Scotia,capacity|nuclear,MW,0,0,0
+328,COPPER,CTax50,Nova Scotia,capacity|hydro,MW,395.65,0,0
+329,COPPER,CTax50,Nova Scotia,capacity|wind,MW,609.12,1004.377358,957.3124787
+330,COPPER,CTax50,Nova Scotia,capacity|solar,MW,0,0,0
+331,COPPER,CTax50,Nova Scotia,capacity|waste,MW,94.2,94.2,94.2
+332,COPPER,CTax50,Nova Scotia,capacity|diesel,MW,350,-1.99E-13,0
+333,COPPER,CTax100,Nova Scotia,capacity|gas cc,MW,143,143,143
+334,COPPER,CTax100,Nova Scotia,capacity|gas sc,MW,204,204,204
+335,COPPER,CTax100,Nova Scotia,capacity|coal,MW,1228,0,0
+336,COPPER,CTax100,Nova Scotia,capacity|nuclear,MW,0,0,0
+337,COPPER,CTax100,Nova Scotia,capacity|hydro,MW,395.65,0,0
+338,COPPER,CTax100,Nova Scotia,capacity|wind,MW,609.12,1027.228839,1014.911924
+339,COPPER,CTax100,Nova Scotia,capacity|solar,MW,0,0,0
+340,COPPER,CTax100,Nova Scotia,capacity|waste,MW,94.2,94.2,94.2
+341,COPPER,CTax100,Nova Scotia,capacity|diesel,MW,350,0,0
+342,COPPER,CTax150,Nova Scotia,capacity|gas cc,MW,143,149.3514716,143
+343,COPPER,CTax150,Nova Scotia,capacity|gas sc,MW,204,204,204
+344,COPPER,CTax150,Nova Scotia,capacity|coal,MW,1228,0,0
+345,COPPER,CTax150,Nova Scotia,capacity|nuclear,MW,0,0,0
+346,COPPER,CTax150,Nova Scotia,capacity|hydro,MW,395.65,0,0
+347,COPPER,CTax150,Nova Scotia,capacity|wind,MW,609.12,925.8280577,1066.720054
+348,COPPER,CTax150,Nova Scotia,capacity|solar,MW,0,0,0
+349,COPPER,CTax150,Nova Scotia,capacity|waste,MW,94.2,94.2,94.2
+350,COPPER,CTax150,Nova Scotia,capacity|diesel,MW,350,0,0
+351,COPPER,CTax200,Nova Scotia,capacity|gas cc,MW,143,813.0082078,835.069599
+352,COPPER,CTax200,Nova Scotia,capacity|gas sc,MW,204,204,204
+353,COPPER,CTax200,Nova Scotia,capacity|coal,MW,1228,0,0
+354,COPPER,CTax200,Nova Scotia,capacity|nuclear,MW,0,0,0
+355,COPPER,CTax200,Nova Scotia,capacity|hydro,MW,395.65,0,0
+356,COPPER,CTax200,Nova Scotia,capacity|wind,MW,609.12,569.82,597.8
+357,COPPER,CTax200,Nova Scotia,capacity|solar,MW,0,0,0
+358,COPPER,CTax200,Nova Scotia,capacity|waste,MW,94.2,94.2,94.2
+359,COPPER,CTax200,Nova Scotia,capacity|diesel,MW,350,0,0
+360,COPPER,CTax0,Prince Edward Island,capacity|gas cc,MW,0,0,0
+361,COPPER,CTax0,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+362,COPPER,CTax0,Prince Edward Island,capacity|coal,MW,0,0,0
+363,COPPER,CTax0,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+364,COPPER,CTax0,Prince Edward Island,capacity|hydro,MW,0,0,0
+365,COPPER,CTax0,Prince Edward Island,capacity|wind,MW,203.6,0,0
+366,COPPER,CTax0,Prince Edward Island,capacity|solar,MW,0,,
+367,COPPER,CTax0,Prince Edward Island,capacity|waste,MW,1.2,,
+368,COPPER,CTax0,Prince Edward Island,capacity|diesel,MW,55,,
+369,COPPER,CTax50,Prince Edward Island,capacity|gas cc,MW,0,0,0
+370,COPPER,CTax50,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+371,COPPER,CTax50,Prince Edward Island,capacity|coal,MW,0,0,0
+372,COPPER,CTax50,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+373,COPPER,CTax50,Prince Edward Island,capacity|hydro,MW,0,0,0
+374,COPPER,CTax50,Prince Edward Island,capacity|wind,MW,203.6,0,0
+375,COPPER,CTax50,Prince Edward Island,capacity|solar,MW,0,,
+376,COPPER,CTax50,Prince Edward Island,capacity|waste,MW,1.2,,
+377,COPPER,CTax50,Prince Edward Island,capacity|diesel,MW,55,,
+378,COPPER,CTax100,Prince Edward Island,capacity|gas cc,MW,0,0,0
+379,COPPER,CTax100,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+380,COPPER,CTax100,Prince Edward Island,capacity|coal,MW,0,0,0
+381,COPPER,CTax100,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+382,COPPER,CTax100,Prince Edward Island,capacity|hydro,MW,0,0,0
+383,COPPER,CTax100,Prince Edward Island,capacity|wind,MW,203.6,0,0
+384,COPPER,CTax100,Prince Edward Island,capacity|solar,MW,0,,
+385,COPPER,CTax100,Prince Edward Island,capacity|waste,MW,1.2,,
+386,COPPER,CTax100,Prince Edward Island,capacity|diesel,MW,55,,
+387,COPPER,CTax150,Prince Edward Island,capacity|gas cc,MW,0,0,0
+388,COPPER,CTax150,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+389,COPPER,CTax150,Prince Edward Island,capacity|coal,MW,0,0,0
+390,COPPER,CTax150,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+391,COPPER,CTax150,Prince Edward Island,capacity|hydro,MW,0,0,0
+392,COPPER,CTax150,Prince Edward Island,capacity|wind,MW,203.6,0,0
+393,COPPER,CTax150,Prince Edward Island,capacity|solar,MW,0,,
+394,COPPER,CTax150,Prince Edward Island,capacity|waste,MW,1.2,,
+395,COPPER,CTax150,Prince Edward Island,capacity|diesel,MW,55,,
+396,COPPER,CTax200,Prince Edward Island,capacity|gas cc,MW,0,0,0
+397,COPPER,CTax200,Prince Edward Island,capacity|gas sc,MW,104,0.602291406,0
+398,COPPER,CTax200,Prince Edward Island,capacity|coal,MW,0,0,0
+399,COPPER,CTax200,Prince Edward Island,capacity|nuclear,MW,30,7.936417628,51.82615567
+400,COPPER,CTax200,Prince Edward Island,capacity|hydro,MW,0,0,0
+401,COPPER,CTax200,Prince Edward Island,capacity|wind,MW,203.6,0,0
+402,COPPER,CTax200,Prince Edward Island,capacity|solar,MW,0,,
+403,COPPER,CTax200,Prince Edward Island,capacity|waste,MW,1.2,,
+404,COPPER,CTax200,Prince Edward Island,capacity|diesel,MW,55,,
+405,COPPER,CTax0,Quebec,capacity|gas cc,MW,917.3,1264.314826,4729.091892
+406,COPPER,CTax0,Quebec,capacity|gas sc,MW,10906,0,0
+407,COPPER,CTax0,Quebec,capacity|coal,MW,27434,0,0
+408,COPPER,CTax0,Quebec,capacity|nuclear,MW,0,0,0
+409,COPPER,CTax0,Quebec,capacity|hydro,MW,1369.7,0,0
+410,COPPER,CTax0,Quebec,capacity|wind,MW,466,3306.7,3306.7
+411,COPPER,CTax0,Quebec,capacity|solar,MW,630,33.4,33.4
+412,COPPER,CTax0,Quebec,capacity|waste,MW,416,-3.92E-12,0
+413,COPPER,CTax0,Quebec,capacity|diesel,MW,0,0,0
+414,COPPER,CTax50,Quebec,capacity|gas cc,MW,917.3,965.5,1363.184333
+415,COPPER,CTax50,Quebec,capacity|gas sc,MW,10906,0,0
+416,COPPER,CTax50,Quebec,capacity|coal,MW,27434,0,0
+417,COPPER,CTax50,Quebec,capacity|nuclear,MW,0,0,0
+418,COPPER,CTax50,Quebec,capacity|hydro,MW,1369.7,0,0
+419,COPPER,CTax50,Quebec,capacity|wind,MW,466,3592.324755,6487.989594
+420,COPPER,CTax50,Quebec,capacity|solar,MW,630,33.4,33.4
+421,COPPER,CTax50,Quebec,capacity|waste,MW,416,524.75,524.75
+422,COPPER,CTax50,Quebec,capacity|diesel,MW,0,0,0
+423,COPPER,CTax100,Quebec,capacity|gas cc,MW,917.3,965.5,965.5
+424,COPPER,CTax100,Quebec,capacity|gas sc,MW,10906,0,0
+425,COPPER,CTax100,Quebec,capacity|coal,MW,27434,0,0
+426,COPPER,CTax100,Quebec,capacity|nuclear,MW,0,0,0
+427,COPPER,CTax100,Quebec,capacity|hydro,MW,1369.7,0,0
+428,COPPER,CTax100,Quebec,capacity|wind,MW,466,3721.876118,8310.914037
+429,COPPER,CTax100,Quebec,capacity|solar,MW,630,33.4,33.4
+430,COPPER,CTax100,Quebec,capacity|waste,MW,416,524.75,524.75
+431,COPPER,CTax100,Quebec,capacity|diesel,MW,0,0,0
+432,COPPER,CTax150,Quebec,capacity|gas cc,MW,917.3,965.5,965.5
+433,COPPER,CTax150,Quebec,capacity|gas sc,MW,10906,0,0
+434,COPPER,CTax150,Quebec,capacity|coal,MW,27434,0,0
+435,COPPER,CTax150,Quebec,capacity|nuclear,MW,0,0,0
+436,COPPER,CTax150,Quebec,capacity|hydro,MW,1369.7,0,0
+437,COPPER,CTax150,Quebec,capacity|wind,MW,466,3779.828936,8378.25182
+438,COPPER,CTax150,Quebec,capacity|solar,MW,630,33.4,33.4
+439,COPPER,CTax150,Quebec,capacity|waste,MW,416,524.75,524.75
+440,COPPER,CTax150,Quebec,capacity|diesel,MW,0,0,0
+441,COPPER,CTax200,Quebec,capacity|gas cc,MW,917.3,965.5,3888.759902
+442,COPPER,CTax200,Quebec,capacity|gas sc,MW,10906,0,0
+443,COPPER,CTax200,Quebec,capacity|coal,MW,27434,0,0
+444,COPPER,CTax200,Quebec,capacity|nuclear,MW,0,0,0
+445,COPPER,CTax200,Quebec,capacity|hydro,MW,1369.7,0,0
+446,COPPER,CTax200,Quebec,capacity|wind,MW,466,3306.7,3426.7
+447,COPPER,CTax200,Quebec,capacity|solar,MW,630,33.4,33.4
+448,COPPER,CTax200,Quebec,capacity|waste,MW,416,480.0028998,312.65
+449,COPPER,CTax200,Quebec,capacity|diesel,MW,0,0,0
+450,COPPER,CTax0,Canada,capacity|gas cc,MW,12298.479,17073.10159,35404.49261
+451,COPPER,CTax0,Canada,capacity|gas sc,MW,11066.95,3460.267482,1448.7
+452,COPPER,CTax0,Canada,capacity|coal,MW,8688,5962.882077,2984
+453,COPPER,CTax0,Canada,capacity|nuclear,MW,2367,13650,13650
+454,COPPER,CTax0,Canada,capacity|hydro,MW,2871.59,84293.68,82527.81
+455,COPPER,CTax0,Canada,capacity|wind,MW,12799,11138.5,11722.6
+456,COPPER,CTax0,Canada,capacity|solar,MW,13042.2,1955.05,1955.05
+457,COPPER,CTax0,Canada,capacity|waste,MW,1785.15,-3.92E-12,-2.30E-11
+458,COPPER,CTax0,Canada,capacity|diesel,MW,83964.323,1132.958819,5
+459,COPPER,CTax50,Canada,capacity|gas cc,MW,12298.479,16211.76407,22890.28198
+460,COPPER,CTax50,Canada,capacity|gas sc,MW,11066.95,3702.710338,2670.779429
+461,COPPER,CTax50,Canada,capacity|coal,MW,8688,0,0
+462,COPPER,CTax50,Canada,capacity|nuclear,MW,2367,13650,13650
+463,COPPER,CTax50,Canada,capacity|hydro,MW,2871.59,84474.68,83745.11
+464,COPPER,CTax50,Canada,capacity|wind,MW,12799,24080.19315,44488.13973
+465,COPPER,CTax50,Canada,capacity|solar,MW,13042.2,1955.05,1955.05
+466,COPPER,CTax50,Canada,capacity|waste,MW,1785.15,1872.74,1684.69
+467,COPPER,CTax50,Canada,capacity|diesel,MW,83964.323,799.8471302,5
+468,COPPER,CTax100,Canada,capacity|gas cc,MW,12298.479,11505.55869,14035.73464
+469,COPPER,CTax100,Canada,capacity|gas sc,MW,11066.95,4454.709119,3491.1
+470,COPPER,CTax100,Canada,capacity|coal,MW,8688,0,0
+471,COPPER,CTax100,Canada,capacity|nuclear,MW,2367,13650,13650
+472,COPPER,CTax100,Canada,capacity|hydro,MW,2871.59,84522.68,84831.28
+473,COPPER,CTax100,Canada,capacity|wind,MW,12799,37737.0743,67683.28898
+474,COPPER,CTax100,Canada,capacity|solar,MW,13042.2,1955.05,1983.452726
+475,COPPER,CTax100,Canada,capacity|waste,MW,1785.15,1872.74,1684.69
+476,COPPER,CTax100,Canada,capacity|diesel,MW,83964.323,823.6017999,5
+477,COPPER,CTax150,Canada,capacity|gas cc,MW,12298.479,10041.17011,12150.75063
+478,COPPER,CTax150,Canada,capacity|gas sc,MW,11066.95,3086.93577,1448.7
+479,COPPER,CTax150,Canada,capacity|coal,MW,8688,0,0
+480,COPPER,CTax150,Canada,capacity|nuclear,MW,2367,13650,13650
+481,COPPER,CTax150,Canada,capacity|hydro,MW,2871.59,84525.68,86146.28
+482,COPPER,CTax150,Canada,capacity|wind,MW,12799,47289.70862,75597.72239
+483,COPPER,CTax150,Canada,capacity|solar,MW,13042.2,1955.05,1975.1
+484,COPPER,CTax150,Canada,capacity|waste,MW,1785.15,1872.74,1684.69
+485,COPPER,CTax150,Canada,capacity|diesel,MW,83964.323,775.6874728,5
+486,COPPER,CTax200,Canada,capacity|gas cc,MW,12298.479,21018.73871,34434.30757
+487,COPPER,CTax200,Canada,capacity|gas sc,MW,11066.95,3283.886341,1448.7
+488,COPPER,CTax200,Canada,capacity|coal,MW,8688,0,0
+489,COPPER,CTax200,Canada,capacity|nuclear,MW,2367,13650,13650
+490,COPPER,CTax200,Canada,capacity|hydro,MW,2871.59,84461.68,82981.31
+491,COPPER,CTax200,Canada,capacity|wind,MW,12799,12928.61147,17870.44893
+492,COPPER,CTax200,Canada,capacity|solar,MW,13042.2,1955.05,1955.05
+493,COPPER,CTax200,Canada,capacity|waste,MW,1785.15,1827.9929,1472.59
+494,COPPER,CTax200,Canada,capacity|diesel,MW,83964.323,1117.878193,5
+495,COPPER,CTax0,Canada,Emissions|Carbon,Mtonne,0.001729665,79.89018183,0
+496,COPPER,CTax50,Canada,Emissions|Carbon,Mtonne,0,36.21654799,0
+497,COPPER,CTax100,Canada,Emissions|Carbon,Mtonne,0.016497231,20.4435975,0.072038889
+498,COPPER,CTax150,Canada,Emissions|Carbon,Mtonne,0.008895042,9.276173421,0
+499,COPPER,CTax200,Canada,Emissions|Carbon,Mtonne,0,50.1475653,0
+500,COPPER,CTax0,British Columbia,Emissions|Carbon,Mtonne,0.001729665,3.567224178,9.334887316
+501,COPPER,CTax50,British Columbia,Emissions|Carbon,Mtonne,0.001729665,1.713112639,8.480236944
+502,COPPER,CTax100,British Columbia,Emissions|Carbon,Mtonne,0.001729665,1.423830286,5.96591481
+503,COPPER,CTax150,British Columbia,Emissions|Carbon,Mtonne,0.001729665,1.106402134,1.213867108
+504,COPPER,CTax200,British Columbia,Emissions|Carbon,Mtonne,0.001729665,2.654472959,8.617921715
+505,COPPER,CTax0,Alberta,Emissions|Carbon,Mtonne,0,46.21732562,50.33058888
+506,COPPER,CTax50,Alberta,Emissions|Carbon,Mtonne,0,28.01714329,35.86873592
+507,COPPER,CTax100,Alberta,Emissions|Carbon,Mtonne,0,15.066021,13.7950598
+508,COPPER,CTax150,Alberta,Emissions|Carbon,Mtonne,0,5.207730352,6.448267061
+509,COPPER,CTax200,Alberta,Emissions|Carbon,Mtonne,0,32.73327008,42.71069752
+510,COPPER,CTax0,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,13.37873132,16.81806321
+511,COPPER,CTax50,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,3.196910598,3.173187751
+512,COPPER,CTax100,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,0.932376666,0.993391269
+513,COPPER,CTax150,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,0,0.883478872
+514,COPPER,CTax200,Saskatchewan,Emissions|Carbon,Mtonne,0.016497231,7.702557742,10.51620729
+515,COPPER,CTax0,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0.476365545,1.992552935
+516,COPPER,CTax50,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0,0.010140392
+517,COPPER,CTax100,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0,0.047331031
+518,COPPER,CTax150,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0,0
+519,COPPER,CTax200,Manitoba,Emissions|Carbon,Mtonne,0.008895042,0.283125615,0.800340821
+520,COPPER,CTax0,Ontario,Emissions|Carbon,Mtonne,0,3.022589327,11.51773487
+521,COPPER,CTax50,Ontario,Emissions|Carbon,Mtonne,0,1.453343343,0.74271342
+522,COPPER,CTax100,Ontario,Emissions|Carbon,Mtonne,0,1.345775645,0.863527897
+523,COPPER,CTax150,Ontario,Emissions|Carbon,Mtonne,0,1.264416464,0.866114735
+524,COPPER,CTax200,Ontario,Emissions|Carbon,Mtonne,0,1.910113885,7.49367838
+525,COPPER,CTax0,Quebec,Emissions|Carbon,Mtonne,0.002654061,2.338670125,11.9543713
+526,COPPER,CTax50,Quebec,Emissions|Carbon,Mtonne,0.002654061,0.610156545,1.112245353
+527,COPPER,CTax100,Quebec,Emissions|Carbon,Mtonne,0.002654061,0.610156545,0.638823427
+528,COPPER,CTax150,Quebec,Emissions|Carbon,Mtonne,0.002654061,0.610156545,0.617557597
+529,COPPER,CTax200,Quebec,Emissions|Carbon,Mtonne,0.002654061,0.965501449,9.830149385
+530,COPPER,CTax0,New Brunswick,Emissions|Carbon,Mtonne,0,4.287957105,3.485149269
+531,COPPER,CTax50,New Brunswick,Emissions|Carbon,Mtonne,0,0.911018478,1.941449275
+532,COPPER,CTax100,New Brunswick,Emissions|Carbon,Mtonne,0,0.867412935,1.188370225
+533,COPPER,CTax150,New Brunswick,Emissions|Carbon,Mtonne,0,0.900228091,1.131513783
+534,COPPER,CTax200,New Brunswick,Emissions|Carbon,Mtonne,0,1.746837044,2.939163026
+535,COPPER,CTax0,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.033970354,0.033970354
+536,COPPER,CTax50,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.016026155,0.033970354
+537,COPPER,CTax100,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.010263735,0.033970354
+538,COPPER,CTax150,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.008111411,0.033970354
+539,COPPER,CTax200,Newfoundland and Labrador,Emissions|Carbon,Mtonne,0.026023642,0.027146194,0.033970354
+540,COPPER,CTax0,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,5.982577674,2.39706987
+541,COPPER,CTax50,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,0.283907978,0.259009068
+542,COPPER,CTax100,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,0.174491013,0.17728321
+543,COPPER,CTax150,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,0.165872204,0.16512057
+544,COPPER,CTax200,Nova Scotia,Emissions|Carbon,Mtonne,0.453253082,2.07858761,2.134355201
+545,COPPER,CTax0,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.584770577,0.796813429
+546,COPPER,CTax50,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.014928965,0.100499496
+547,COPPER,CTax100,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.013269674,0.077381579
+548,COPPER,CTax150,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.01325622,0.068279997
+549,COPPER,CTax200,Prince Edward Island,Emissions|Carbon,Mtonne,9.679227052,0.045952724,0.172158575
