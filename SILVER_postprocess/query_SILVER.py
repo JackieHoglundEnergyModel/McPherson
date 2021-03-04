@@ -4,18 +4,28 @@ import matplotlib.pyplot as plt
 import glob
 import os
 
-def import_data():
+def combine_data():
     # import all csv files from silver results folder
     # todo: parse the dates to combine into a single dataframe
-    print(os.getcwd())
+    #print(os.getcwd())
     owd = os.getcwd()
-   # os.chdir('SILVER_results_AB')
-    #all_filenames = [i for i in glob.glob('*.{}'.format('csv'))] # do this https://www.freecodecamp.org/news/how-to-combine-multiple-csv-files-with-8-lines-of-code-265183e0854/
+    os.chdir('SILVER_results_AB')
+    #print(os.getcwd())
+    all_filenames = [i for i in glob.glob('UC_Results_*.csv')] # do this https://www.freecodecamp.org/news/how-to-combine-multiple-csv-files-with-8-lines-of-code-265183e0854/
+                                                            #or this https://pandasninja.com/2019/04/how-to-read-lots-of-csv-files-easily-into-pandas/
+    print(all_filenames)
+    combined_csv = pd.concat([pd.read_csv(f,skiprows=[i for i in range(1,30)],skipfooter=749) for f in all_filenames])
     os.chdir(owd)
+    combined_csv.to_csv("combined_csv.csv", index=False, encoding='utf-8-sig')
+    #sort combined .csv jsut in case
+    
     print(os.getcwd())
 
+
+def import_data():
+
     path = "C:/Users/joelg/Documents/0_School/4B/CIVE 499/visualizations/SILVER_postprocess"
-    # date range string inputs here
+    # date range string inputs heregit
 
     UC_Results = pd.read_csv(
         path + '/SILVER_results_AB/UC_Results_2012-01-31_2012-03-01.csv',index_col=0, skiprows=[i for i in range(1,30)],skipfooter=749)
@@ -74,11 +84,13 @@ def dispatch_stack_plot(gen):
 # ----------------------------------------------------------------------------------------------------------------------
 
 def main():
+    combine_data()
     Generators, Map, Lines, VRE, Storage = import_data()
     total_gen = total_generation(Generators, Map)
     gen_type = dispatch_stack(Generators, Map)
     dispatch_stack_plot(gen_type)
     total_generation_plot(total_gen)
-
+    x=1+1
+    print(x)
 if __name__ == "__main__":
     main()
