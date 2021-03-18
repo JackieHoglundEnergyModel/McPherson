@@ -1,0 +1,85 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+    
+      <meta charset="utf-8">
+      <title>Bokeh Plot</title>
+      
+      
+        
+          
+        
+        
+          
+        <script type="text/javascript" src="https://cdn.bokeh.org/bokeh/release/bokeh-2.2.3.min.js" integrity="sha384-T2yuo9Oe71Cz/I4X9Ac5+gpEa5a8PpJCDlqKYO0CfAuEszu1JrXLl8YugMqYe3sM" crossorigin="anonymous"></script>
+        <script type="text/javascript">
+            Bokeh.set_log_level("info");
+        </script>
+        
+      
+      
+    
+  </head>
+  
+  
+  <body>
+    
+      
+        
+          
+          
+            
+              <div class="bk-root" id="d507f298-cdc5-48a8-8162-d513a1cd4551" data-root-id="1318"></div>
+            
+          
+        
+      
+      
+        <script type="application/json" id="1593">
+          {"3a8b1612-3dcb-47e5-a0ac-570bdb3f1370":{"roots":{"references":[{"attributes":{"axis":{"id":"1329"},"minor_grid_line_color":"#eeeeee","ticker":null},"id":"1332","type":"Grid"},{"attributes":{},"id":"1383","type":"UnionRenderers"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar"]},"id":"1360","type":"Stack"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass","coal"]},"id":"1366","type":"Stack"},{"attributes":{"bottom":{"expr":{"id":"1362"}},"fill_color":{"value":"#fee08b"},"line_color":{"value":"#fee08b"},"top":{"expr":{"id":"1363"}},"width":{"value":0.7},"x":null},"id":"1444","type":"VBar"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1416"},"hover_glyph":null,"muted_glyph":null,"name":"Solar","nonselection_glyph":{"id":"1417"},"selection_glyph":null,"view":{"id":"1419"}},"id":"1418","type":"GlyphRenderer"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind"]},"id":"1362","type":"Stack"},{"attributes":{"bottom":{"expr":{"id":"1362"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#fee08b"},"line_alpha":{"value":0.1},"line_color":{"value":"#fee08b"},"top":{"expr":{"id":"1363"}},"width":{"value":0.7},"x":null},"id":"1445","type":"VBar"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar"]},"id":"1359","type":"Stack"},{"attributes":{"source":{"id":"1351"}},"id":"1447","type":"CDSView"},{"attributes":{},"id":"1327","type":"LinearScale"},{"attributes":{"axis":{"id":"1333"},"dimension":1,"minor_grid_line_color":"#eeeeee","ticker":null},"id":"1336","type":"Grid"},{"attributes":{"source":{"id":"1351"}},"id":"1489","type":"CDSView"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass","coal","hydro_daily"]},"id":"1368","type":"Stack"},{"attributes":{"bottom":{"expr":{"id":"1368"}},"fill_color":{"value":"#d53e4f"},"line_color":{"value":"#d53e4f"},"top":{"expr":{"id":"1369"}},"width":{"value":0.7},"x":null},"id":"1486","type":"VBar"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1444"},"hover_glyph":null,"muted_glyph":null,"name":"biomass","nonselection_glyph":{"id":"1445"},"selection_glyph":null,"view":{"id":"1447"}},"id":"1446","type":"GlyphRenderer"},{"attributes":{"label":{"value":"NG_CT"},"renderers":[{"id":"1404"}]},"id":"1414","type":"LegendItem"},{"attributes":{"label":{"value":"importexport"},"renderers":[{"id":"1502"}]},"id":"1512","type":"LegendItem"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind"]},"id":"1361","type":"Stack"},{"attributes":{},"id":"1325","type":"LinearScale"},{"attributes":{"bottom":{"expr":{"id":"1368"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#d53e4f"},"line_alpha":{"value":0.1},"line_color":{"value":"#d53e4f"},"top":{"expr":{"id":"1369"}},"width":{"value":0.7},"x":null},"id":"1487","type":"VBar"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass","coal","hydro_daily","hydro_hourly"]},"id":"1370","type":"Stack"},{"attributes":{"bottom":{"expr":{"id":"1356"}},"fill_color":{"value":"#66c2a5"},"line_color":{"value":"#66c2a5"},"top":{"expr":{"id":"1357"}},"width":{"value":0.7},"x":null},"id":"1402","type":"VBar"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1486"},"hover_glyph":null,"muted_glyph":null,"name":"hydro_hourly","nonselection_glyph":{"id":"1487"},"selection_glyph":null,"view":{"id":"1489"}},"id":"1488","type":"GlyphRenderer"},{"attributes":{"label":{"value":"biomass"},"renderers":[{"id":"1446"}]},"id":"1456","type":"LegendItem"},{"attributes":{"bottom":{"expr":{"id":"1352"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#5e4fa2"},"line_alpha":{"value":0.1},"line_color":{"value":"#5e4fa2"},"top":{"expr":{"id":"1353"}},"width":{"value":0.7},"x":null},"id":"1374","type":"VBar"},{"attributes":{},"id":"1338","type":"WheelZoomTool"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT"]},"id":"1357","type":"Stack"},{"attributes":{},"id":"1342","type":"HelpTool"},{"attributes":{"label":{"value":"Wind"},"renderers":[{"id":"1432"}]},"id":"1442","type":"LegendItem"},{"attributes":{"fields":["NG_CC","NG_CG"]},"id":"1356","type":"Stack"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass","coal","hydro_daily"]},"id":"1367","type":"Stack"},{"attributes":{"source":{"id":"1351"}},"id":"1405","type":"CDSView"},{"attributes":{"active_drag":{"id":"1339"},"active_inspect":"auto","active_multi":null,"active_scroll":"auto","active_tap":"auto","tools":[{"id":"1337"},{"id":"1338"},{"id":"1339"},{"id":"1340"},{"id":"1341"},{"id":"1342"}]},"id":"1344","type":"Toolbar"},{"attributes":{"source":{"id":"1351"}},"id":"1376","type":"CDSView"},{"attributes":{"source":{"id":"1351"}},"id":"1475","type":"CDSView"},{"attributes":{"label":{"value":"Solar"},"renderers":[{"id":"1418"}]},"id":"1428","type":"LegendItem"},{"attributes":{"label":{"value":"hydro_daily"},"renderers":[{"id":"1474"}]},"id":"1484","type":"LegendItem"},{"attributes":{"bottom":{"expr":{"id":"1366"}},"fill_color":{"value":"#f46d43"},"line_color":{"value":"#f46d43"},"top":{"expr":{"id":"1367"}},"width":{"value":0.7},"x":null},"id":"1472","type":"VBar"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass","coal","hydro_daily","hydro_hourly"]},"id":"1369","type":"Stack"},{"attributes":{"axis_label":"MWH","formatter":{"id":"1379"},"ticker":{"id":"1334"}},"id":"1333","type":"LinearAxis"},{"attributes":{},"id":"1384","type":"Selection"},{"attributes":{"source":{"id":"1351"}},"id":"1503","type":"CDSView"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT"]},"id":"1358","type":"Stack"},{"attributes":{"bottom":{"expr":{"id":"1370"}},"fill_color":{"value":"#9e0142"},"line_color":{"value":"#9e0142"},"top":{"expr":{"id":"1371"}},"width":{"value":0.7},"x":null},"id":"1500","type":"VBar"},{"attributes":{},"id":"1341","type":"ResetTool"},{"attributes":{"fields":["NG_CC","NG_CG"]},"id":"1355","type":"Stack"},{"attributes":{},"id":"1337","type":"PanTool"},{"attributes":{"bottom":{"expr":{"id":"1366"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#f46d43"},"line_alpha":{"value":0.1},"line_color":{"value":"#f46d43"},"top":{"expr":{"id":"1367"}},"width":{"value":0.7},"x":null},"id":"1473","type":"VBar"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass","coal"]},"id":"1365","type":"Stack"},{"attributes":{"bottom":{"expr":{"id":"1370"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#9e0142"},"line_alpha":{"value":0.1},"line_color":{"value":"#9e0142"},"top":{"expr":{"id":"1371"}},"width":{"value":0.7},"x":null},"id":"1501","type":"VBar"},{"attributes":{},"id":"1330","type":"BasicTicker"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1373"},"hover_glyph":null,"muted_glyph":null,"name":"NG_CC","nonselection_glyph":{"id":"1374"},"selection_glyph":null,"view":{"id":"1376"}},"id":"1375","type":"GlyphRenderer"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1458"},"hover_glyph":null,"muted_glyph":null,"name":"coal","nonselection_glyph":{"id":"1459"},"selection_glyph":null,"view":{"id":"1461"}},"id":"1460","type":"GlyphRenderer"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1472"},"hover_glyph":null,"muted_glyph":null,"name":"hydro_daily","nonselection_glyph":{"id":"1473"},"selection_glyph":null,"view":{"id":"1475"}},"id":"1474","type":"GlyphRenderer"},{"attributes":{"bottom":{"expr":{"id":"1354"}},"fill_color":{"value":"#3288bd"},"line_color":{"value":"#3288bd"},"top":{"expr":{"id":"1355"}},"width":{"value":0.7},"x":null},"id":"1388","type":"VBar"},{"attributes":{"source":{"id":"1351"}},"id":"1433","type":"CDSView"},{"attributes":{"label":{"value":"NG_CG"},"renderers":[{"id":"1390"}]},"id":"1400","type":"LegendItem"},{"attributes":{"bottom":{"expr":{"id":"1364"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#fdae61"},"line_alpha":{"value":0.1},"line_color":{"value":"#fdae61"},"top":{"expr":{"id":"1365"}},"width":{"value":0.7},"x":null},"id":"1459","type":"VBar"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass"]},"id":"1363","type":"Stack"},{"attributes":{"source":{"id":"1351"}},"id":"1391","type":"CDSView"},{"attributes":{"bottom":{"expr":{"id":"1360"}},"fill_color":{"value":"#e6f598"},"line_color":{"value":"#e6f598"},"top":{"expr":{"id":"1361"}},"width":{"value":0.7},"x":null},"id":"1430","type":"VBar"},{"attributes":{"bottom":{"expr":{"id":"1354"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#3288bd"},"line_alpha":{"value":0.1},"line_color":{"value":"#3288bd"},"top":{"expr":{"id":"1355"}},"width":{"value":0.7},"x":null},"id":"1389","type":"VBar"},{"attributes":{},"id":"1381","type":"BasicTickFormatter"},{"attributes":{},"id":"1379","type":"BasicTickFormatter"},{"attributes":{"label":{"value":"NG_CC"},"renderers":[{"id":"1375"}]},"id":"1386","type":"LegendItem"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1388"},"hover_glyph":null,"muted_glyph":null,"name":"NG_CG","nonselection_glyph":{"id":"1389"},"selection_glyph":null,"view":{"id":"1391"}},"id":"1390","type":"GlyphRenderer"},{"attributes":{"bottom":{"expr":{"id":"1352"}},"fill_color":{"value":"#5e4fa2"},"line_color":{"value":"#5e4fa2"},"top":{"expr":{"id":"1353"}},"width":{"value":0.7},"x":null},"id":"1373","type":"VBar"},{"attributes":{"bottom":{"expr":{"id":"1364"}},"fill_color":{"value":"#fdae61"},"line_color":{"value":"#fdae61"},"top":{"expr":{"id":"1365"}},"width":{"value":0.7},"x":null},"id":"1458","type":"VBar"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass","coal","hydro_daily","hydro_hourly","importexport"]},"id":"1371","type":"Stack"},{"attributes":{"text":"test"},"id":"1319","type":"Title"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1402"},"hover_glyph":null,"muted_glyph":null,"name":"NG_CT","nonselection_glyph":{"id":"1403"},"selection_glyph":null,"view":{"id":"1405"}},"id":"1404","type":"GlyphRenderer"},{"attributes":{"fields":[]},"id":"1352","type":"Stack"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1500"},"hover_glyph":null,"muted_glyph":null,"name":"importexport","nonselection_glyph":{"id":"1501"},"selection_glyph":null,"view":{"id":"1503"}},"id":"1502","type":"GlyphRenderer"},{"attributes":{},"id":"1340","type":"SaveTool"},{"attributes":{"bottom":{"expr":{"id":"1360"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#e6f598"},"line_alpha":{"value":0.1},"line_color":{"value":"#e6f598"},"top":{"expr":{"id":"1361"}},"width":{"value":0.7},"x":null},"id":"1431","type":"VBar"},{"attributes":{"source":{"id":"1351"}},"id":"1461","type":"CDSView"},{"attributes":{},"id":"1334","type":"BasicTicker"},{"attributes":{"data_source":{"id":"1351"},"glyph":{"id":"1430"},"hover_glyph":null,"muted_glyph":null,"name":"Wind","nonselection_glyph":{"id":"1431"},"selection_glyph":null,"view":{"id":"1433"}},"id":"1432","type":"GlyphRenderer"},{"attributes":{"formatter":{"id":"1381"},"ticker":{"id":"1330"}},"id":"1329","type":"LinearAxis"},{"attributes":{"bottom":{"expr":{"id":"1356"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#66c2a5"},"line_alpha":{"value":0.1},"line_color":{"value":"#66c2a5"},"top":{"expr":{"id":"1357"}},"width":{"value":0.7},"x":null},"id":"1403","type":"VBar"},{"attributes":{"fields":["NG_CC","NG_CG","NG_CT","Solar","Wind","biomass"]},"id":"1364","type":"Stack"},{"attributes":{"below":[{"id":"1329"}],"center":[{"id":"1332"},{"id":"1336"},{"id":"1385"}],"left":[{"id":"1333"}],"plot_height":500,"plot_width":700,"renderers":[{"id":"1375"},{"id":"1390"},{"id":"1404"},{"id":"1418"},{"id":"1432"},{"id":"1446"},{"id":"1460"},{"id":"1474"},{"id":"1488"},{"id":"1502"}],"title":{"id":"1319"},"toolbar":{"id":"1344"},"toolbar_location":"left","x_range":{"id":"1321"},"x_scale":{"id":"1325"},"y_range":{"id":"1323"},"y_scale":{"id":"1327"}},"id":"1318","subtype":"Figure","type":"Plot"},{"attributes":{"bottom":{"expr":{"id":"1358"}},"fill_alpha":{"value":0.1},"fill_color":{"value":"#abdda4"},"line_alpha":{"value":0.1},"line_color":{"value":"#abdda4"},"top":{"expr":{"id":"1359"}},"width":{"value":0.7},"x":null},"id":"1417","type":"VBar"},{"attributes":{},"id":"1321","type":"DataRange1d"},{"attributes":{"click_policy":"hide","items":[{"id":"1512"},{"id":"1498"},{"id":"1484"},{"id":"1470"},{"id":"1456"},{"id":"1442"},{"id":"1428"},{"id":"1414"},{"id":"1400"},{"id":"1386"}],"location":"top_left"},"id":"1385","type":"Legend"},{"attributes":{"bottom":{"expr":{"id":"1358"}},"fill_color":{"value":"#abdda4"},"line_color":{"value":"#abdda4"},"top":{"expr":{"id":"1359"}},"width":{"value":0.7},"x":null},"id":"1416","type":"VBar"},{"attributes":{"fields":["NG_CC"]},"id":"1353","type":"Stack"},{"attributes":{"overlay":{"id":"1343"}},"id":"1339","type":"BoxZoomTool"},{"attributes":{"source":{"id":"1351"}},"id":"1419","type":"CDSView"},{"attributes":{"label":{"value":"hydro_hourly"},"renderers":[{"id":"1488"}]},"id":"1498","type":"LegendItem"},{"attributes":{"label":{"value":"coal"},"renderers":[{"id":"1460"}]},"id":"1470","type":"LegendItem"},{"attributes":{},"id":"1323","type":"DataRange1d"},{"attributes":{"data":{"NG_CC":{"__ndarray__":"bP7EElnqcEE=","dtype":"float64","order":"little","shape":[1]},"NG_CG":{"__ndarray__":"wQL/GtLla0E=","dtype":"float64","order":"little","shape":[1]},"NG_CT":{"__ndarray__":"7OuL3F/PTUE=","dtype":"float64","order":"little","shape":[1]},"Solar":{"__ndarray__":"ogdpmdXi1kA=","dtype":"float64","order":"little","shape":[1]},"Wind":{"__ndarray__":"lJAPWg/xT0E=","dtype":"float64","order":"little","shape":[1]},"biomass":{"__ndarray__":"CIOwiYDUS0E=","dtype":"float64","order":"little","shape":[1]},"coal":{"__ndarray__":"8hkyGW5rhEE=","dtype":"float64","order":"little","shape":[1]},"hydro_daily":{"__ndarray__":"iOkmMTjiJUE=","dtype":"float64","order":"little","shape":[1]},"hydro_hourly":{"__ndarray__":"7FrTPPS4EkE=","dtype":"float64","order":"little","shape":[1]},"importexport":{"__ndarray__":"NjMzMyOVRUE=","dtype":"float64","order":"little","shape":[1]},"index":[0]},"selected":{"id":"1384"},"selection_policy":{"id":"1383"}},"id":"1351","type":"ColumnDataSource"},{"attributes":{"bottom_units":"screen","fill_alpha":0.5,"fill_color":"lightgrey","left_units":"screen","level":"overlay","line_alpha":1.0,"line_color":"black","line_dash":[4,4],"line_width":2,"right_units":"screen","top_units":"screen"},"id":"1343","type":"BoxAnnotation"},{"attributes":{"fields":["NG_CC"]},"id":"1354","type":"Stack"}],"root_ids":["1318"]},"title":"Bokeh Application","version":"2.2.3"}}
+        </script>
+        <script type="text/javascript">
+          (function() {
+            var fn = function() {
+              Bokeh.safely(function() {
+                (function(root) {
+                  function embed_document(root) {
+                    
+                  var docs_json = document.getElementById('1593').textContent;
+                  var render_items = [{"docid":"3a8b1612-3dcb-47e5-a0ac-570bdb3f1370","root_ids":["1318"],"roots":{"1318":"d507f298-cdc5-48a8-8162-d513a1cd4551"}}];
+                  root.Bokeh.embed.embed_items(docs_json, render_items);
+                
+                  }
+                  if (root.Bokeh !== undefined) {
+                    embed_document(root);
+                  } else {
+                    var attempts = 0;
+                    var timer = setInterval(function(root) {
+                      if (root.Bokeh !== undefined) {
+                        clearInterval(timer);
+                        embed_document(root);
+                      } else {
+                        attempts++;
+                        if (attempts > 100) {
+                          clearInterval(timer);
+                          console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                        }
+                      }
+                    }, 10, root)
+                  }
+                })(window);
+              });
+            };
+            if (document.readyState != "loading") fn();
+            else document.addEventListener("DOMContentLoaded", fn);
+          })();
+        </script>
+    
+  </body>
+  
+</html>

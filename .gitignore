@@ -1,3 +1,5 @@
+*.ipynb_checkpoints
+
 
 CRESTv4 Data/outputs_analyze/cherk.csv
 
