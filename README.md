@@ -23,5 +23,5 @@ We welcome the community to contribute to the project. For any queries or questi
 
 Copyright 2021, SESIT and the developer team
 
-The pyam package is licensed under the Apache License, Version 2.0 (the "License");
+The platform is licensed under the Apache License, Version 2.0 (the "License");
 see [LICENSE](https://gitlab.com/McPherson/visualizations/-/blob/master/LICENSE)
