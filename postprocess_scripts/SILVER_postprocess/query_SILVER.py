@@ -124,7 +124,7 @@ def dispatch_stack_plot(gen):
 def main():
     Province = "AB"
     lines = import_line_flow(Province)
-    #print(lines)
+    print(lines)
     #Generators, Map = import_UC_results(Province)
     #Generators, Map, Lines, VRE, Storage = import_data()
     #total_gen = total_generation(Generators, Map)
