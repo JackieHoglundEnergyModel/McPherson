@@ -3,7 +3,7 @@
 ## Overview
 This tool takes output data from the SILVER electricity system model and visualizes the data in an interactive way on a locally hosted webapp. The webapp platform is based on Streamlit, and the plotting functions are based on Pandas and Bokeh. Data is provided from SILVER model outputs and spatial data collected externally.
 
-##Installation
+## Installation
 [to be completed more thoroughly]
 The non-standard libraries used in this app are:
 - pandas
@@ -30,6 +30,6 @@ All the functions required for processing the data are in the query_SILVER.py fi
 ## Contributing
 We welcome the community to contribute to the project. For any queries or questions, we prefer to use GitLab issues.
 
-##Support
-for any questions, contact Joel Grieco at the following email address:
+## Support
+For any questions, contact Joel Grieco at the following email address:
 joelkgrieco@gmail.com
