@@ -1,12 +1,13 @@
 import pandas as pd
+import itertools
 import numpy as np
 import matplotlib.pyplot as plt
 import glob
 import os
 import bokeh.plotting as bp
 from bokeh.palettes import brewer
-from bokeh.plotting import figure, output_file, show
-from bokeh.palettes import Spectral
+from bokeh.plotting import figure, output_file, show, save
+from bokeh.palettes import Spectral, Spectral11
 from bokeh.models import NumeralTickFormatter
 
 
@@ -66,21 +67,21 @@ def total_generation(UC_Results,UC_Map):
     # add up generation by generator kind
     total_gen = UC_Results.sum(axis=0, skipna=True)
     total_gen_1 = total_gen.groupby(level=0).sum().to_frame()
-    print(total_gen_1)
     return total_gen_1
 
 def total_generation_plot(gen):
     #transpose the dataframe and create stacked bar chart
-    p = figure(plot_width=700, plot_height=500, y_axis_label='MWH', title='test',toolbar_location="left", active_drag="box_zoom")
+    p = figure(plot_width=700, plot_height=500, y_axis_label='MWH', title='Annual Generation',
+               tools="pan, reset",toolbar_location="left", active_drag=None)
     p.grid.minor_grid_line_color = '#eeeeee'
     source = bp.ColumnDataSource(gen.T)
-    print(gen.T)
     names = list(gen.T.columns.values)
     p.vbar_stack(x=None,source=source,width=0.7, color=Spectral[len(names)],stackers=names, legend_label=names)
 
     p.legend.location = 'top_left'
     p.legend.items.reverse()
-    p.legend.click_policy = 'hide'
+    p.legend.click_policy = 'mute'
+    p.yaxis.formatter = NumeralTickFormatter(format="00")
 
     return(p)
 
@@ -98,14 +99,14 @@ def dispatch_stack(UC_Results,UC_Map):
 
 def dispatch_stack_plot(gen):
     # tool setup
-    TOOLTIPS = [("hour", "$index"),
-                ("Load", "($y)"), ]
-    output_file('stacked_area.html')
+    TOOLTIPS = [("hour", "@{Time}"),
+                ("Energy generated ", "$sy MWH"), ]
+
     width = 1500
     height = 500
-    title = 'Click on legend entries to hide the corresponding lines'
+    title = 'Dispatch by Generator Type'
     p = figure(plot_width=width, plot_height=height, x_axis_type='datetime', x_axis_label='Time', y_axis_label='MWH',
-               title=title, tooltips=TOOLTIPS, toolbar_location="left",active_drag="box_zoom")
+               title=title,tools="box_zoom, pan, hover, crosshair, reset", tooltips=TOOLTIPS, toolbar_location="left",active_drag="box_zoom")
     p.grid.minor_grid_line_color = '#eeeeee'
 
     # data source
@@ -140,52 +141,55 @@ def GHG_factors(map, UC_Results):
     GHG_by_type = GHG_emissions_type.groupby(level=0, axis=1).sum()
     total_GHG = GHG_emissions.sum(axis=1)
 
-
     return GHG_emissions, GHG_by_type, total_GHG
 
 def GHG_plot(GHG_emissions):
 
     #tool setup
     TOOLTIPS = [("hour", "$index"),
-                ("Load", "($y)"), ]
+                ("C02 Emissions", "$y kg C02e"), ]
     width = 1500
     height = 500
-    title = 'Click on legend entries to hide the corresponding lines'
-    p = figure(plot_width=width, plot_height=height, x_axis_type='datetime', x_axis_label='Time', y_axis_label='MWH',
-               title=title, tooltips=TOOLTIPS, toolbar_location="left", active_drag="box_zoom")
+    title = 'GHG Emissions by Generation type'
+    p = figure(plot_width=width, plot_height=height, x_axis_type='datetime', x_axis_label='Time', y_axis_label='kg C02e',
+               title=title, tooltips=TOOLTIPS,tools="box_zoom, pan, hover, crosshair, reset", toolbar_location="left", active_drag="box_zoom")
     p.grid.minor_grid_line_color = '#eeeeee'
 
-    numlines = len(GHG_emissions.columns)
+    numlines = len(GHG_emissions.columns.tolist())
+    print(GHG_emissions.columns.tolist())
     mypalette = Spectral[numlines]
     names = list(GHG_emissions.columns.values)
 
     #todo: put legend on this
-    p.multi_line(xs=[GHG_emissions.index.values] * numlines,
-                 ys=[GHG_emissions[name].values for name in GHG_emissions],
-                 line_color=mypalette,
-                 line_width=2)
+    #p.multi_line(xs=[GHG_emissions.index.values] * numlines,
+    #             ys=[GHG_emissions[name].values for name in GHG_emissions],
+     #            line_color=mypalette, tags=GHG_emissions.columns.tolist(),
+    #             line_width=2)
+
+    colors = itertools.cycle(Spectral11)
+    for i in GHG_emissions.columns:
+        p.line(x=GHG_emissions.index, y=GHG_emissions[i], line_color=next(colors), line_width=2,legend_label = i)
+
 
     # move the legend entries to match the stacked order
-    #p.legend.location = 'top_left'
-    #p.legend.click_policy = 'hide'
-    #p.yaxis.formatter = NumeralTickFormatter(format="00")
+    p.legend.location = 'top_left'
+    p.legend.click_policy = 'hide'
+    p.yaxis.formatter = NumeralTickFormatter(format="00")
     return(p)
 
 def total_GHG_plot(GHG_total):
 
     #tool setup
     TOOLTIPS = [("hour", "$index"),
-                ("GHG emissions", "($y)"), ]
+                ("GHG Emissions", "$y kg C02e"), ]
     width = 1500
     height = 500
-    title = 'title'
-    p = figure(plot_width=width, plot_height=height, x_axis_type='datetime', x_axis_label='Time', y_axis_label='C02e',
-               title=title, tooltips=TOOLTIPS, toolbar_location="left", active_drag="box_zoom")
+    title = 'Total GHG Emissions'
+    p = figure(plot_width=width, plot_height=height, x_axis_type='datetime', x_axis_label='Time', y_axis_label='kg C02e',
+               title=title, tooltips=TOOLTIPS, tools="box_zoom, pan, hover, crosshair, reset", toolbar_location="left", active_drag="box_zoom")
     p.grid.minor_grid_line_color = '#eeeeee'
 
-    p.line(GHG_total.index, GHG_total, color='black', line_width=2, legend_label='total GHG')
-    p.legend.location = 'top_left'
-    p.legend.click_policy = 'hide'
+    p.line(GHG_total.index, GHG_total, color='black', line_width=2)
     p.yaxis.formatter = NumeralTickFormatter(format="00")
 
     return(p)
@@ -201,8 +205,11 @@ def map_generators(Province,Viz_Colour,Tile,size_input):
     from bokeh.palettes import Spectral11
     from bokeh.models import ColorBar
     from bokeh.transform import linear_cmap
+    from bokeh.models import WheelZoomTool
 
-    title = Province
+
+
+    title = 'Generator Assets in '+ Province
     TOOLTIPS = [("Asset ID", "@{Asset ID}"),("Project Name", "@{Project Name}"),("Location", "@Location"),
                 ("Owner", "@Owner"),("Type","@{Generator Type}"), ("Installed Capacity","@{Installed Capacity}"+" MWH")]
 
@@ -218,7 +225,7 @@ def map_generators(Province,Viz_Colour,Tile,size_input):
                x_axis_type="mercator", y_axis_type="mercator",
                x_axis_label='Longitude', y_axis_label='Latitude',
                title=title, toolbar_location="left", tooltips=TOOLTIPS,
-               tools="pan, wheel_zoom, lasso_select, hover, crosshair, reset", active_scroll="wheel_zoom",
+               tools="pan, lasso_select, hover, crosshair, reset",
                plot_width=700, plot_height=700,)
     p.add_tile(tile_provider)
 
@@ -244,10 +251,12 @@ def map_generators(Province,Viz_Colour,Tile,size_input):
 
     colour2 = linear_cmap(field_name='Installed Capacity', palette=Spectral11, low=min(point_data['Installed Capacity']),
                          high=max(point_data['Installed Capacity']))
-    #changing size... kinda works
-    #point_data['size'] = point_data['Installed Capacity']
+
+
     if size_input == "Capacity":
-        point_data['size'] = point_data['Installed Capacity']
+        # changing size... kinda works
+        #need a log algorithum for size to fix the disparity between small and large generators
+        point_data['size'] = pow(point_data['Installed Capacity'],0.5)
         Size = 'size'
     else:
         Size=15
@@ -255,20 +264,28 @@ def map_generators(Province,Viz_Colour,Tile,size_input):
     if Viz_Colour == "Capacity":
         colour = colour2
         color_bar = ColorBar(color_mapper=colour2['transform'], label_standoff=12, title='Capacity')
+        Legend_Visibility = False
         p.add_layout(color_bar, 'right')
-        #legend = None
+
     else:
         colour=colour1
-        #legend = 'Generator Type'
+        Legend_Visibility = True
+
     source = ColumnDataSource(point_data)
     p.circle(x="MercatorX", y="MercatorY", size=Size, line_color='black', fill_color=colour,
              fill_alpha=0.8, source=source, legend_group='Generator Type')
 
     p.legend.location = 'top_left'
     p.legend.click_policy = 'mute'
+    p.legend.visible = Legend_Visibility
+    p.yaxis.formatter = NumeralTickFormatter(format="00")
+
+    #have to add the wheel zoom tool spprately to trun off the zoom on axis feature
+    p.add_tools(WheelZoomTool(zoom_on_axis=False))
+    p.toolbar.active_scroll = p.select_one(WheelZoomTool)
     return(p)
 
-def transmission_network(line_data):
+def transmission_network(line_data,shape):
     import networkx as nx
     from bokeh.models import (BoxSelectTool,BoxZoomTool,ResetTool, Circle, EdgesAndLinkedNodes, HoverTool,
                               MultiLine, NodesAndLinkedEdges, Plot, Range1d, TapTool, )
@@ -276,7 +293,6 @@ def transmission_network(line_data):
     from bokeh.palettes import Spectral4
     from bokeh.plotting import from_networkx
 
-    #somthing wrong with linedata.... multiple to and from cols
     #df1 = line_data[['from', 'to']]
     df1 = line_data.iloc[:, 0:2]
     #df2 = df1.drop_duplicates(subset="from", keep='first')
@@ -286,14 +302,19 @@ def transmission_network(line_data):
 
     p = Plot(plot_width=700, plot_height=700,
                 x_range=Range1d(-1.1, 1.1), y_range=Range1d(-1.1, 1.1))
-    p.title.text = "Graph Interaction Demonstration"
+    p.title.text = "Transmission Network Graph"
 
-    p.add_tools(HoverTool(tooltips=[("index", "@index")]), TapTool(), BoxSelectTool())
+    p.add_tools(HoverTool(tooltips=None), TapTool(), BoxSelectTool())
 
     #using nx spring layout. but the goal woluld be to use bokeh StaticLayoutProvider with x and y mercator coordinates
 
+    if shape == 1:
+        layout = nx.spring_layout
+    else:
+        layout = nx.circular_layout
 
-    graph_renderer = from_networkx(G, nx.circular_layout, scale=1, center=(0, 0))
+
+    graph_renderer = from_networkx(G, layout_function=layout, scale=1, center=(0, 0))
 
     graph_renderer.node_renderer.glyph = Circle(size=15, fill_color=Spectral4[0])
     graph_renderer.node_renderer.selection_glyph = Circle(size=15, fill_color=Spectral4[2])
@@ -340,19 +361,16 @@ def plot_Gens(Gen_data,bus_names):
     from bokeh.palettes import Spectral11
 
     #trim Gen_data columns to bus_names
-    #todo: fix this loc thing
     cols = bus_names
-    print(cols)
     Gen_data_trimmed = Gen_data.loc[:,cols]
-    print(Gen_data_trimmed)
 
     TOOLTIPS = [("hour", "$index"),
-                ("Load", "($y)"), ]
+                ("Energy generated ", "$y MWH"), ]
     width = 1500
     height = 500
-    title = 'Click on legend entries to hide the corresponding lines'
+    title = 'Generator Inspector'
     p = figure(plot_width=width, plot_height=height, x_axis_type='datetime', x_axis_label='Time', y_axis_label='MWH',
-               title=title, tooltips=TOOLTIPS, toolbar_location="left", active_drag="box_zoom")
+               title=title, tooltips=TOOLTIPS, tools="box_zoom, pan, hover, crosshair, reset", toolbar_location="left", active_drag="box_zoom")
     p.grid.minor_grid_line_color = '#eeeeee'
 
     colors = itertools.cycle(Spectral11)
@@ -367,29 +385,31 @@ def plot_Gens(Gen_data,bus_names):
 
 # ----------------------------------------------------------------------------------------------------------------------
 def main():
-    Province = "PE"
-    Colour = "Capacity"
+    Province = "AB"
+    Colour = None
     Image = "CARTODBPOSITRON_RETINA"
     Size = None
     #Info =
     #lines = import_line_flow(Province)
 
     Generators, Map = import_UC_results(Province)
-
+    gen = dispatch_stack(Generators,Map)
     #total_gen = total_generation(Generators, Map)
-    #gen_type = dispatch_stack(Generators, Map)
-    #p = dispatch_stack_plot(gen_type)
+    plot = dispatch_stack_plot(gen)
+
     #show(p)
 
     #plot = total_generation_plot(total_gen)
     #GHG,GHG_type,GHG_total = GHG_factors(Map,Generators)
-    #plot = total_GHG_plot(GHG_total)
-   # plot = map_generators(Province=Province,Viz_Colour=Colour,Tile=Image,size_input=Size)
+    #plot = GHG_plot(GHG_type)
+    #plot = map_generators(Province=Province,Viz_Colour=Colour,Tile=Image,size_input=Size)
    #lines = import_line_flow(Province)
    # plot = transmission_network(lines)
 
-    x,y = Gen_inspector(Generators,Map)
-    plot = plot_Gens(x,y)
+    #x,y = Gen_inspector(Generators,Map)
+    #plot = plot_Gens(x,y)
     show(plot)
+    output_file("Dispatch_Stack_AB.html")
+    save(plot)
 if __name__ == "__main__":
     main()

@@ -8,7 +8,7 @@ from query_SILVER import import_UC_results,import_line_flow, total_generation,\
 
 st.header("SILVER RESULTS")
 expander = st.beta_expander("FAQ")
-expander.write("Here you could put in some really, really long explanations...")
+expander.write("This tool takes output data from the SILVER electricity system model and visualizes the data in an interactive way on a locally hosted webapp. The webapp platform is based on Streamlit, and the plotting functions are based on Pandas and Bokeh. Data is provided from SILVER model outputs and spatial data collected externally.")
 
 options = ['AB','BC','MN','NB','NL','NS','ON','PE','QB','SK']
 
@@ -67,7 +67,10 @@ try:
 
     def transmission(scenario):
         Generators, Map, Lines = get_data(scenario)
-        p = transmission_network(Lines)
+        if st.checkbox('Layout with Fruchterman-Reingold force-directed algorithm'):
+            Shape = 1
+        else: Shape = 0
+        p = transmission_network(Lines, Shape)
         return(st.bokeh_chart(p, use_container_width=True))
 
     def Gens(gen_data,bus_names):
@@ -77,7 +80,7 @@ try:
 
 #write to the app and add interactions
     #Sidebar
-    scenario = st.sidebar.selectbox('Province 1', options)
+    scenario = st.sidebar.selectbox('Province', options)
 
     if st.sidebar.checkbox('Dispatch Stack'):
         #st.write("Province 1: " + scenario)
@@ -97,6 +100,13 @@ try:
 
         map_data(scenario)
 
+    if st.sidebar.checkbox('Generator Inspector'):
+        Generators, Map, Lines = get_data(scenario)
+        gen_data, bus_names = Gen_inspector(Generators, Map)
+        options = st.multiselect('Generator Buses', bus_names)
+        Gens(gen_data, options)
+        st.write('You selected:', options)
+
     if st.sidebar.checkbox('Transmission Network'):
         # st.write("Province 1: " + scenario)
         transmission(scenario)
@@ -110,20 +120,11 @@ try:
         with col2:
             st.dataframe(total_gen)
 
-    if st.sidebar.checkbox('Generator Inspector'):
+    if st.sidebar.checkbox('Raw Data'):
         Generators, Map, Lines = get_data(scenario)
-        gen_data,bus_names = Gen_inspector(Generators,Map)
-        options = st.multiselect('Generator Buses', bus_names)
-        Gens(gen_data,options)
-        st.write('You selected:', options)
-
-
-    st.write('TEST 2')
-    hour_to_filter = st.slider('hour', 0, 23, 17)
-    st.write('You selected:', hour_to_filter)
-
-
-
+        #st.dataframe(Generators)
+        st.dataframe(Map)
+        st.dataframe(Lines)
 
 #Error handeling: pass errors to streamlit app
 except urllib.error.URLError as e:
