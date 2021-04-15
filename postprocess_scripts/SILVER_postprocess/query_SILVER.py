@@ -1,17 +1,23 @@
 import pandas as pd
 import itertools
-import numpy as np
-import matplotlib.pyplot as plt
 import glob
 import os
 import bokeh.plotting as bp
-from bokeh.palettes import brewer
-from bokeh.plotting import figure, output_file, show, save
-from bokeh.palettes import Spectral, Spectral11
-from bokeh.models import NumeralTickFormatter
-
+import networkx as nx
+from bokeh.plotting import figure, from_networkx
+from bokeh.palettes import Spectral, Spectral11, Spectral4
+from bokeh.models import ColumnDataSource, NumeralTickFormatter,ColorBar,WheelZoomTool,LabelSet
+from bokeh.tile_providers import CARTODBPOSITRON, get_provider, ESRI_IMAGERY
+from bokeh.transform import factor_cmap, linear_cmap
+from pyproj import Proj, transform
+from bokeh.models import (BoxSelectTool, BoxZoomTool, ResetTool, Circle, EdgesAndLinkedNodes, HoverTool,
+                          MultiLine, NodesAndLinkedEdges, Plot, Range1d, TapTool, )
 
 def import_UC_results(province):
+    '''This function takes a two letter province code as an import variable and imports all the .csv files containing unit
+    commitment results from a SILVER model run. It is built in a way where it will take the province code, change
+    directories to a file of the same code, and parse through the file containing any csv files prefixed with
+     “UC_Results”. It returns a dataframe with the combiend timeseries, and a datafrme of generator metadata'''
     # import all csv files from silver results folder
     owd = os.getcwd()
     os.chdir(province)
@@ -33,32 +39,24 @@ def import_UC_results(province):
     return combined_csv, UC_Map_Transpose
 
 def import_line_flow(province):
-    #todo: rename coloumns for combiend
+    '''This function takes a two letter province code as an import variable and imports all the .csv files containing
+     line flow results from a SILVER model run. It is built in a way where it will take the province code, change
+       directories to a file of the same code, and parse through the file containing any csv files prefixed with
+        “UC_Results”. It returns a dataframe with the combiend timeseries'''
+    #todo: rename columns titles with correct time index
     owd = os.getcwd()
     os.chdir(province)
 
     all_filenames = [i for i in glob.glob('Line_Flow_*.csv')]
-    #multi index
-    #combined = pd.concat([(pd.read_csv(f)).set_index(['from', 'to']) for f in all_filenames],axis=1)
-    #single index
     combined = pd.concat([(pd.read_csv(f)) for f in all_filenames], axis=1)
     os.chdir(owd)
     combined.to_csv("combined_csv_lineflow.csv", index=False, encoding='utf-8-sig')
     os.chdir(owd)
     return combined
 
-def import_data():
-    #todo: parse and combine the other outputs like we did with UC_results. holeing them here for testing for now
-
-    Available_VRE_generation = pd.read_csv(
-        path + "/SILVER_results_AB/Available_VRE_generation-2012-01-01_2012-01-31.csv")
-
-    Energy_Storage = pd.read_csv(path + "/SILVER_results_AB/Energy_Storage_2012-01-01_2012-01-31.csv")
-
-    return Line_Flow, Available_VRE_generation, Energy_Storage
-
 def total_generation(UC_Results,UC_Map):
-    # take UC results as a dataframe and sum the generation by generator type.
+    '''This function takes the data frame of UC results and the Map data frame and returns a data frame of
+    aggregated energy results for the entire year summed by generator type'''
 
     # make a dictonary with generator type and rename the columns
     dict_UC_Map = UC_Map['kind'].to_dict()
@@ -70,6 +68,9 @@ def total_generation(UC_Results,UC_Map):
     return total_gen_1
 
 def total_generation_plot(gen):
+    '''This function takes an hourly data frame of unot commitment results aggregated for the entire year by
+    generation type and plots a bar graph. the data is transposed to work with bokeh Column data source'''
+
     #transpose the dataframe and create stacked bar chart
     p = figure(plot_width=700, plot_height=500, y_axis_label='MWH', title='Annual Generation',
                tools="pan, reset",toolbar_location="left", active_drag=None)
@@ -86,7 +87,8 @@ def total_generation_plot(gen):
     return(p)
 
 def dispatch_stack(UC_Results,UC_Map):
-    # take UC results and convert to dispatch stack format with datetime index
+    '''This function takes the data frame of UC results and the Map data frame and returns a data frame of
+    hourly energy results grouped by generator type. '''
 
     # make a dictonary with generator type and rename the columns
     dict_UC_Map = UC_Map['kind'].to_dict()
@@ -98,6 +100,8 @@ def dispatch_stack(UC_Results,UC_Map):
     return gen_type
 
 def dispatch_stack_plot(gen):
+    '''This function takes the dataframe from the dispatch_stack function and plots as an area plot for each
+    generations type. The plotting is facilitated with the Bokeh Varea Stack function.'''
     # tool setup
     TOOLTIPS = [("hour", "@{Time}"),
                 ("Energy generated ", "$sy MWH"), ]
@@ -118,7 +122,6 @@ def dispatch_stack_plot(gen):
 
     # create plots
     p.varea_stack(stackers=names, x='Time', color=Spectral[len(names)], legend_label=names, source=mySource)
-    #p.line(gen.index, gen['Demand'], color='black', line_width=2, legend_label='Load')
 
     # reverse and move the legend entries to match the stacked order
     p.legend.items.reverse()
@@ -128,6 +131,11 @@ def dispatch_stack_plot(gen):
     return(p)
 
 def GHG_factors(map, UC_Results):
+    '''This function takes a csv file containing the site independent data which contains a GHG emission factor for
+    each generation type. It takes the UC results and Map dataframes, re-titles each column by generator type and the
+    and multiples the GHG factors to each respective column. The data is then grouped by generation type and summed
+    for a total system emissions.'''
+
     owd = os.getcwd()
     kind_data = pd.read_csv(owd + '\site_independent.csv')
     combined = pd.merge(left=map, right=kind_data, left_on="kind", right_on="kind", how="left")
@@ -144,6 +152,8 @@ def GHG_factors(map, UC_Results):
     return GHG_emissions, GHG_by_type, total_GHG
 
 def GHG_plot(GHG_emissions):
+    '''This function takes the transformed data for GHG emissions by generation type from the GHG factors function
+    and plots a ling graph to display the emissions over time. '''
 
     #tool setup
     TOOLTIPS = [("hour", "$index"),
@@ -160,12 +170,6 @@ def GHG_plot(GHG_emissions):
     mypalette = Spectral[numlines]
     names = list(GHG_emissions.columns.values)
 
-    #todo: put legend on this
-    #p.multi_line(xs=[GHG_emissions.index.values] * numlines,
-    #             ys=[GHG_emissions[name].values for name in GHG_emissions],
-     #            line_color=mypalette, tags=GHG_emissions.columns.tolist(),
-    #             line_width=2)
-
     colors = itertools.cycle(Spectral11)
     for i in GHG_emissions.columns:
         p.line(x=GHG_emissions.index, y=GHG_emissions[i], line_color=next(colors), line_width=2,legend_label = i)
@@ -178,6 +182,8 @@ def GHG_plot(GHG_emissions):
     return(p)
 
 def total_GHG_plot(GHG_total):
+    '''This function takes an hourly dataframe of unit commitment results aggregated for the entire year by
+    generation type and plots a bar graph. '''
 
     #tool setup
     TOOLTIPS = [("hour", "$index"),
@@ -195,18 +201,11 @@ def total_GHG_plot(GHG_total):
     return(p)
 
 def map_generators(Province,Viz_Colour,Tile,size_input):
-    from bokeh.plotting import save
-    from bokeh.io import show
-    from bokeh.models import ColumnDataSource
-    from bokeh.tile_providers import CARTODBPOSITRON, get_provider, ESRI_IMAGERY
-    from pyproj import Proj, transform
-    from bokeh.palettes import Spectral
-    from bokeh.transform import factor_cmap
-    from bokeh.palettes import Spectral11
-    from bokeh.models import ColorBar
-    from bokeh.transform import linear_cmap
-    from bokeh.models import WheelZoomTool
-
+    '''This function imports a csv file of generator data and locates it on a map with options for multiple
+    visualizations. The latitude and longitude data is transformed to mercator using the pyproj library. The points
+    are then plotted over a bokeh figure with a basemap tile. input to this function configure the visualization option
+    including choosing the tile, changing the color to present generation type or capacity, or resizing the points
+    by nameplate capacity.'''
 
 
     title = 'Generator Assets in '+ Province
@@ -286,16 +285,12 @@ def map_generators(Province,Viz_Colour,Tile,size_input):
     return(p)
 
 def transmission_network(line_data,shape):
-    import networkx as nx
-    from bokeh.models import (BoxSelectTool,BoxZoomTool,ResetTool, Circle, EdgesAndLinkedNodes, HoverTool,
-                              MultiLine, NodesAndLinkedEdges, Plot, Range1d, TapTool, )
-    from bokeh.models import ColumnDataSource, LabelSet
-    from bokeh.palettes import Spectral4
-    from bokeh.plotting import from_networkx
+    '''this function creates a network graph based on transmission line information. The networkx library is used to
+    create a graph that is then plotted with Bokeh functions. Bokeh interactions are used for highlighting connections.
+    the layout is selected as an input to the function, and networkx built in layouts can be selected to
+    locate the nodes in the figure '''
 
-    #df1 = line_data[['from', 'to']]
     df1 = line_data.iloc[:, 0:2]
-    #df2 = df1.drop_duplicates(subset="from", keep='first')
     df1['node_atribute'] = df1['from']
 
     G = nx.from_pandas_edgelist(df1, source='from', target='to')
@@ -335,7 +330,6 @@ def transmission_network(line_data,shape):
 
     node_labels = list(G.node)
 
-    #source = ColumnDataSource({'x': x, 'y': y, 'label': [i for i in range(len(x))]})
     source = ColumnDataSource({'x': x, 'y': y, 'label': [node_labels[i] for i in range(len(x))]})
     labels = LabelSet(x='x', y='y',x_offset=5,y_offset=5, text='label',text_font_size="8pt", angle=0, source=source)
 
@@ -345,6 +339,10 @@ def transmission_network(line_data,shape):
 
 def Gen_inspector(UC_Results, UC_Map):
 
+    '''This function takes the UC resutls data and the map dataframes and returns the columns of the data with
+    the names of each generator so that it each generator can be plotted individually. The function also returns
+    a list of generator bus names so that the streamlit app can provide a data selector to sub select generators
+    from the list'''
 
     # make a dictonary with generator type and rename the columns
     dict_UC_Map = UC_Map['bus'].to_dict()
@@ -357,8 +355,8 @@ def Gen_inspector(UC_Results, UC_Map):
     return(UC_Results_gens,bus_names)
 
 def plot_Gens(Gen_data,bus_names):
-    import itertools
-    from bokeh.palettes import Spectral11
+    '''This function takes the UC_results data and a string with the generator names that will be plot as
+    multiple lines on a single bokeh figure. '''
 
     #trim Gen_data columns to bus_names
     cols = bus_names
@@ -385,31 +383,7 @@ def plot_Gens(Gen_data,bus_names):
 
 # ----------------------------------------------------------------------------------------------------------------------
 def main():
-    Province = "AB"
-    Colour = None
-    Image = "CARTODBPOSITRON_RETINA"
-    Size = None
-    #Info =
-    #lines = import_line_flow(Province)
-
-    Generators, Map = import_UC_results(Province)
-    gen = dispatch_stack(Generators,Map)
-    #total_gen = total_generation(Generators, Map)
-    plot = dispatch_stack_plot(gen)
-
-    #show(p)
-
-    #plot = total_generation_plot(total_gen)
-    #GHG,GHG_type,GHG_total = GHG_factors(Map,Generators)
-    #plot = GHG_plot(GHG_type)
-    #plot = map_generators(Province=Province,Viz_Colour=Colour,Tile=Image,size_input=Size)
-   #lines = import_line_flow(Province)
-   # plot = transmission_network(lines)
-
-    #x,y = Gen_inspector(Generators,Map)
-    #plot = plot_Gens(x,y)
-    show(plot)
-    output_file("Dispatch_Stack_AB.html")
-    save(plot)
+    #test individual functions here when running this script in an IDE
+    x=1
 if __name__ == "__main__":
     main()
