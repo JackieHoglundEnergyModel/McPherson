@@ -388,7 +388,6 @@ def copper_plot_figure(plot_name, region, scenario):
 
 
 def copper_create_df(Variable, scenario, region):
-    os.chdir("../copper/")
     v_df = copper_df.filter(scenario=scenario, variable=Variable, region=region)
     return v_df
 
@@ -1531,23 +1530,23 @@ total_titles = [
 ]
 
 
-copper_plot_dictionary = dict()
-copper_plot_dictionary["Useful"] = dict(
+message_plot_dictionary = dict()
+message_plot_dictionary["Useful"] = dict(
     df=df_useful,
     titles=useful_titles,
     years=[2020, 2025, 2030, 2035, 2040, 2045, 2050, 2055, 2060],
 )
-copper_plot_dictionary["Primary"] = dict(
+message_plot_dictionary["Primary"] = dict(
     df=primary_df,
     titles=primary_titles,
     years=[2020, 2025, 2030, 2035, 2040, 2045, 2050, 2055, 2060],
 )
-copper_plot_dictionary["Emissions"] = dict(
+message_plot_dictionary["Emissions"] = dict(
     df=df_emis,
     titles=emissions_titles,
     years=[2020, 2025, 2030, 2035, 2040, 2045, 2050, 2055, 2060],
 )
-copper_plot_dictionary["Total"] = dict(
+message_plot_dictionary["Total"] = dict(
     df=df_cost,
     titles=total_titles,
     years=[2020, 2025, 2030, 2035, 2040, 2045, 2050, 2055, 2060],
@@ -1579,8 +1578,8 @@ def string_to_value(long_string):
 # In[80]:
 
 
-def plotting_copper(plot_name, scenario="Baseline*"):
-    year_list = copper_plot_dictionary[plot_name]["years"]
+def plotting_message(plot_name, scenario="Baseline*"):
+    year_list = message_plot_dictionary[plot_name]["years"]
     print("Year List")
     print(year_list)
 
@@ -1589,7 +1588,7 @@ def plotting_copper(plot_name, scenario="Baseline*"):
     new_y_title_list = []
 
     # get the y_title_list for the current plot
-    y_tile_list = copper_plot_dictionary[plot_name]["titles"]
+    y_tile_list = message_plot_dictionary[plot_name]["titles"]
 
     for y_title in y_tile_list:
         y_data = produce_message_list(y_title, plot_name, scenario)
@@ -1620,7 +1619,7 @@ def plotting_copper(plot_name, scenario="Baseline*"):
 
 
 def produce_message_list(title, Variable, scenario="Baseline*"):
-    plotdf = copper_plot_dictionary[Variable]["df"]
+    plotdf = message_plot_dictionary[Variable]["df"]
     foo = plotdf.filter(scenario="Baseline*", variable=title, year=plotyrs)
     container = []
     for i in foo.data.values:
@@ -1636,7 +1635,7 @@ def produce_message_list(title, Variable, scenario="Baseline*"):
 
 
 def change_plot(
-    Variable, view_fn=plotting_copper, scenario="Baseline*", message_text="Hi There!"
+    Variable, view_fn=plotting_message, scenario="Baseline*", message_text="Hi There!"
 ):
     os.chdir("../copper")
     return view_fn(Variable, scenario=scenario)
