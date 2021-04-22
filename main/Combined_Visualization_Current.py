@@ -162,6 +162,7 @@ def plotting_silver(scenario="Iter1"):
 
 
 def change_dates(scenario="Iter1", view_fn=plotting_silver):
+    os.chdir("../SILVER")
     return view_fn(scenario)
 
 
@@ -281,6 +282,7 @@ def plotting_transport(Variable):
 
 
 def change_transport_scenario(Variable="January", view_fn=plotting_transport):
+    os.chdir("../transportation")
     return view_fn(Variable)
 
 
@@ -434,6 +436,7 @@ def string_to_value(long_string):
 def copper_change_plot(
     Variable, region, scenario, view_fn=copper_plot_figure, copper_text="Hi There!"
 ):
+    os.chdir("../copper")
     return view_fn(Variable, region, scenario)
 
 
@@ -788,6 +791,7 @@ def plotting_buildings(scenario="Scenario 1"):
 
 
 def change_scenario(scenario="Scenario 1", view_fn=plotting_buildings):
+    os.chdir("../buildings")
     return view_fn(scenario)
 
 
@@ -1633,6 +1637,7 @@ def produce_message_list(title, Variable, scenario="Baseline*"):
 def change_plot(
     Variable, view_fn=plotting_copper, scenario="Baseline*", message_text="Hi There!"
 ):
+    os.chdir("../MESSAGE")
     return view_fn(Variable, scenario=scenario)
 
 
