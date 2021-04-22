@@ -388,6 +388,7 @@ def copper_plot_figure(plot_name, region, scenario):
 
 
 def copper_create_df(Variable, scenario, region):
+    os.chdir("../copper/")
     v_df = copper_df.filter(scenario=scenario, variable=Variable, region=region)
     return v_df
 
@@ -1637,7 +1638,7 @@ def produce_message_list(title, Variable, scenario="Baseline*"):
 def change_plot(
     Variable, view_fn=plotting_copper, scenario="Baseline*", message_text="Hi There!"
 ):
-    os.chdir("../MESSAGE")
+    os.chdir("../copper")
     return view_fn(Variable, scenario=scenario)
 
 
