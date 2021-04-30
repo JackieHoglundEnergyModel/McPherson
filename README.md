@@ -1,5 +1,5 @@
 # IDEA - Integrated Dashboard for Energy transition Analysis 
-_An open-access integrated visualization dashboard for the energys system models_
+_An open-access integrated visualization dashboard for the energy system models_
 
 
 ## Overview
