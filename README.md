@@ -1,4 +1,5 @@
-# An open-access integrated visualization platform for the Canadian energy system transition
+# IDEA - Integrated Dashboard for Energy transition Analysis 
+_An open-access integrated visualization dashboard for the energys system models_
 
 
 ## Overview
@@ -13,7 +14,7 @@ The repository contains a visualization toolkit to report results from five ener
 
 ## Usage
 
-Two standard data templates have been used to report results from the models. The details can be seen in the documentation. The platform is developed using [Panel](https://panel.holoviz.org/) Python package. 
+Two standard data templates have been used to report results from the models. The details can be seen in the documentation. IDEA is developed using [Panel](https://panel.holoviz.org/) Python package. 
 
 ## Contributing
 We welcome the community to contribute to the project. For any queries or questions, we prefer to use GitLab issues. 
