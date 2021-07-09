@@ -22,7 +22,17 @@ from datetime import datetime
 import bokeh.plotting as bp
 from bokeh.palettes import brewer
 from bokeh.plotting import figure, output_file, show
-from bokeh.palettes import Spectral
+from bokeh.palettes import Spectral, Bokeh5, Spectral10, Spectral4, Spectral11
+from bokeh.models.sources import ColumnDataSource, ColumnarDataSource
+from bokeh.io import output_file, save
+from bokeh.models.annotations import Legend
+from bokeh.models.sources import CDSView
+from bokeh.models import ColumnDataSource, filters, Label
+from bokeh.tile_providers import CARTODBPOSITRON, get_provider, ESRI_IMAGERY
+from pyproj import Proj, transform
+from bokeh.models import ColorBar
+from bokeh.transform import linear_cmap
+from bokeh.transform import factor_cmap
 
 
 pn.extension()
@@ -36,7 +46,7 @@ import bokeh
 import string
 
 
-get_ipython().run_line_magic("matplotlib", "inline")
+#get_ipython().run_line_magic("matplotlib", "inline")
 
 # data = pd.read_csv('occupancy.csv')
 # data['date'] = data.date.astype('datetime64[ns]')
@@ -116,7 +126,7 @@ def plotting_silver(scenario="Iter1"):
     )
     title = "Click on legend entries to hide the corresponding lines"
     p = figure(
-        plot_width=1400,
+        plot_width=1200,
         plot_height=700,
         x_axis_type="datetime",
         x_axis_label="Time",
@@ -182,7 +192,7 @@ silver_text = "<br>\n# SILVER Model \n <b> Post-processed outputs from Canadian 
 silver_plot = pn.Row(
     silver_function[1][0], pn.Column(silver_text, silver_function[0][0])
 )
-
+silver_plot.save('../../main/plots/silver.html',embed=True)    
 
 # In[ ]:
 
@@ -237,8 +247,8 @@ def plotting_transport(Variable):
     # set up background and grid lines
     # TODO: Confirm the untis are MWH
     output_file("TRANSPORT_stacked_area.html")
-    width = 1500
-    height = 500
+    width = 1200
+    height = 700
     title = "Click on legend entries to hide the corresponding lines"
     p = figure(
         plot_width=width,
@@ -297,6 +307,7 @@ copper_function = pn.interact(change_transport_scenario, **transport_interact_di
 transport_plot = pn.Row(
     copper_function[1][0], pn.Column(transport_text, copper_function[0][0])
 )
+transport_plot.save('../../main/plots/transport.html',embed=True)
 # transport_plot.show()
 
 
@@ -362,7 +373,7 @@ def copper_plot_figure(plot_name, region, scenario):
 
     fig = Figure()
     FigureCanvas(fig)  # not needed in mpl >= 3.1
-    fig.set_size_inches(18.5, 10.5)
+    fig.set_size_inches(17,9)
     ax = fig.add_subplot()
     pal = [
         "A5A5A5",
@@ -411,7 +422,7 @@ def produce_value_list(title, Variable, copper_plot_dictionary, scenario, region
     return container
 
 
-get_ipython().run_line_magic("matplotlib", "inline")
+#get_ipython().run_line_magic("matplotlib", "inline")
 # magic function in Python
 
 
@@ -474,6 +485,8 @@ copper_plot = pn.Row(
         copper_text, copper_function[0][0], copper_function[0][2], copper_function[0][1]
     ),
 )
+
+copper_plot.save('../../main/plots/copper.html', embed=True)
 # copper_plot.show()
 
 
@@ -727,8 +740,8 @@ def plotting_buildings(scenario="Scenario 1"):
     # set up backgroudn and grid lines
     # TODO: Confirm the untis are MWH
     output_file("BUILDINGS_stacked_area.html")
-    width = 1500
-    height = 500
+    width = 1200
+    height = 700
     title = scenario
 
     p = figure(
@@ -821,7 +834,7 @@ buildings_function = pn.interact(change_scenario, **interact_dict)
 buildings_plot = pn.Row(
     buildings_function[1][0], pn.Column(buildings_text, buildings_function[0][0])
 )
-
+buildings_plot.save('../../main/plots/building.html', embed=True)
 
 # And we've written some code that smooths a time series and plots it using Matplotlib with outliers highlighted:
 
@@ -1556,7 +1569,7 @@ message_plot_dictionary["Total"] = dict(
 # In[79]:
 
 
-get_ipython().run_line_magic("matplotlib", "inline")
+#get_ipython().run_line_magic("matplotlib", "inline")
 # magic function in Python
 
 
@@ -1602,7 +1615,7 @@ def plotting_message(plot_name, scenario="Baseline*"):
 
     fig = Figure()
     FigureCanvas(fig)  # not needed in mpl >= 3.1
-    fig.set_size_inches(18.5, 10.5)
+    fig.set_size_inches(17,9)
     ax = fig.add_subplot()
     box = ax.get_position()
     ax.set_position([box.x0, box.y0, box.width * 0.7, box.height])
@@ -1660,22 +1673,443 @@ message_plot = pn.Row(
     message_function[1][0],
     pn.Column(message_text, message_function[0][0], message_function[0][1]),
 )
+message_plot.save('../../main/plots/message.html', embed=True)
 
+### COPPER Post-processing ###
+def import_data_summary():
+    data_summary = pd.read_csv('Data_summary.csv', index_col=0, skiprows=range(6,16), usecols=range(0,6))
+    return data_summary
+
+def plot_carbon_limit_data(data_summary):
+    plot = figure(title="With Carbon Limit", x_axis_label='Year', y_axis_label='Emission (Mt CO2)')
+    source = ColumnDataSource(data_summary)
+
+    for row, name, color in zip(range(0,4),["$0/tonne", "$100/tonne", "$150/tonne", "$200/tonne"], Spectral4):
+        plot.line(x=data_summary.columns, y=data_summary.iloc[row], line_width=3, legend_label=name, color=color)
+        plot.circle(x=data_summary.columns, y=data_summary.iloc[row], size=10, color=color, legend_label=name)
+    
+    plot.legend.location = "top_left"
+    plot.legend.click_policy="hide"
+    plot = pn.Row(plot)
+    plot.save("../../main/plots/copper_data_summary.html")
+    return plot
+
+data_summary = import_data_summary()
+copper_data_summary = plot_carbon_limit_data(data_summary)
+
+def plot_carbon_limit_data(data_summary):
+    plot = figure(title="With Carbon Limit", x_axis_label='Year', y_axis_label='Emission (Mt CO2)')
+
+    for row, name, color in zip(range(0,5),["$0/tonne", "$50/tonne", "$100/tonne", "$150/tonne", "$200/tonne"], Bokeh5):
+        plot.line(x=data_summary.columns, y=data_summary.iloc[row], line_width=3, legend_label=name, color=color)
+        plot.circle(x=data_summary.columns, y=data_summary.iloc[row], size=10, color=color, legend_label=name)
+    
+    plot.legend.location = "top_left"
+    plot.legend.click_policy="hide"
+    return plot
+    
+def plot_total_o_p():
+    data = pd.read_csv('Data_summary.csv', index_col=0, skiprows=range(6,16), usecols=[9,11])
+    bar_plot = figure(title="Total Operation and Planning Cost", x_axis_label='Carbon Tax($/tonne)', y_axis_label='Normalized Cost')
+    bar_plot.vbar(data.index, top=data['normalized'], width=10, color=Bokeh5)
+    return bar_plot
+
+data_summary = import_data_summary()  
+carbon_plot = plot_carbon_limit_data(data_summary)
+cost_plot = plot_total_o_p()
+carbon_plot = pn.Row(carbon_plot)
+cost_plot = pn.Row(cost_plot)
+
+carbon_plot.save("../../main/plots/carbon_plot.html")
+cost_plot.save("../../main/plots/cost_plot.html")
+
+def plot_line(national, provincial):
+    plot = figure(title='National Emmisions', x_axis_label='Year', y_axis_label='Emmision (Mt C02)')
+    plot.line(x=national.index, y=national['Emission MT'], legend_label='Canada', line_width=3, color='red')
+    
+    for row, colour in zip(provincial.iloc, Spectral10):
+        plot.line(x=row.index, y=row, legend_label=row.name, line_width=3, color=colour)
+    
+    plot.legend.location = "top_right"
+    plot.legend.click_policy="hide"
+    
+    return plot
+
+national_emissions = pd.read_excel('Results_summary1.xlsx', 'carbon_national', index_col=0)
+provincial_emissions = pd.read_excel('Results_summary1.xlsx', 'carbon_AP', index_col=0)
+emissions_plot = plot_line(national_emissions, provincial_emissions)
+output_file('plots/copper_emissions.html')
+emissions_plot = pn.Row(emissions_plot)
+emissions_plot.save("../../main/plots/emissions_plot.html")
+
+regions = ['Canada','BC','AB','MB','NB','NL','NS','ON','PE','QB','SK']
+provinces_full = {
+                'BC': "British Columbia",
+                'AB': "Alberta",
+                'MB': "Manitoba",
+                'NB': "New Brunswick",
+                'NL': "Newfoundland and Labrador",
+                'NS': "Nova Scotia",
+                'ON': "Ontario",
+                'QB': "Quebec",
+                'SK': "Saskatchewan",
+                'PE': "Prince Edward Island"
+                }
+periods = ['2030','2035','2040','2045','2050']
+plots = {}
+
+def plot_baseline(year, region):
+    wind_solar_extant = pd.read_csv('wind_solar_extant.csv', index_col=0)
+    coordinates = pd.read_excel('coordinate.xlsx')
+
+    Colour = "Capacity"
+    Tile = "CARTODBPOSITRON_RETINA"
+    Size = None
+    columns = ['Installed Capacity', 'Generator Type', 'Grid Cell', 'Region']
+    point_data = pd.DataFrame([], columns=columns)
+    total_installed_capacity = 0
+    tile_provider = get_provider(Tile)
+
+    title = f"Solar and Wind Generators in {region} - {year}"
+    TOOLTIPS = [("Type","@{Generator Type}"), ("Installed Capacity","@{Installed Capacity}"+" MWH")]
+    
+    lons,lats = [],[]
+    inProj = Proj(init='epsg:3857')
+    outProj = Proj(init='epsg:4326')
+    
+    world_lon1, world_lat1 = transform(outProj, inProj, -150, 30)
+    world_lon2, world_lat2 = transform(outProj, inProj, -50, 80)
+    p = figure(x_range=(world_lon1, world_lon2), y_range=(world_lat1, world_lat2),
+                x_axis_type="mercator", y_axis_type="mercator",
+                x_axis_label='Longitude', y_axis_label='Latitude',
+                title=title, toolbar_location="left", tooltips=TOOLTIPS,
+                tools="pan, wheel_zoom, lasso_select, hover, crosshair, reset", active_scroll="wheel_zoom",
+                plot_width=700, plot_height=550,)
+    p.add_tile(tile_provider)
+
+    if region == 'Canada':
+        for index,row in wind_solar_extant.iterrows():
+            grid_cell = int(row.name.split('.')[0])
+            gen_type = row.name.split('.')[1]
+            province, latitude, longitude = None, None, None
+
+            for i, location in coordinates.iterrows():
+                if grid_cell == location.get('grid cell'):
+                    latitude = location.get('lat')
+                    longitude = location.get('lon')
+                    province = location.get('PRENAME')
+                    break
+            
+            installed_capacity_at_grid_cell = row.get(year)
+            total_installed_capacity = total_installed_capacity + int(installed_capacity_at_grid_cell)
+            new_row = pd.DataFrame([[float(installed_capacity_at_grid_cell), gen_type, grid_cell, province]], columns=columns)
+            point_data = pd.concat([point_data,new_row], ignore_index=True)
+            
+            x,y = transform(outProj, inProj, longitude, latitude)
+            lons.append(x)
+            lats.append(y)
+    else:
+        for index,row in wind_solar_extant.iterrows():
+            grid_cell = int(row.name.split('.')[0])
+            gen_type = row.name.split('.')[1]
+            latitude, longitude = None, None
+            grid_cell_found = False
+
+            for i,location in coordinates.loc[(coordinates['PRENAME'] == provinces_full[region])].iterrows():
+                if grid_cell == location.get('grid cell'):
+                    latitude = location.get('lat')
+                    longitude = location.get('lon')
+                    province = location.get('PRENAME')
+                    grid_cell_found = True
+                    break
+            
+            if grid_cell_found == False:
+                continue
+
+            installed_capacity_at_grid_cell = row.get(year)
+            total_installed_capacity = total_installed_capacity + int(installed_capacity_at_grid_cell)
+            new_row = pd.DataFrame([[float(installed_capacity_at_grid_cell), gen_type, grid_cell, province]], columns=columns)
+            point_data = pd.concat([point_data,new_row], ignore_index=True)
+            x,y = transform(outProj, inProj, longitude, latitude)
+            
+            lons.append(x)
+            lats.append(y)
+
+    point_data["MercatorX"] = lons
+    point_data["MercatorY"] = lats
+    
+    colour1 = factor_cmap('Generator Type', palette=Spectral11, factors=sorted(point_data['Generator Type'].unique()))
+
+    colour2 = linear_cmap(field_name='Installed Capacity', palette=Spectral11, low=min(point_data['Installed Capacity']),
+                            high=max(point_data['Installed Capacity']))
+
+    if Size == "Capacity":
+        point_data['size'] = point_data['Installed Capacity']
+        Size = 'size'
+    else:
+        Size=17
+
+    if Colour == "Capacity":
+        colour = colour2
+        color_bar = ColorBar(color_mapper=colour2['transform'], label_standoff=12, title='Capacity')
+        p.add_layout(color_bar, 'right')
+        #legend = None
+    else:
+        colour=colour1
+    source = ColumnDataSource(point_data)
+
+    wind = CDSView(source=source, filters=[filters.GroupFilter(column_name='Generator Type', group='wind')])
+    solar = CDSView(source=source, filters=[filters.GroupFilter(column_name='Generator Type', group='solar')])
+    p.square(x="MercatorX", y="MercatorY", size=Size, line_color="black", legend_label='Wind',
+            fill_color=colour, fill_alpha=0.8, source=source, view=wind)
+    p.circle(x="MercatorX", y="MercatorY", size=Size, line_color="black", legend_label='Solar',
+            fill_color=colour, fill_alpha=0.8, source=source, view=solar)
+
+    annotation = Label(x=350, y=460, x_units='screen', y_units='screen',
+                    text=f'Total Installed Capacity: {int(total_installed_capacity)} MW',
+                    render_mode='css', border_line_color='black', background_fill_alpha=1.0,
+                    background_fill_color='white', border_line_alpha=1.0, text_font_size='9pt')
+
+    p.legend.location = "top_left"
+    p.legend.click_policy="hide"
+    p.add_layout(annotation)
+    del wind_solar_extant
+    del coordinates
+    return p, point_data
+
+def plot_grid_cell(year, region, all_points):
+    capacity_solar = pd.read_csv('capacity_solar.csv', header=None)
+    capacity_wind = pd.read_csv('capacity_wind.csv', header=None)
+    coordinates = pd.read_excel('coordinate.xlsx')
+    
+    Colour = "Capacity"
+    Tile = "CARTODBPOSITRON_RETINA"
+    Size = None
+    total_installed_capacity = 0
+    tile_provider = get_provider(Tile)
+    columns = ['Installed Capacity', 'Generator Type', 'Grid Cell', 'Region', 'MercatorX', 'MercatorY']
+
+    title = f"Solar and Wind Generators in {region} - {year}"
+    TOOLTIPS = [("Type","@{Generator Type}"), ("Installed Capacity","@{Installed Capacity}"+" MWH")]
+    
+    inProj = Proj(init='epsg:3857')
+    outProj = Proj(init='epsg:4326')
+    print(type(all_points.at[0, 'Installed Capacity']))
+    world_lon1, world_lat1 = transform(outProj, inProj, -150, 30)
+    world_lon2, world_lat2 = transform(outProj, inProj, -50, 80)
+    p = figure(x_range=(world_lon1, world_lon2), y_range=(world_lat1, world_lat2),
+                x_axis_type="mercator", y_axis_type="mercator",
+                x_axis_label='Longitude', y_axis_label='Latitude',
+                title=title, toolbar_location="left", tooltips=TOOLTIPS,
+                tools="pan, wheel_zoom, lasso_select, hover, crosshair, reset", active_scroll="wheel_zoom",
+                plot_width=700, plot_height=550,)
+    p.add_tile(tile_provider)
+
+    for i,row in capacity_solar.loc[(capacity_solar[0] == f"('{year}'")].iterrows():
+        capacity_increase = row.get(2)
+        if int(capacity_increase) == 0:
+            continue
+        grid_cell = row.get(1).split("'")[1]
+        gen_exists = False
+        for index, row in all_points.iterrows():
+            if grid_cell == row['Grid Cell'] and row['Generator Type'] == 'solar':
+                all_points.at[index, 'Installed Capacity'] += capacity_increase
+
+                # all_points.loc[(all_points['Grid Cell'] == grid_cell), 'Installed Capacity'] = all_points.loc[(all_points['Grid Cell'] == grid_cell), 'Installed Capacity'] + capacity_increase
+                # total_installed_capacity = all_points.loc[(all_points['Grid Cell'] == grid_cell), 'Installed Capacity'] = all_points.loc[(all_points['Grid Cell'] == grid_cell), 'Installed Capacity'] + total_installed_capacity
+                gen_exists = True
+                break
+        
+        lon = coordinates.loc[(coordinates['grid cell'] == int(grid_cell))]['lon'].values[0]
+        lat = coordinates.loc[(coordinates['grid cell'] == int(grid_cell))]['lat'].values[0]
+        province = coordinates.loc[(coordinates['grid cell'] == int(grid_cell))]['PRENAME'].values[0]
+        x,y = transform(outProj, inProj, lon, lat)
+
+        if gen_exists == False:
+            new_row = pd.DataFrame([[capacity_increase, 'solar', grid_cell, province, x, y]], columns=columns)
+            all_points = pd.concat([all_points, new_row], ignore_index=True)
+
+    for i,row in capacity_wind.loc[(capacity_wind[0] == f"('{year}'")].iterrows():
+        capacity_increase = row.get(2)
+        if int(capacity_increase) == 0:
+            continue
+        grid_cell = row.get(1).split("'")[1]
+        gen_exists = False
+        for index, row in all_points.iterrows():
+            if grid_cell == row['Grid Cell'] and row['Generator Type'] == 'wind':
+                all_points.at[index, 'Installed Capacity'] += capacity_increase
+                # all_points.loc[(all_points['Grid Cell'] == grid_cell), 'Installed Capacity'] = all_points.loc[(all_points['Grid Cell'] == grid_cell), 'Installed Capacity'] + capacity_increase
+                # total_installed_capacity = all_points.loc[(all_points['Grid Cell'] == grid_cell), 'Installed Capacity'] = all_points.loc[(all_points['Grid Cell'] == grid_cell), 'Installed Capacity'] + total_installed_capacity
+                gen_exists = True
+                break
+
+        lon = coordinates.loc[(coordinates['grid cell'] == int(grid_cell))]['lon'].values[0]
+        lat = coordinates.loc[(coordinates['grid cell'] == int(grid_cell))]['lat'].values[0]
+        province = coordinates.loc[(coordinates['grid cell'] == int(grid_cell))]['PRENAME'].values[0]
+        x,y = transform(outProj, inProj, lon, lat)
+
+        if gen_exists == False:
+            new_row = pd.DataFrame([[capacity_increase, 'wind', grid_cell, province, x, y]], columns=columns)   
+            all_points = pd.concat([all_points, new_row], ignore_index=True)
+    
+    point_data = all_points
+
+    total_installed_capacity = 0
+    for index, row in point_data.iterrows():
+        total_installed_capacity += row.get('Installed Capacity')
+
+    colour1 = factor_cmap('Generator Type', palette=Spectral11, factors=sorted(point_data['Generator Type'].unique()))
+    colour2 = linear_cmap(field_name='Installed Capacity', palette=Spectral11, low=min(point_data['Installed Capacity']),
+                        high=max(point_data['Installed Capacity']))
+
+    if Size == "Capacity":
+        point_data['size'] = point_data['Installed Capacity']
+        Size = 'size'
+    else:
+        Size=17
+
+    if Colour == "Capacity":
+        colour = colour2
+        color_bar = ColorBar(color_mapper=colour2['transform'], label_standoff=12, title='Capacity')
+        p.add_layout(color_bar, 'right')
+        #legend = None
+    else:
+        colour=colour1
+    source = ColumnDataSource(point_data)
+
+    wind = CDSView(source=source, filters=[filters.GroupFilter(column_name='Generator Type', group='wind')])
+    solar = CDSView(source=source, filters=[filters.GroupFilter(column_name='Generator Type', group='solar')])
+    p.square(x="MercatorX", y="MercatorY", size=Size, line_color="black", legend_label='Wind',
+            fill_color=colour, fill_alpha=0.8, source=source, view=wind)
+    p.circle(x="MercatorX", y="MercatorY", size=Size, line_color="black", legend_label='Solar',
+            fill_color=colour, fill_alpha=0.8, source=source, view=solar)
+
+    annotation = Label(x=350, y=460, x_units='screen', y_units='screen',
+                    text=f'Total Installed Capacity: {int(total_installed_capacity)} MW',
+                    render_mode='css', border_line_color='black', background_fill_alpha=1.0,
+                    background_fill_color='white', border_line_alpha=1.0, text_font_size='9pt')
+
+    p.legend.location = "top_left"
+    p.legend.click_policy="hide"
+    p.add_layout(annotation)
+    return p, all_points
+
+def plot_grid_cell_prov(year, region, all_points):
+
+    Colour = "Capacity"
+    Tile = "CARTODBPOSITRON_RETINA"
+    Size = None
+    total_installed_capacity = 0
+    tile_provider = get_provider(Tile)
+
+    title = f"Solar and Wind Generators in {region} - {year}"
+    TOOLTIPS = [("Type","@{Generator Type}"), ("Installed Capacity","@{Installed Capacity}"+" MWH")]
+    
+    inProj = Proj(init='epsg:3857')
+    outProj = Proj(init='epsg:4326')
+    
+    world_lon1, world_lat1 = transform(outProj, inProj, -150, 30)
+    world_lon2, world_lat2 = transform(outProj, inProj, -50, 80)
+    p = figure(x_range=(world_lon1, world_lon2), y_range=(world_lat1, world_lat2),
+                x_axis_type="mercator", y_axis_type="mercator",
+                x_axis_label='Longitude', y_axis_label='Latitude',
+                title=title, toolbar_location="left", tooltips=TOOLTIPS,
+                tools="pan, wheel_zoom, lasso_select, hover, crosshair, reset", active_scroll="wheel_zoom",
+                plot_width=700, plot_height=550,)
+    p.add_tile(tile_provider)
+
+    point_data = all_points.loc[all_points['Region'] == provinces_full[region]]
+    # if year == '2030' and region == 'BC':
+    #     point_data.to_csv('help_me.csv')
+    total_installed_capacity = 0
+    for index, row in point_data.iterrows():
+        total_installed_capacity += row.get('Installed Capacity')
+
+    colour1 = factor_cmap('Generator Type', palette=Spectral11, factors=sorted(point_data['Generator Type'].unique()))
+    colour2 = linear_cmap(field_name='Installed Capacity', palette=Spectral11, low=min(point_data['Installed Capacity']),
+                        high=max(point_data['Installed Capacity']))
+
+    if Size == "Capacity":
+        point_data['size'] = point_data['Installed Capacity']
+        Size = 'size'
+    else:
+        Size=17
+
+    if Colour == "Capacity":
+        colour = colour2
+        color_bar = ColorBar(color_mapper=colour2['transform'], label_standoff=12, title='Capacity')
+        p.add_layout(color_bar, 'right')
+        #legend = None
+    else:
+        colour=colour1
+    source = ColumnDataSource(point_data)
+
+    wind = CDSView(source=source, filters=[filters.GroupFilter(column_name='Generator Type', group='wind')])
+    solar = CDSView(source=source, filters=[filters.GroupFilter(column_name='Generator Type', group='solar')])
+    p.square(x="MercatorX", y="MercatorY", size=Size, line_color="black", legend_label='Wind',
+            fill_color=colour, fill_alpha=0.8, source=source, view=wind)
+    p.circle(x="MercatorX", y="MercatorY", size=Size, line_color="black", legend_label='Solar',
+            fill_color=colour, fill_alpha=0.8, source=source, view=solar)
+
+    annotation = Label(x=350, y=460, x_units='screen', y_units='screen',
+                    text=f'Total Installed Capacity: {int(total_installed_capacity)} MW',
+                    render_mode='css', border_line_color='black', background_fill_alpha=1.0,
+                    background_fill_color='white', border_line_alpha=1.0, text_font_size='9pt')
+
+    p.legend.location = "top_left"
+    p.legend.click_policy="hide"
+    p.add_layout(annotation)
+    return p
+
+def get_plot(Regions, Periods):
+    return plots[f"{Regions}-{Periods}"]
+
+all_points = None
+for region in regions:
+    plot, point_data = plot_baseline('2025', region)
+    plots[f"{region}-2025"] = plot
+    if region == 'Canada':
+        all_points = point_data
+
+period_dict = {}
+for year in periods:
+    plot, period_dict[year] = plot_grid_cell(year, 'Canada', all_points)
+    all_points = period_dict[year]
+    plots[f"Canada-{year}"] = plot
+
+for region in regions[1:]:
+    for year in periods:
+        plot = plot_grid_cell_prov(year, region, period_dict[year])
+        plots[f"{region}-{year}"] = plot
+
+periods.insert(0, '2025')
+scenarios = dict(Regions=regions, Periods=periods)
+
+i = pn.interact(get_plot, **scenarios)
+p = pn.Row(i[1],i[0])
+p.save('../../main/plots/installed_capacity.html', embed=True)
+installed_capactity = p
 
 # Note that the widgets stay linked to their plot even if they are in a different notebook cell:
 
 # In[84]:
 
-
 test = pn.serve(
     {
         "Message": message_plot,
         "Buildings": buildings_plot,
-        "COPPER": copper_plot,
+        "COPPER_Stacked_Area": copper_plot,
+        "COPPER_Installed_Capacity": installed_capactity,
+        "COPPER_Emissions": emissions_plot,
+        "COPPER_Carbon_Plot": carbon_plot,
+        "COPPER_Cost": cost_plot,
         "SILVER": silver_plot,
         "Transport": transport_plot,
     }
 )
+
+
+
 
 # s = pn.serve(panels = r)
 # t = pn.serve(panels = p)
