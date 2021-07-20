@@ -1,0 +1,91 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+    
+      <meta charset="utf-8">
+      <title>Bokeh Plot</title>
+      
+      
+        
+          
+        <link rel="stylesheet" href="http://localhost:5006/static/extensions/panel/css/alerts.css" type="text/css" />
+        <link rel="stylesheet" href="http://localhost:5006/static/extensions/panel/css/card.css" type="text/css" />
+        <link rel="stylesheet" href="http://localhost:5006/static/extensions/panel/css/dataframe.css" type="text/css" />
+        <link rel="stylesheet" href="http://localhost:5006/static/extensions/panel/css/json.css" type="text/css" />
+        <link rel="stylesheet" href="http://localhost:5006/static/extensions/panel/css/markdown.css" type="text/css" />
+        <link rel="stylesheet" href="http://localhost:5006/static/extensions/panel/css/widgets.css" type="text/css" />
+        
+        
+          
+        <script type="text/javascript" src="https://cdn.bokeh.org/bokeh/release/bokeh-2.2.3.min.js" integrity="sha384-T2yuo9Oe71Cz/I4X9Ac5+gpEa5a8PpJCDlqKYO0CfAuEszu1JrXLl8YugMqYe3sM" crossorigin="anonymous"></script>
+        <script type="text/javascript">
+            Bokeh.set_log_level("info");
+        </script>
+        
+      
+      
+    
+  </head>
+  
+  
+  <body>
+    
+      
+        
+          
+          
+            
+              <div class="bk-root" id="4122d041-8cea-4c0a-b319-b72f642ac85e" data-root-id="1002"></div>
+            
+          
+        
+      
+      
+        <script type="application/json" id="1185">
+          {"85593827-1000-49fc-a693-21168c02334b":{"roots":{"references":[{"attributes":{"fill_alpha":{"value":0.1},"fill_color":{"field":"Installed Capacity","transform":{"id":"1046"}},"line_alpha":{"value":0.1},"size":{"units":"screen","value":17},"x":{"field":"MercatorX"},"y":{"field":"MercatorY"}},"id":"1055","type":"Square"},{"attributes":{},"id":"1029","type":"PanTool"},{"attributes":{},"id":"1063","type":"BasicTicker"},{"attributes":{"column_name":"Generator Type","group":"wind"},"id":"1049","type":"GroupFilter"},{"attributes":{"axis_label":"Longitude","formatter":{"id":"1016"},"ticker":{"id":"1014"}},"id":"1013","type":"MercatorAxis"},{"attributes":{"callback":null,"tooltips":[["Type","@{Generator Type}"],["Installed Capacity","@{Installed Capacity} MWH"]]},"id":"1032","type":"HoverTool"},{"attributes":{},"id":"1030","type":"WheelZoomTool"},{"attributes":{},"id":"1009","type":"LinearScale"},{"attributes":{"overlay":{"id":"1035"}},"id":"1031","type":"LassoSelectTool"},{"attributes":{"label":{"value":"Wind"},"renderers":[{"id":"1056"}]},"id":"1068","type":"LegendItem"},{"attributes":{"below":[{"id":"1013"}],"center":[{"id":"1020"},{"id":"1028"},{"id":"1067"},{"id":"1084"}],"left":[{"id":"1021"}],"plot_height":550,"plot_width":700,"renderers":[{"id":"1043"},{"id":"1056"},{"id":"1072"}],"right":[{"id":"1047"}],"title":{"id":"1003"},"toolbar":{"id":"1036"},"toolbar_location":"left","x_range":{"id":"1005"},"x_scale":{"id":"1009"},"y_range":{"id":"1007"},"y_scale":{"id":"1011"}},"id":"1002","subtype":"Figure","type":"Plot"},{"attributes":{},"id":"1011","type":"LinearScale"},{"attributes":{"filters":[{"id":"1049"}],"source":{"id":"1048"}},"id":"1050","type":"CDSView"},{"attributes":{"click_policy":"hide","items":[{"id":"1068"},{"id":"1083"}],"location":"top_left"},"id":"1067","type":"Legend"},{"attributes":{"dimension":"lon"},"id":"1014","type":"MercatorTicker"},{"attributes":{"filters":[{"id":"1051"}],"source":{"id":"1048"}},"id":"1052","type":"CDSView"},{"attributes":{"axis_label":"Latitude","formatter":{"id":"1024"},"ticker":{"id":"1022"}},"id":"1021","type":"MercatorAxis"},{"attributes":{},"id":"1033","type":"CrosshairTool"},{"attributes":{"tile_source":{"id":"1001"}},"id":"1043","type":"TileRenderer"},{"attributes":{"fill_alpha":{"value":0.8},"fill_color":{"field":"Installed Capacity","transform":{"id":"1046"}},"size":{"units":"screen","value":17},"x":{"field":"MercatorX"},"y":{"field":"MercatorY"}},"id":"1054","type":"Square"},{"attributes":{"fill_alpha":{"value":0.1},"fill_color":{"field":"Installed Capacity","transform":{"id":"1046"}},"line_alpha":{"value":0.1},"size":{"units":"screen","value":17},"x":{"field":"MercatorX"},"y":{"field":"MercatorY"}},"id":"1071","type":"Circle"},{"attributes":{},"id":"1034","type":"ResetTool"},{"attributes":{"dimension":"lon"},"id":"1016","type":"MercatorTickFormatter"},{"attributes":{"end":-5565974.539663678,"start":-16697923.618991036},"id":"1005","type":"Range1d"},{"attributes":{"axis":{"id":"1013"},"ticker":null},"id":"1020","type":"Grid"},{"attributes":{"fill_alpha":{"value":0.8},"fill_color":{"field":"Installed Capacity","transform":{"id":"1046"}},"size":{"units":"screen","value":17},"x":{"field":"MercatorX"},"y":{"field":"MercatorY"}},"id":"1070","type":"Circle"},{"attributes":{"end":15538711.096309226,"start":3503549.843504374},"id":"1007","type":"Range1d"},{"attributes":{"data_source":{"id":"1048"},"glyph":{"id":"1070"},"hover_glyph":null,"muted_glyph":null,"nonselection_glyph":{"id":"1071"},"selection_glyph":null,"view":{"id":"1052"}},"id":"1072","type":"GlyphRenderer"},{"attributes":{"dimension":"lat"},"id":"1022","type":"MercatorTicker"},{"attributes":{"column_name":"Generator Type","group":"solar"},"id":"1051","type":"GroupFilter"},{"attributes":{},"id":"1062","type":"BasicTickFormatter"},{"attributes":{"text":"Solar and Wind Generators in Canada"},"id":"1003","type":"Title"},{"attributes":{"high":1414,"low":0,"palette":["#5e4fa2","#3288bd","#66c2a5","#abdda4","#e6f598","#ffffbf","#fee08b","#fdae61","#f46d43","#d53e4f","#9e0142"]},"id":"1046","type":"LinearColorMapper"},{"attributes":{"data":{"Generator Type":["wind","wind","wind","wind","wind","wind","wind","solar","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","solar","wind","wind","wind","solar","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","wind","solar","solar","solar"],"Installed Capacity":[103,99,144,210,15,142,15,1,410,48,202,300,58,416,80,331,556,82,150,193,113,118,298,208,31,38,62,132,15,14,67,2,220,17,23,599,23,30,41,19,138,120,99,167,45,18,27,27,36,72,75,10,38,23,52,43,27,75,4,2,4,102,3,2,4,2,453,306,281,574,151,1414,294,246,147,5,25,29,396,99,46,193,300,66,272,130,0,48,112,15,118,129,42,33,27,1,71,60,79,108,69,104,25,213,20,183,10,22,6,10,30,10,30,20,10,17,8,50,69,10,12,10,10,19,90,111,31,164,459,24,364,178,100,283,256,198,495,234,105,0,120,224,25,350,149,76,25,176,150,0,200,23,26,10,20,20,10,10],"MercatorX":{"__ndarray__":"kyNz/NyeacExDErady1rwZ+TDjxW52nBe9tAnBnDacFua6VcoHppwZMjc/zcnmnBbmulXKB6acENG9OdNKFowbg6nB5CEGjBhxIzP4yjZ8F6opf/Eltnwc+Czn4F7GfBeqKX/xJbZ8GfWmWfT39nwavKAN/Ix2fB3PJpvn40aMGHEjM/jKNnwbg6nB5CEGjBq8oA38jHZ8GHEjM/jKNnwc+Czn4F7GfBhxIzP4yjZ8GfWmWfT39nwc+Czn4F7GfBhxIzP4yjZ8GrygDfyMdnwdzyab5+NGjBuDqcHkIQaMGfWmWfT39nwc+Czn4F7GfBuDqcHkIQaMHPgs5+BexnwavKAN/Ix2fB3PJpvn40aMGHEjM/jKNnwc+Czn4F7GfBhxIzP4yjZ8G4OpweQhBowavKAN/Ix2fBhxIzP4yjZ8FD+VIjk6pkwWhp7mIM82TBt8y32FxPXMFWfOUZ8XVbwVZ85RnxdVvBVnzlGfF1W8ElCpPg46VWwYZaZZ9Pf1fBMQxK2nctW8H0KxNbhZxawc+7dxsMVFrBk9tAnBnDWcGTXByZ4wZcwW5rpVygelnBMQxK2nctW8GrS9zbkgtawQ2crpr+5FrBDZyumv7kWsFv7IBZar5bwZPbQJwZw1nBq0vc25ILWsFWfOUZ8XVbwW/sgFlqvlvBMQxK2nctW8FWfOUZ8XVbwfQrE1uFnFrB0G/XxyBpYcGfR27oavxgwVCvack7R2DBvbcJKOREYcGx/zuIpyBhwdBv18cgaWHBvbcJKOREYcETUA5HE/phwbH/O4inIGHBvbcJKOREYcEBmECn1tVhwZ9Hbuhq/GDBn0du6Gr8YMF0oOAFf9NiwYHX0qjxs2DBvbcJKOREYcGx/zuIpyBhwdBv18cgaWHBjY+gSC7YYMFVfpwThf1fwY2PoEgu2GDBsf87iKcgYcHQb9fHIGlhwW4fBQm1j2DBPQ4B1Au1X8HQb9fHIGlhwZ9Hbuhq/GDBPvebKf8iYMG9twko5ERhwWLoEmZCr2LBgdfSqPGzYMFcZzdpeGtgwVV+nBOF/V/BjY+gSC7YYME+95sp/yJgwT73myn/ImDB9GBOBGT1Y8FQr2nJO0dgwYBYrqW792LBn0du6Gr8YMFVfpwThf1fwYHX0qjxs2DB4ielZ12NYcFcZzdpeGtgwZ9Hbuhq/GDBAZhAp9bVYcGx/zuIpyBhwY2PoEgu2GDBvbcJKOREYcGNj6BILthgwZ9Hbuhq/GDBsf87iKcgYcEBmECn1tVhwbH/O4inIGHBjY+gSC7YYMHW8LLE6qxjwY2PoEgu2GDBMQxK2nctW8H0KxNbhZxawTEMStp3LVvBMQxK2nctW8FWfOUZ8XVbwfWs7ldP4FzBt02T1SaTXsF7bVxWNAJewZNcHJnjBlzBt02T1SaTXsGT3feVrUpewc88UxjWl1zBe21cVjQCXsFv7IBZar5bwc88UxjWl1zBe21cVjQCXsG3zLfYXE9cwfUtylQZJF/BGR2Kl8goXcHbvS4VoNtewZPd95WtSl7Bt8y32FxPXMExjSXXQXFdwTGNJddBcV3BJsJggCDKZsEmwmCAIMpmwW4y/L+ZEmfBGVLFQKeBZsE9CpPg46VmwbcB84E7qGXBPQqT4OOlZsHcucAheMxlwQziKQEuOWbBJsJggCDKZsHoKVxh8RRmwQ==","dtype":"float64","order":"little","shape":[158]},"MercatorY":{"__ndarray__":"f5A/PK90XEHqdFdkMuxYQXE+/elD1VxBf5A/PK90XEGhOdP1MJdYQQo7PIdSFVxBrUFrrxBDWEGtQWuvEENYQa1Ba68QQ1hB6nRXZDLsWEGhOdP1MJdYQaE50/Uwl1hBXT1UbohJWkGhOdP1MJdYQa1Ba68QQ1hBrUFrrxBDWEGtQWuvEENYQXHYFF2/8FlBXT1UbohJWkH7X0FuG0JZQa1Ba68QQ1hBoTnT9TCXWEEWfVPF8phZQftfQW4bQllBoTnT9TCXWEHqdFdkMuxYQftfQW4bQllB6nRXZDLsWEGhOdP1MJdYQRZ9U8XymFlB+19BbhtCWUH7X0FuG0JZQaE50/Uwl1hBcdgUXb/wWUH7X0FuG0JZQep0V2Qy7FhB6nRXZDLsWEGtQWuvEENYQa1Ba68QQ1hBrUFrrxBDWEGtQWuvEENYQa1Ba68QQ1hB79GjB+L6VkEYrhhO3wxWQQngyPNanVdBirXfrvm+VUEWtqKEzqpWQRa2ooTOqlZBGK4YTt8MVkGKtd+u+b5VQYq13675vlVBGK4YTt8MVkFbj7uLWNlUQRiuGE7fDFZBVMUdX8RxVUGKtd+u+b5VQVTFHV/EcVVBirXfrvm+VUFcEgzNOiVVQWPdHfV5W1ZBGK4YTt8MVkFUxR1fxHFVQVuPu4tY2VRBirXfrvm+VUFcEgzNOiVVQVTFHV/EcVVBx1o09nhDVEFbj7uLWNlUQVwSDM06JVVBW4+7i1jZVEFbj7uLWNlUQb3CK3Jz+VNBMN91URmOVEEWtqKEzqpWQcdaNPZ4Q1RBVMUdX8RxVUFj3R31eVtWQVwSDM06JVVBx1o09nhDVEFdZzdZy+9XQVuPu4tY2VRBXBIMzTolVUEYrhhO3wxWQWPdHfV5W1ZBx1o09nhDVEFUxR1fxHFVQVuPu4tY2VRBx1o09nhDVEHHWjT2eENUQVuPu4tY2VRBirXfrvm+VUG9wityc/lTQVwSDM06JVVBirXfrvm+VUHHWjT2eENUQV1nN1nL71dBXBIMzTolVUFbj7uLWNlUQVTFHV/EcVVBXBIMzTolVUFcEgzNOiVVQVTFHV/EcVVBXWc3WcvvV0FcEgzNOiVVQQngyPNanVdBx1o09nhDVEGKtd+u+b5VQVuPu4tY2VRBrUFrrxBDWEFcEgzNOiVVQe/Rowfi+lZBrUFrrxBDWEFdZzdZy+9XQYq13675vlVBXWc3WcvvV0Fbj7uLWNlUQQngyPNanVdBW4+7i1jZVEFj3R31eVtWQWPdHfV5W1ZBVMUdX8RxVUGhOdP1MJdYQcdaNPZ4Q1RBFraihM6qVkEYrhhO3wxWQWPdHfV5W1ZBY90d9XlbVkFdZzdZy+9XQQngyPNanVdBCeDI81qdV0Hv0aMH4vpWQQngyPNanVdBGK4YTt8MVkEYrhhO3wxWQc/BbrW5S1dBY90d9XlbVkFdZzdZy+9XQQngyPNanVdBGK4YTt8MVkFdZzdZy+9XQYq13675vlVBz8FutblLV0EYrhhO3wxWQc/BbrW5S1dBCeDI81qdV0Hv0aMH4vpWQc/BbrW5S1dB6nRXZDLsWEGhOdP1MJdYQaE50/Uwl1hBrUFrrxBDWEHqdFdkMuxYQaE50/Uwl1hB+19BbhtCWUHqdFdkMuxYQep0V2Qy7FhBoTnT9TCXWEGtQWuvEENYQQ==","dtype":"float64","order":"little","shape":[158]},"index":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"selected":{"id":"1064"},"selection_policy":{"id":"1065"}},"id":"1048","type":"ColumnDataSource"},{"attributes":{"active_drag":"auto","active_inspect":"auto","active_multi":null,"active_scroll":{"id":"1030"},"active_tap":"auto","tools":[{"id":"1029"},{"id":"1030"},{"id":"1031"},{"id":"1032"},{"id":"1033"},{"id":"1034"}]},"id":"1036","type":"Toolbar"},{"attributes":{"data_source":{"id":"1048"},"glyph":{"id":"1054"},"hover_glyph":null,"muted_glyph":null,"nonselection_glyph":{"id":"1055"},"selection_glyph":null,"view":{"id":"1050"}},"id":"1056","type":"GlyphRenderer"},{"attributes":{"dimension":"lat"},"id":"1024","type":"MercatorTickFormatter"},{"attributes":{"axis":{"id":"1021"},"dimension":1,"ticker":null},"id":"1028","type":"Grid"},{"attributes":{"attribution":"&amp;copy; &lt;a href=\"https://www.openstreetmap.org/copyright\"&gt;OpenStreetMap&lt;/a&gt; contributors,&amp;copy; &lt;a href=\"https://cartodb.com/attributions\"&gt;CartoDB&lt;/a&gt;","url":"https://tiles.basemaps.cartocdn.com/light_all/{z}/{x}/{y}@2x.png"},"id":"1001","type":"WMTSTileSource"},{"attributes":{},"id":"1065","type":"UnionRenderers"},{"attributes":{},"id":"1064","type":"Selection"},{"attributes":{"color_mapper":{"id":"1046"},"formatter":{"id":"1062"},"label_standoff":12,"ticker":{"id":"1063"},"title":"Capacity"},"id":"1047","type":"ColorBar"},{"attributes":{"fill_alpha":0.5,"fill_color":"lightgrey","level":"overlay","line_alpha":1.0,"line_color":"black","line_dash":[4,4],"line_width":2,"xs_units":"screen","ys_units":"screen"},"id":"1035","type":"PolyAnnotation"},{"attributes":{"background_fill_color":"white","border_line_color":"black","render_mode":"css","text":"Total Installed Capacity: 18783 MW","text_font_size":"9pt","x":350,"x_units":"screen","y":460,"y_units":"screen"},"id":"1084","type":"Label"},{"attributes":{"label":{"value":"Solar"},"renderers":[{"id":"1072"}]},"id":"1083","type":"LegendItem"}],"root_ids":["1002"]},"title":"Bokeh Application","version":"2.2.3"}}
+        </script>
+        <script type="text/javascript">
+          (function() {
+            var fn = function() {
+              Bokeh.safely(function() {
+                (function(root) {
+                  function embed_document(root) {
+                    
+                  var docs_json = document.getElementById('1185').textContent;
+                  var render_items = [{"docid":"85593827-1000-49fc-a693-21168c02334b","root_ids":["1002"],"roots":{"1002":"4122d041-8cea-4c0a-b319-b72f642ac85e"}}];
+                  root.Bokeh.embed.embed_items(docs_json, render_items);
+                
+                  }
+                  if (root.Bokeh !== undefined) {
+                    embed_document(root);
+                  } else {
+                    var attempts = 0;
+                    var timer = setInterval(function(root) {
+                      if (root.Bokeh !== undefined) {
+                        clearInterval(timer);
+                        embed_document(root);
+                      } else {
+                        attempts++;
+                        if (attempts > 100) {
+                          clearInterval(timer);
+                          console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                        }
+                      }
+                    }, 10, root)
+                  }
+                })(window);
+              });
+            };
+            if (document.readyState != "loading") fn();
+            else document.addEventListener("DOMContentLoaded", fn);
+          })();
+        </script>
+    
+  </body>
+  
+</html>
