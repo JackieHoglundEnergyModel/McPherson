@@ -1,0 +1,38 @@
+Terminated optimal and noraml ;)
+
+
+# ==========================================================
+# = Solver Results                                         =
+# ==========================================================
+# ----------------------------------------------------------
+#   Problem Information
+# ----------------------------------------------------------
+Problem: 
+- Name: tmp0dbva1xl
+  Lower bound: 8296339910.605225
+  Upper bound: 8296339910.605225
+  Number of objectives: 1
+  Number of constraints: 1417004
+  Number of variables: 856879
+  Number of nonzeros: 27395695
+  Sense: minimize
+# ----------------------------------------------------------
+#   Solver Information
+# ----------------------------------------------------------
+Solver: 
+- Status: ok
+  User time: 235684.74
+  Termination condition: optimal
+  Termination message: MIP - Integer optimal solution\x3a Objective = 8.2963399106e+09
+  Statistics: 
+    Branch and bound: 
+      Number of bounded subproblems: 0
+      Number of created subproblems: 0
+  Error rc: 0
+  Time: 235722.26548218727
+# ----------------------------------------------------------
+#   Solution Information
+# ----------------------------------------------------------
+Solution: 
+- number of solutions: 0
+  number of solutions displayed: 0
