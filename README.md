@@ -16,6 +16,24 @@ The repository contains a visualization toolkit to report results from five ener
 
 Two standard data templates have been used to report results from the models. The details can be seen in the documentation. IDEA is developed using [Panel](https://panel.holoviz.org/) Python package. 
 
+1. Install requirements:
+
+```
+pip install -r requirements.txt
+```
+
+2. Run the panel application:
+
+```
+iPython Combined_Visualization_Current.py
+```
+
+3. Install python package:
+
+```
+pip3 install IDEA_SESIT
+```
+
 ## Contributing
 We welcome the community to contribute to the project. For any queries or questions, we prefer to use GitLab issues. 
 
