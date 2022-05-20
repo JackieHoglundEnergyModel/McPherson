@@ -2,7 +2,7 @@ from bokeh.models.sources import ColumnDataSource, ColumnarDataSource
 from bokeh.plotting import figure, show
 from bokeh.io import output_file, save
 from bokeh.palettes import Spectral4
-from bokeh.models import Title, NumeralTickFormatter, BasicTickFormatter, PrintfTickFormatter
+from bokeh.models import Title, NumeralTickFormatter, BasicTickFormatter, PrintfTickFormatter, HoverTool
 import openpyxl
 from openpyxl import load_workbook
 import pandas as pd
@@ -19,34 +19,34 @@ def import_data_summary(sce, grow, year, reg):
                 width = 750
                 if year == "2030":
                     ran = 50
-                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,5)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,5)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-2], inplace=False)
                 elif year == "2040":
                     ran = 66
-                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,18)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,18)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                 elif year == "2050":
                     ran = 66
-                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,31)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,31)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
             elif reg == "All":
                 width = 1500
                 if year == "2030":
                     ran = 68
-                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,14)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,14)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-2], inplace=False)
                 elif year == "2040":
                     ran = 68
-                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,27)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,27)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                 elif year == "2050":
                     ran = 68
-                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,40)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,40)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
 
@@ -56,34 +56,34 @@ def import_data_summary(sce, grow, year, reg):
                 width = 750
                 if year == "2030":
                     ran = 70
-                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,5)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,5)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-2], inplace=False)
                 elif year == "2040":
                     ran = 110
-                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,18)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,18)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                 elif year == "2050":
                     ran = 120
-                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,31)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,31)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
             elif reg == "All":
                 width = 1500
                 if year == "2030":
                     ran = 80
-                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,14)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,14)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-2], inplace=False)
                 elif year == "2040":
                     ran = 120
-                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,27)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,27)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                 elif year == "2050":
                     ran = 120
-                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,40)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,40)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                     
@@ -94,34 +94,34 @@ def import_data_summary(sce, grow, year, reg):
                 width = 750
                 if year == "2030":
                     ran = 30
-                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,5)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,5)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-2], inplace=False)
                 elif year == "2040":
                     ran = 40
-                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,18)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,18)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                 elif year == "2050":
                     ran = 50
-                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,31)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,31)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
             elif reg == "All":
                 width = 1500
                 if year == "2030":
                     ran = 75
-                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,14)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,14)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-2], inplace=False)
                 elif year == "2040":
                     ran = 75
-                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,27)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,27)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                 elif year == "2050":
                     ran = 75
-                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,40)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un1.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,40)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
         if grow == "2.5x load growth":
@@ -130,34 +130,34 @@ def import_data_summary(sce, grow, year, reg):
                 width = 750
                 if year == "2030":
                     ran = 40
-                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,5)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,5)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-2], inplace=False)
                 elif year == "2040":
                     ran = 65
-                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,18)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,18)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                 elif year == "2050":
                     ran = 85
-                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,31)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,31)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
             elif reg == "All":
                 width = 1500
                 if year == "2030":
                     ran = 90
-                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,14)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(1,14)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-2], inplace=False)
                 elif year == "2040":
                     ran = 120
-                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,27)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(14,27)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
                 elif year == "2050":
                     ran = 160
-                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,40)], skiprows=range(11,88))
+                    data_summary = pd.read_excel('Results_summary_un2.5.xlsx', sheet_name=2, index_col=0, header=0, usecols=[0]+[i for i in range(27,40)], skiprows=range(13,88))
                     data_summary = data_summary.T
                     data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
 
@@ -177,9 +177,9 @@ def import_data_summary(sce, grow, year, reg):
 #    data_summary = data_summary.rename(index=lambda x: x[:-4], inplace=False)
     data_summary.index.name = 'Province'
     data_summary = data_summary.groupby(['Province'], sort=False).sum()
-    data_summary = data_summary[['hydro', 'nuclear', 'coal', 'diesel', 'biomass', 'gasCC', 'gasSC', 'wind', 'solar']]
+    data_summary = data_summary[['hydro', 'nuclear', 'coal', 'diesel', 'biomass', 'gasCC', 'gasSC', 'wind', 'solar', 'LB', 'PHS']]
     data_summary = data_summary/1000
-    data_summary.rename(columns={"gasCC":"Natural Gas CC", "gasSC":"Natural Gas SC"})
+    data_summary.rename(columns={"gasCC":"Natural Gas CC", "gasSC":"Natural Gas SC", "LB":"Lithium Battery", "PHS":"Pump Hydro Storage"})
     print(data_summary)
 #    a = data_summary.index.tolist()
 #    print(a)
@@ -194,9 +194,9 @@ def import_data_summary(sce, grow, year, reg):
 #        if i[-1] == '1' or '2':
 #            i = i.replace(i[-2:], '')
 #            print(i)
-    colours = ['blue', '#EB2F06', '#CF6A87', '#B71540', '#78E08F', '#95AFC0', '#535C68',  '#079992', '#F6B93B']
+    colours = ['#22577A', '#EB2F06', '#CF6A87', '#B71540', '#78E08F', '#95AFC0', '#535C68',  '#079992', '#F6B93B', '#F6793B', '#8de4d3']
     plot = figure(title=f"Total Generation Capacity - {regname}", x_range=province, y_range=[0,ran], plot_height=550, plot_width=width, toolbar_location=None, tools="")
-    plot.vbar_stack(regions, x = 'Province', width=0.5, color=colours, source=source, legend_label=['Hydro', 'Nuclear', 'Coal', 'Diesel', 'Biomass', 'Natural Gas CC', 'Natural Gas SC', 'Wind', 'Solar'])
+    plot.vbar_stack(regions, x = 'Province', width=0.5, color=colours, source=source, legend_label=['Hydro', 'Nuclear', 'Coal', 'Diesel', 'Biomass', 'Natural Gas CC', 'Natural Gas SC', 'Wind', 'Solar', 'Lithium Battery', 'Pump Hydro Storage'])
 #    for row, name, color in zip(range(0,4),["$0/tonne", "$100/tonne", "$150/tonne", "$200/tonne"], Spectral4):
 #        plot.line(x=data_summary.columns, y=data_summary.iloc[row], line_width=3, legend_label=name, color=color)
 #        plot.circle(x=data_summary.columns, y=data_summary.iloc[row], size=10, color=color, legend_label=name)
@@ -213,6 +213,8 @@ def import_data_summary(sce, grow, year, reg):
     plot.xgrid.visible = False
     plot.ygrid.visible = False
     plot.axis.axis_label_text_font_style = 'bold'
+    TOOLTIPS = [( 'Hydro', '@hydro'), ('Nuclear', '@nuclear'), ('Coal', '@coal'), ('Diesel', '@diesel'), ('Biomass', '@biomass'), ('Natural Gas CC', '@gasCC'), ('Natural Gas SC', '@gasSC'), ('Wind', '@wind'), ('Solar', '@solar'), ('Lithium Battery', '@LB'), ('Pump Hydro Storage', '@PHS')]
+    plot.add_tools(HoverTool(tooltips=TOOLTIPS))
 #    plot.legend.orientation = "horizontal"
 #    show(plot)
 #    output_file("plots/Stacked_bar_chart.html")
