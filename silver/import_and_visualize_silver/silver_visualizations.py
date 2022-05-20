@@ -1,0 +1,188 @@
+
+from bokeh.models import ColumnDataSource, HoverTool, Label, Panel, Tabs, Legend
+from bokeh.palettes import *
+from bokeh.plotting import figure, show, save
+from matplotlib.style import available
+from silver_data_imports import *
+from bokeh.layouts import gridplot
+from bokeh.io import output_file, show, save
+import pathlib as pl
+
+
+#TODO add functionality to customize output visualization file names and locations
+
+
+output_folder = './'
+
+def get_max_UC(Scenario_list):
+    max_UC = 0
+    for s in Scenario_list:
+        for w in s.time_slice:
+            test = w.UC_data.groupby(['Date']).sum().reset_index()
+            test = test['UC_MWh'].max()
+            if(test>max_UC):
+                max_UC = test
+    return max_UC
+
+
+def create_VRE(VRE_data):
+    '''given UC_data and output_folder, creates a plot of the UC results by fuel type UC per hour, RETURNS a bokeh plot'''
+    #get unique categories of fuel to assign color values to each category
+    gen_types = list(VRE_data.generator.unique())
+    N = len(gen_types)
+    #DYNAMICALLY assign a color to each fuel type FLEXIBLE
+    colors = d3['Category20'][N]
+    if(N>20):
+        print("ERROR: Explected less than 21 fuel types as max color palette count is 20, found {}".format(N))  
+     
+
+    #pivot data to be grouped UC data and fuel types
+    time = VRE_data.groupby(['Date', 'generator']).sum().reset_index()
+    time = time.pivot(index='Date', columns='generator', values='VRE')
+    time['sum'] = time.sum(axis=1)
+    source = ColumnDataSource(time)
+
+    #TODO add hover tool
+    #TODO remove extra space in x axis
+    
+    
+    #CREATES INDIVIDUAL PLOTS
+    #you can adjust plot_width and plot_height to change the dimensions of each plot
+    p = figure(x_axis_type="datetime", plot_width=600, plot_height=400, tools = "pan,wheel_zoom,box_zoom,reset,save")
+
+    p.grid.minor_grid_line_color = '#eeeeee'
+    #adds stacked area graph
+    p.varea_stack(stackers=gen_types, x='Date', color=colors, legend_label=gen_types, source=source)
+    #adds sum line for tooltip, stacked area doesnt work with tooltip
+    p.line(y='sum', x='Date', line_width=100, line_alpha=0.0, source=source)
+    p.legend.orientation = "horizontal"
+    p.legend.location = "top_left"
+    p.legend.background_fill_alpha = 0.2
+    p.title.text = "Available VRE Generation"
+    p.legend.visible=False
+    #Dynamically assigns tooltip labels to each fuel type
+    tips = [("Date", "@Date{%F}"), ("Total VRE", "@sum")]
+    for i in range(len(gen_types)):
+        tips.append((gen_types[i], "@"+str(gen_types[i])))
+    TOOLTIPS = tips
+    p.add_tools(HoverTool(tooltips=TOOLTIPS,formatters={"@Date":"datetime"}, attachment = 'above', line_policy='nearest'))
+    
+    return p
+
+
+
+def get_UC_plot(UC_data, time_name, scenario_name, max_UC):
+    '''given UC_data and output_folder, creates a plot of the UC results by fuel type UC per hour, RETURNS a bokeh plot'''
+    #get unique categories of fuel to assign color values to each category
+    fuel_types = list(UC_data.kind.unique())
+    N = len(fuel_types)
+    #DYNAMICALLY assign a color to each fuel type FLEXIBLE
+    colors = d3['Category20'][N]
+    if(N>20):
+        print("ERROR: Explected less than 21 fuel types as max color palette count is 20, found {}".format(N))  
+     
+
+    #pivot data to be grouped UC data and fuel types
+    time = UC_data.groupby(['Date', 'kind']).sum().reset_index()
+    time = time.pivot(index='Date', columns='kind', values='UC_MWh')
+    time['sum'] = time.sum(axis=1)
+    source = ColumnDataSource(time)
+
+    #TODO add hover tool
+    #TODO remove extra space in x axis
+    
+    
+    #CREATES INDIVIDUAL PLOTS
+    #you can adjust plot_width and plot_height to change the dimensions of each plot
+    p = figure(x_axis_type="datetime", plot_width=600, y_range=(0,max_UC+100), plot_height=400, tools = "pan,wheel_zoom,box_zoom,reset,save")
+
+    p.grid.minor_grid_line_color = '#eeeeee'
+    #adds stacked area graph
+    p.varea_stack(stackers=fuel_types, x='Date', color=colors, legend_label=fuel_types, source=source)
+    #adds sum line for tooltip, stacked area doesnt work with tooltip
+    p.line(y='sum', x='Date', line_width=100, line_alpha=0.0, source=source)
+    p.legend.orientation = "horizontal"
+    p.legend.location = "top_left"
+    p.legend.background_fill_alpha = 0.2
+    p.title.text = scenario_name + " Unit Commitment in MWh for " + time_name
+    p.legend.visible=False
+    #Dynamically assigns tooltip labels to each fuel type
+    tips = [("Date", "@Date{%F}"), ("Total UC", "@sum")]
+    for i in range(len(fuel_types)):
+        tips.append((fuel_types[i], "@"+str(fuel_types[i])))
+    TOOLTIPS = tips
+    p.add_tools(HoverTool(tooltips=TOOLTIPS,formatters={"@Date":"datetime"}, attachment = 'above', line_policy='nearest'))
+    
+    return p
+
+def compare_plots(scenario_list):
+    '''given a list of scenarios, creates a plot with tabs for each time slice and scenario so to show comparison of the UC results'''
+    grid=[]
+    tabs=[]
+    cols=len(scenario_list)
+    rows=len(scenario_list[0].time_slice)
+    #creates a tab for each week observed
+    
+    for s in range(cols):    
+        for w in range(rows):
+            p = scenario_list[s].time_slice[w].UC_plot
+            grid.append(p)
+        # exposes the first legend, this works to show only one legend per tab in all scenarios and weeks except for the first in the
+        # list of scenarios and time_slices as these contain all graphs with legends that are being spread to the other tabs this is 
+        # a compromise as legends cant be created and removed dynamically, the graphs are not being created dynamically, theyre are 
+        # just being referenced multiple times
+        grid[0].legend.visible=True
+        grid = gridplot(grid, ncols=2)    
+        tabs.append(Panel(child=grid, title=scenario_list[s].name))
+        grid=[]
+
+    for w in range(rows):    
+        for s in range(cols):
+            p = scenario_list[s].time_slice[w].UC_plot
+            grid.append(p)
+        grid[0].legend.visible=True
+        grid = gridplot(grid, ncols=2)    
+        tabs.append(Panel(child=grid, title=scenario_list[s].time_slice[w].name))
+        grid=[]
+
+    #TO DO add saving options for the plots add file names and path options
+    
+    #Uncomment if you want to see scenarios pop up in browser, good for development purposes
+    show(Tabs(tabs=tabs))
+   
+    #stores the plot in the parent folder containing all scenarios
+    # output_folder = pl.Path(scenario_list[0].data_locations)
+    # output_file(str(output_folder.parent) + '/UC_results.html')
+    # save(Tabs(tabs=tabs))
+
+    return
+
+def show_UC(Scenario_list=None):
+    
+    if(Scenario_list==None):
+        Scenario_list = get_silver_data()
+
+    max_UC = get_max_UC(Scenario_list)
+    for s in Scenario_list:
+        for w in s.time_slice:
+            w.UC_plot = get_UC_plot(w.UC_data , w.name, s.name, max_UC)
+    compare_plots(Scenario_list)
+    return Scenario_list
+
+def main():
+    #these two lines will gather data and visualize UC results
+
+    #Option 1 pass filepath variable
+    #filepath = Insert_filepath_variable
+    #Scenario_list = get_silver_data(filepath)
+    
+    #Option 2 pass hardcoded filepath
+    #Scenario_list = get_silver_data("C:/Users/evand/Documents/__WORK/Sydney Hoffman/SILVER_Results_SH")
+    
+    #Option 3 pass no variable and ask for user input
+    Scenario_list = get_silver_data()
+    show_UC(Scenario_list)
+    # VRE_data = get_available_vre_generation_data()
+    # show(create_VRE(VRE_data))
+if __name__ == "__main__":
+    main()
