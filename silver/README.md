@@ -24,11 +24,11 @@ This python script is used to compare silver results from different model scenri
 The folder names can be whatever you desire and there can be as many scenarios and time slices as you desire. However, for the comparisons between scenarios and time slices to work correctly, the names for the folders must match exactly. That is, date format appended to the UC_Results.csv file must match exactly across diferent scenarios. The names of the folder should refelect the scenario and time slice accordingly. the result file names must be in the format of silver output for example:
 UC_Results_*.csv
 
-## data_import.py
-This python script imports the data from the silver output files and organizes it into a pandas dataframe.
+## silver_data_imports.py
+This python file contains callable functions to import the data from the silver output files and organizes it into a pandas dataframe.
 
-## visualize_UC.py
-This python script is the primary script to run. It visualizes the data in the pandas dataframe from data_import.py and generates a grid of area charts visual of UC results.
+## silver_visualizations.py
+This python file contains the functions to run if you want to visualize silver results. It visualizes the data in the pandas dataframe from data_import.py and generates a grid of area charts visual of UC results.
 The visual should automitically open in a browser window. it will also be saved to an html file in the same directory as the python script.
 
 # to run the script:
@@ -45,7 +45,7 @@ pip install -r requirements.txt
 cd ./compare_silver
 ```
 
-3. Run script:
+3. Run script or import the library and use the functions within:
 
 ```
 Python visualize_UC.py
