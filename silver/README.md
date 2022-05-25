@@ -2,23 +2,23 @@
 This python script is used to compare silver results from different model scenrios and time frame runs. The csv output files from silver are visualized as a grid of area charts. the script can be run from any directory on your computer, once run a file system window will pop up and the user will be asked to select the directory where the silver output files are located. 
 ###Currently, for the script to run correctly the files must be in the following tree format:
 .
-└── Folder containing various model scenarios/
-    ├── Model_Scenario_A/
-    │   ├── time_slice_1/
-    │   │   ├── UC_Results_<dates_start_end>.csv
-    │   │   └── other_results- etc...
-    │   ├── time_slice_2/
-    │   │   └── UC_Results_<dates_start_end>.csv
-    │   └── time_slice_3/
-    │       └── UC_Results_<dates_start_end>.csv
-    └── Model_Scenario_B/
-        ├── time_slice_1/
-        │   └── UC_Results_<dates_start_end>.csv
-        ├── time_slice_2/
-        │   └── UC_Results_<dates_start_end>.csv
-        └── time_slice_3/
-            └── UC_Results_<dates_start_end>.csv
-
+└── Folder containing various model scenarios/\n
+    ├── Model_Scenario_A/\n
+    │   ├── time_slice_1/\n
+    │   │   ├── UC_Results_<dates_start_end>.csv\n
+    │   │   └── other_results- etc...\n
+    │   ├── time_slice_2/\n
+    │   │   └── UC_Results_<dates_start_end>.csv\n
+    │   └── time_slice_3/\n
+    │       └── UC_Results_<dates_start_end>.csv\n
+    └── Model_Scenario_B/\n
+        ├── time_slice_1/\n
+        │   └── UC_Results_<dates_start_end>.csv\n
+        ├── time_slice_2/\n
+        │   └── UC_Results_<dates_start_end>.csv\n
+        └── time_slice_3/\n
+            └── UC_Results_<dates_start_end>.csv\n
+\n
 The folder names can be whatever you desire and there can be as many scenarios and time slices as you desire. However, for the comparisons between scenarios and time slices to work correctly, the names for the folders must match exactly. That is, date format appended to the UC_Results.csv file must match exactly across diferent scenarios. The names of the folder should refelect the scenario and time slice accordingly. the result file names must be in the format of silver output for example:
 UC_Results_*.csv
 
