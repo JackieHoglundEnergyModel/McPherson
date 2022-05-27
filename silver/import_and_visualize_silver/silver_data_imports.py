@@ -77,9 +77,9 @@ def import_OPF_results(File_location):
             
     # Isolate data sections by iterating through dataframe
     for i, row in OPF_df.iterrows():
-        if type(row[1]) != str or not is_date(row[1]):
+        if type(row[0]) != str or not is_date(row[0]):
             generator_stats.append(row.values.tolist())
-        elif type(row[1]) == str and is_date(row[1]):
+        elif type(row[0]) == str and is_date(row[0]):
             timeseries_rows.append(row.values.tolist())
 
 

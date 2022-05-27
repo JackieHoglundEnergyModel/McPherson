@@ -29,6 +29,15 @@ def get_max_UC(Scenario_list):
             if(test>max_UC):
                 max_UC = test
     return max_UC
+    
+def get_max_Line_OPF(Scenario_list):
+    max_OPF = 0
+    for s in Scenario_list:
+        for w in s.time_slice:
+            test = w.OPF_data['OPF_MWh'].max()
+            if(test>max_OPF):
+                max_OPF = test
+    return max_OPF
 
 
 def create_OPF(OPF_data, time_name, scenario_name, max_OPF):
@@ -64,7 +73,7 @@ def create_OPF(OPF_data, time_name, scenario_name, max_OPF):
     p.legend.orientation = "horizontal"
     p.legend.location = "top_left"
     p.legend.background_fill_alpha = 0.2
-    p.title.text = scenario_name + " Unit Commitment in MWh for " + time_name
+    p.title.text = scenario_name + " OPF in MWh for " + time_name
     p.legend.visible=False
     #Dynamically assigns tooltip labels to each fuel type
     tips = [("Date", "@Date{%F}"), ("Total OPF", "@sum")]
@@ -165,6 +174,41 @@ def create_UC(UC_data, time_name, scenario_name, max_UC):
     
     return p
 
+def create_Line(OPF_data , time_name, scenario_name, max_OPF):
+    
+    '''given OPF_data and output_folder, creates a plot of the OPF results by fuel type OPF per hour, RETURNS a bokeh plot'''
+    #get unique categories of fuel to assign color values to each category
+    fuel_types = list(OPF_data.kind.unique())
+    N = len(fuel_types)
+    #DYNAMICALLY assign a color to each fuel type FLEXIBLE
+    colors = d3['Category20'][N]
+    if(N>20):
+        print("ERROR: Explected less than 21 fuel types as max color palette count is 20, found {}".format(N))  
+    
+    # pivot data to be grouped OPF data and fuel types
+    time = OPF_data.groupby(['Date', 'kind']).sum().reset_index()
+    time = time.pivot(index='Date', columns='kind', values='OPF_MWh')
+    time['sum'] = time.sum(axis=1)
+    source = ColumnDataSource(time)
+    
+    # Create figure
+    p = figure(x_axis_type="datetime", plot_width=600, y_range=(0,max_OPF+10), plot_height=400, tools = "pan,wheel_zoom,box_zoom,reset,save")
+    
+    # Add lines by fuel type
+    for i in range(len(fuel_types)):
+        p.line(x='Date', y=fuel_types[i], legend_label=fuel_types[i], color=colors[i], line_width=2, source=source)
+        
+    p.title.text = scenario_name + " OPF in MWh for " + time_name
+    
+    # Dynamically assigns tooltip labels to each fuel type
+    tips = [("Date", "@Date{%F}"), ("Total OPF", "@sum")]
+    for i in range(len(fuel_types)):
+        tips.append((fuel_types[i], "@"+str(fuel_types[i])))
+    TOOLTIPS = tips
+    p.add_tools(HoverTool(tooltips=TOOLTIPS,formatters={"@Date":"datetime"}, attachment = 'above', line_policy='nearest'))
+    
+    return p
+
 def compare_plots_OPF(scenario_list):
     '''given a list of scenarios, creates a plot with tabs for each time slice and scenario so to show comparison of the OPF results'''
     grid=[]
@@ -248,6 +292,46 @@ def compare_plots(scenario_list):
     # save(Tabs(tabs=tabs))
 
     return
+    
+def compare_Line_plots(scenario_list):
+    '''given a list of scenarios, creates a plot with tabs for each time slice and scenario so to show comparison of the OPF results'''
+    grid=[]
+    tabs=[]
+    cols=len(scenario_list)
+    rows=len(scenario_list[0].time_slice)
+    #creates a tab for each week observed
+    
+    for s in range(cols):    
+        for w in range(rows):
+            p = scenario_list[s].time_slice[w].OPF_plot
+            grid.append(p)
+        # exposes the first legend, this works to show only one legend per tab in all scenarios and weeks except for the first in the
+        # list of scenarios and time_slices as these contain all graphs with legends that are being spread to the other tabs this is 
+        # a compromise as legends cant be created and removed dynamically, the graphs are not being created dynamically, theyre are 
+        # just being referenced multiple times
+        grid = gridplot(grid, ncols=2)    
+        tabs.append(Panel(child=grid, title=scenario_list[s].name))
+        grid=[]
+
+    for w in range(rows):    
+        for s in range(cols):
+            p = scenario_list[s].time_slice[w].OPF_plot
+            grid.append(p)
+        grid = gridplot(grid, ncols=2)    
+        tabs.append(Panel(child=grid, title=scenario_list[s].time_slice[w].name))
+        grid=[]
+
+    #TO DO add saving options for the plots add file names and path options
+    
+    #Uncomment if you want to see scenarios pop up in browser, good for development purposes
+    show(Tabs(tabs=tabs))
+   
+    #stores the plot in the parent folder containing all scenarios
+    # output_folder = pl.Path(scenario_list[0].data_locations)
+    # output_file(str(output_folder.parent) + '/OPF_results.html')
+    # save(Tabs(tabs=tabs))
+
+    return
 
 def show_OPF(Scenario_list=None):
     
@@ -272,6 +356,60 @@ def show_UC(Scenario_list=None):
             w.UC_plot = create_UC(w.UC_data , w.name, s.name, max_UC)
     compare_plots(Scenario_list)
     return Scenario_list
+    
+def line_OPF(Scenario_list=None):
+    if(Scenario_list==None):
+        Scenario_list = get_silver_data()
+
+    max_OPF = get_max_Line_OPF(Scenario_list)
+    for s in Scenario_list:
+        for w in s.time_slice:
+            w.OPF_plot = create_Line(w.OPF_data , w.name, s.name, max_OPF)
+    compare_Line_plots(Scenario_list)
+    return Scenario_list
+    
+def show_aggregate_OPF(Scenario_list=None):
+    if(Scenario_list==None):
+        Scenario_list = get_silver_data()
+    
+    # Organize data frame by hour and kind
+    aggregate_df = Scenario_list[0].time_slice[0].OPF_data.groupby(['Date', 'kind']).sum().reset_index()
+    aggregate_df.insert(len(aggregate_df.columns), "Count", 0)
+    aggregate_df = aggregate_df.assign(OPF_MWh = 0)
+    
+    # Sum all MWh by hour and kind, and count how many have been added (Counts each spevifically, could also be good to count total) 
+    for s in Scenario_list:
+        for w in s.time_slice:
+            w.OPF_data.insert(len(aggregate_df.columns), "Count", 1)
+            aggregate_df = pd.concat([aggregate_df, w.OPF_data]).groupby(['Date', 'kind']).sum().reset_index()
+    
+    # aggregate_df.to_csv('Aggregate_Data.csv')
+    
+    # Find the max sum
+    test = aggregate_df.groupby(['Date']).sum().reset_index()
+    max_OPF = test['OPF_MWh'].max()
+    
+    # plot Aggregated Total 
+    aggregate_plot = figure
+    aggregate_plot = create_OPF(aggregate_df , "Time", "Total Aggregate", max_OPF)
+    show(aggregate_plot)
+    aggregate_plot = create_Line(aggregate_df , "Time", "Total Aggregate", max_OPF)
+    show(aggregate_plot)
+    
+    aggregate_df = aggregate_df.assign(OPF_MWh=lambda x: x.OPF_MWh / x.Count)
+    
+    # Find the max average
+    test = aggregate_df.groupby(['Date']).sum().reset_index()
+    max_OPF = test['OPF_MWh'].max()
+    
+    # plot Aggregated Average 
+    aggregate_plot = figure
+    aggregate_plot = create_OPF(aggregate_df , "Time", "Average Aggregate", max_OPF)
+    show(aggregate_plot)
+    aggregate_plot = create_Line(aggregate_df , "Time", "Average Aggregate", max_OPF)
+    show(aggregate_plot)
+    
+    return
 
 def main():
     #these two lines will gather data and visualize UC results
@@ -285,7 +423,11 @@ def main():
     
     #Option 3 pass no variable and ask for user input
     Scenario_list = get_silver_data()
+    show_UC(Scenario_list)
     show_OPF(Scenario_list)
+    line_OPF(Scenario_list)
+    show_aggregate_OPF(Scenario_list)
+    
     # VRE_data = import_available_vre_generation("C:/Users/evand/Documents/__WORK/Tamara Visualization/BC/")
     # show(create_VRE(VRE_data))
 if __name__ == "__main__":
