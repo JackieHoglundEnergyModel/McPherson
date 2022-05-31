@@ -56,6 +56,7 @@ def create_OPF(OPF_data, time_name, scenario_name, max_OPF):
     time = time.pivot(index='Date', columns='kind', values='OPF_MWh')
     time['sum'] = time.sum(axis=1)
     source = ColumnDataSource(time)
+    
 
     #TODO add hover tool
     #TODO remove extra space in x axis
@@ -190,6 +191,12 @@ def create_Line(OPF_data , time_name, scenario_name, max_OPF):
     time = time.pivot(index='Date', columns='kind', values='OPF_MWh')
     time['sum'] = time.sum(axis=1)
     source = ColumnDataSource(time)
+    
+    # print(scenario_name)
+    # print(time)
+    print(time.index)
+    # print(source)
+    # time.to_csv(scenario_name+" time.csv")
     
     # Create figure
     p = figure(x_axis_type="datetime", plot_width=600, y_range=(0,max_OPF+10), plot_height=400, tools = "pan,wheel_zoom,box_zoom,reset,save")
@@ -385,29 +392,80 @@ def show_aggregate_OPF(Scenario_list=None):
     
     # aggregate_df.to_csv('Aggregate_Data.csv')
     
+    # Combine days
+    daily_aggregate_df = aggregate_df.copy()
+    daily_aggregate_df["Date"] = daily_aggregate_df["Date"].dt.date
+    daily_aggregate_df = daily_aggregate_df.groupby(['Date', 'kind']).sum().reset_index()
+    
+    # print(aggregate_df)
+    # print(daily_aggregate_df)
+    
     # Find the max sum
     test = aggregate_df.groupby(['Date']).sum().reset_index()
     max_OPF = test['OPF_MWh'].max()
+    
+    # Find the max average
+    max_Line_OPF = aggregate_df['OPF_MWh'].max()
     
     # plot Aggregated Total 
     aggregate_plot = figure
     aggregate_plot = create_OPF(aggregate_df , "Time", "Total Aggregate", max_OPF)
     show(aggregate_plot)
-    aggregate_plot = create_Line(aggregate_df , "Time", "Total Aggregate", max_OPF)
+    aggregate_plot = create_Line(aggregate_df , "Time", "Total Aggregate", max_Line_OPF)
     show(aggregate_plot)
     
-    aggregate_df = aggregate_df.assign(OPF_MWh=lambda x: x.OPF_MWh / x.Count)
+    daily_aggregate_df.to_csv('daily_total_aggregate.csv')
     
-    # Find the max average
+    # Find the max sum of daily aggregate
+    test = daily_aggregate_df.groupby(['Date']).sum().reset_index()
+    max_OPF = test['OPF_MWh'].max()
+    
+    # Find the max average of daily aggregate
+    max_Line_OPF = daily_aggregate_df['OPF_MWh'].max()
+    
+    # plot Aggregated Total per day
+    daily_aggregate_plot = figure
+    daily_aggregate_df_total = daily_aggregate_df.drop('Count', axis=1)
+    # print(daily_aggregate_df)
+    # print(daily_aggregate_df_total)
+    daily_aggregate_plot = create_OPF(daily_aggregate_df_total , "Time", "Total Aggregate per Date", max_OPF)
+    show(daily_aggregate_plot)
+    daily_aggregate_plot = create_Line(daily_aggregate_df_total , "Time", "Total Aggregate per Date", max_Line_OPF)
+    show(daily_aggregate_plot)
+    
+    aggregate_df = aggregate_df.assign(OPF_MWh=lambda x: x.OPF_MWh / x.Count)
+    daily_aggregate_df = daily_aggregate_df.assign(OPF_MWh=lambda x: x.OPF_MWh / x.Count)
+    
+    # Find the max average sum
     test = aggregate_df.groupby(['Date']).sum().reset_index()
     max_OPF = test['OPF_MWh'].max()
+    
+    # Find the max average
+    max_Line_OPF = aggregate_df['OPF_MWh'].max()
     
     # plot Aggregated Average 
     aggregate_plot = figure
     aggregate_plot = create_OPF(aggregate_df , "Time", "Average Aggregate", max_OPF)
     show(aggregate_plot)
-    aggregate_plot = create_Line(aggregate_df , "Time", "Average Aggregate", max_OPF)
+    aggregate_plot = create_Line(aggregate_df , "Time", "Average Aggregate", max_Line_OPF)
     show(aggregate_plot)
+    
+    daily_aggregate_df.to_csv('daily_average_aggregate.csv')
+    
+    # Find the max average sum of daily aggregate
+    test = daily_aggregate_df.groupby(['Date']).sum().reset_index()
+    max_OPF = test['OPF_MWh'].max()
+    
+    # Find the max average of daily aggregate
+    max_Line_OPF = daily_aggregate_df['OPF_MWh'].max()
+    
+    # plot Aggregated Average per day
+    daily_aggregate_plot = figure
+    daily_aggregate_df_total = daily_aggregate_df.drop('Count', axis=1)
+    daily_aggregate_plot = create_OPF(daily_aggregate_df_total , "Time", "Average Aggregate per Date", max_OPF)
+    show(daily_aggregate_plot)
+    daily_aggregate_plot = create_Line(daily_aggregate_df_total , "Time", "Average Aggregate per Date", max_Line_OPF)
+    show(daily_aggregate_plot)
     
     return
 
@@ -423,9 +481,9 @@ def main():
     
     #Option 3 pass no variable and ask for user input
     Scenario_list = get_silver_data()
-    show_UC(Scenario_list)
-    show_OPF(Scenario_list)
-    line_OPF(Scenario_list)
+    # show_UC(Scenario_list)
+    # show_OPF(Scenario_list)
+    # line_OPF(Scenario_list)
     show_aggregate_OPF(Scenario_list)
     
     # VRE_data = import_available_vre_generation("C:/Users/evand/Documents/__WORK/Tamara Visualization/BC/")
