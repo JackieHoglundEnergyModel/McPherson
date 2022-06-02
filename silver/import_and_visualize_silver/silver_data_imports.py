@@ -18,6 +18,8 @@ class Time_slice(object):
     UC_plot = figure
     VRE_data = pd.DataFrame()
     VRE_plot = figure
+    OPF_data = pd.DataFrame()
+    OPF_plot = figure
 
     def __init__(self, name, data_location):
         self.name = name
@@ -48,12 +50,71 @@ def is_date(string, fuzzy=False):
     except ValueError:
         return False
 
-#TODO add funtion to get_file_path() so that users can pass specific file path to import single data files
-def get_available_vre_generation_data(File_location=None):
-    '''given a file path to a folder containing an individual Avalable_VRE_results.csv file, imports results and returns a pandas dataframe'''
-    if(File_location == None):
-        File_location = get_data_directroy()
+#imports OPF results for a Time_slice within a scenario
+def import_OPF_results(File_location):
+
+    '''given a file path to a folder containing one silver OPF results file, imports OPF results and returns a pandas dataframe'''
+    os.chdir(File_location)
+    OPF_results = [i for i in glob.glob('OPF_results_*.csv')]
+    header = ["Date"]
+    timeseries_rows = []
+    generator_stats = []
     
+    OPF_df = pd.read_csv(OPF_results[0])
+    OPF_df = pd.read_csv(OPF_results[0]).drop(OPF_df.columns[0], axis=1)
+    
+    # The number of columns dropped
+    j = 0
+    
+    # Drop load and line columns and add Generator columns to header
+    for i in range(len(OPF_df.columns)):
+        i-=j
+        if(OPF_df.columns[i].split('.')[0] == "generator"):
+            header.append(OPF_df.iloc[0][i])
+        elif (OPF_df.columns[i].split('.')[0] == "load" or OPF_df.columns[i].split('.')[0] == "line"):
+            OPF_df = OPF_df.drop(OPF_df.columns[i], axis=1)
+            j+=1
+            
+    # Isolate data sections by iterating through dataframe
+    for i, row in OPF_df.iterrows():
+        if type(row[0]) != str or not is_date(row[0]):
+            generator_stats.append(row.values.tolist())
+        elif type(row[0]) == str and is_date(row[0]):
+            timeseries_rows.append(row.values.tolist())
+
+
+    # Create dataframe from second section of rows containing time series data
+    timeseries = pd.DataFrame(timeseries_rows, columns=header)
+
+    timeseries['Date'] = pd.to_datetime(timeseries['Date'])
+    
+    timeseries = timeseries.melt(id_vars=['Date'], value_vars=header[1:-2], var_name='Generator', value_name='OPF_MWh')
+    timeseries['OPF_MWh'] = pd.to_numeric(timeseries['OPF_MWh'])
+    
+    
+    # creates dataframe from first section of rows containing generator data then pivots table on Generator to later join with time series data
+    header[0] = "Generator"
+    
+    generator_stats.remove(generator_stats[0])
+    generators = pd.DataFrame(generator_stats, columns=header)
+    
+    generators.set_index('Generator', inplace=True)
+    generators = generators.transpose()
+    generators.rename_axis('Generator', inplace=True)
+
+    # timeseries.to_csv('Timeseries_Rows.csv')
+    # generators.to_csv('Generator_Stats.csv')
+    
+    # Merge the dataframes
+    data = pd.merge(timeseries, generators, how="left", on='Generator')
+    
+    # Save formatted data of OPF results if desired
+    # data.to_csv('OPF_data_merge.csv')
+
+    return data
+
+def import_available_vre_generation(File_location):
+    '''given a file path to a folder containing an individual Avalable_VRE_results.csv file, imports results and returns a pandas dataframe'''
     os.chdir(File_location)
     VRE_results = [i for i in glob.glob('Available_VRE_generation*.csv')]
     VRE = pd.read_csv(VRE_results[0])
@@ -107,6 +168,8 @@ def import_UC_results(File_location):
     UC_data.set_index('G_ID', inplace=True)
     UC_data = UC_data.transpose()
     UC_data.rename_axis('G_ID', inplace=True)
+    
+    # UC_data.to_csv('UC_data_transpose.csv')
 
 
 
@@ -120,9 +183,13 @@ def import_UC_results(File_location):
     UC_results['UC_MWh'] = pd.to_numeric(UC_results['UC_MWh'])
     #merges the two dataframes into one collumn datasource with each row having a datetime and generator ID + all generator info per row
     #each row has all generator information so each data point in the visualization will have access to generator info 
+    
+    # UC_results.to_csv('UC_results_pre.csv')
+    # UC_data.to_csv('UC_data_pre.csv')
+    
     data = pd.merge(UC_results, UC_data, how="left", on='G_ID')
     #save formatted data of UC results if desired
-    #data.to_csv('UC_a_test.csv')
+    # data.to_csv('UC_a_test.csv')
 
     return data
 
@@ -156,8 +223,12 @@ def get_silver_data(data_directory=None):
     for scen in silver_scenarios:
         scen.time_slice = import_time_slice(scen.data_locations)
         for w in scen.time_slice:
+            w.OPF_data = import_OPF_results(w.data_location)
             w.UC_data = import_UC_results(w.data_location)
-            w.VRE_data = get_available_vre_generation_data(w.data_location)
+            w.VRE_data = import_available_vre_generation(w.data_location)
+            # print(w.UC_data)
+            # print()
+            # print(w.OPF_data)
     for scen in silver_scenarios:
         #sorts the time_slices by first portion of date in filename, this assumes UC_Results_YYYY-MM-DD_YYYY-MM-DD.csv format
         scen.time_slice.sort(key=lambda date: datetime.strptime(date.name.split('_')[0], "%Y-%m-%d"))
