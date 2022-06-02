@@ -226,9 +226,6 @@ def get_silver_data(data_directory=None):
             w.OPF_data = import_OPF_results(w.data_location)
             w.UC_data = import_UC_results(w.data_location)
             w.VRE_data = import_available_vre_generation(w.data_location)
-            # print(w.UC_data)
-            # print()
-            # print(w.OPF_data)
     for scen in silver_scenarios:
         #sorts the time_slices by first portion of date in filename, this assumes UC_Results_YYYY-MM-DD_YYYY-MM-DD.csv format
         scen.time_slice.sort(key=lambda date: datetime.strptime(date.name.split('_')[0], "%Y-%m-%d"))
