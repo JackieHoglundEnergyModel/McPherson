@@ -20,6 +20,8 @@ class Time_slice(object):
     VRE_plot = figure
     OPF_data = pd.DataFrame()
     OPF_plot = figure
+    line_flow_data = pd.DataFrame()
+    
 
     def __init__(self, name, data_location):
         self.name = name
@@ -124,6 +126,26 @@ def import_available_vre_generation(File_location):
     VRE['Date'] = pd.to_datetime(VRE['Date'])
     return VRE
 
+    # TODO add funtionality to get real hour data and not t01 to t0xxx values 
+def import_line_flow(File_location):
+    '''given a file path to a folder containing an individual line_flow_results.csv file, imports results, adjusts direction to remove negative flow values and returns a pandas dataframe'''
+    os.chdir(File_location)
+    line_flow_results = [i for i in glob.glob('Line_Flow*.csv')]
+    line_flow = pd.read_csv(line_flow_results[0])
+    line_flow = line_flow.melt(id_vars=['from','to'], value_vars=line_flow.columns[3:-1], var_name='time', value_name='line_flow')
+    direction_corrected = []
+    for i, row in line_flow.iterrows():
+        if row[3] <0:
+            #swap from and to values if line flow is negative
+            to = row[1]
+            row[1] = row[0]
+            row[0] = to
+            row[3] = abs(row[3])
+            direction_corrected.append(row.values.tolist())
+        else:
+            direction_corrected.append(row.values.tolist())
+    line_flow = pd.DataFrame(direction_corrected, columns=line_flow.columns)
+    return line_flow
 
 #imports UC results for a Time_slice within a scenario
 def import_UC_results(File_location):
@@ -226,6 +248,7 @@ def get_silver_data(data_directory=None):
             w.OPF_data = import_OPF_results(w.data_location)
             w.UC_data = import_UC_results(w.data_location)
             w.VRE_data = import_available_vre_generation(w.data_location)
+            w.line_flow_data = import_line_flow(w.data_location)
             # print(w.UC_data)
             # print()
             # print(w.OPF_data)
@@ -234,6 +257,7 @@ def get_silver_data(data_directory=None):
         scen.time_slice.sort(key=lambda date: datetime.strptime(date.name.split('_')[0], "%Y-%m-%d"))
     return silver_scenarios
 def main():
-    silver_scen = get_silver_data()
+    #silver_scen = get_silver_data()
+    import_line_flow('C:/Users/evand/Documents/__WORK/Spring COOP/Tamara Visualization/SILVER_UC_Results_TK')
 if __name__ == "__main__":
     main()
