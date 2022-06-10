@@ -176,8 +176,10 @@ def create_UC(UC_data, time_name, scenario_name, max_UC):
     
     return p
 
-def create_Line(data , time_name, scenario_name, max):
-    '''given data, creates a line plot of the results by fuel type MW per hour, RETURNS a bokeh plot'''
+# todo add more specific name for this function
+def create_Line(OPF_data , time_name, scenario_name, max_OPF):
+    
+    '''given OPF_data and output_folder, creates a plot of the OPF results by fuel type OPF per hour, RETURNS a bokeh plot'''
     #get unique categories of fuel to assign color values to each category
     fuel_types = list(data.kind.unique())
     N = len(fuel_types)
@@ -377,21 +379,26 @@ def line_OPF(Scenario_list=None):
             w.OPF_plot = create_Line(w.OPF_data , w.name, s.name, max_OPF)
     compare_plots_OPF(Scenario_list)
     return Scenario_list
-    
+
+
+
 def show_aggregate_OPF(Scenario_list=None):
     if(Scenario_list==None):
         Scenario_list = get_silver_data()
-    
+    #TODO update to accept file path and generate individual plot like other show funtions, instead of using first entry in scenario list and timeslice
     # Organize data frame by hour and kind
     aggregate_df = Scenario_list[0].time_slice[0].OPF_data.groupby(['Date', 'kind']).sum().reset_index()
     aggregate_df.insert(len(aggregate_df.columns), "Count", 0)
     aggregate_df = aggregate_df.assign(OPF_MWh = 0)
     
-    # Sum all MWh by hour and kind, and count how many have been added (Counts each spevifically, could also be good to count total) 
+    # Sum all MWh by hour and kind, and count how many have been added (Counts each specifically, could also be good to count total) 
     for s in Scenario_list:
         for w in s.time_slice:
             w.OPF_data.insert(len(aggregate_df.columns), "Count", 1)
             aggregate_df = pd.concat([aggregate_df, w.OPF_data]).groupby(['Date', 'kind']).sum().reset_index()
+    
+    # for testing
+    # aggregate_df.to_csv('Aggregate_Data.csv')
     
     # Combine days
     daily_aggregate_df = aggregate_df.copy()
