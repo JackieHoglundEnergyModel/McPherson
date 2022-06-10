@@ -1,5 +1,5 @@
-
-from bokeh.models import ColumnDataSource, HoverTool, Label, Panel, Tabs, Legend
+import numpy as np
+from bokeh.models import ColumnDataSource, HoverTool, LabelSet, Label, Panel, Tabs, Legend
 from bokeh.palettes import *
 from bokeh.plotting import figure, show, save
 from bokeh.transform import cumsum
@@ -181,7 +181,7 @@ def create_Line(OPF_data , time_name, scenario_name, max_OPF):
     
     '''given OPF_data and output_folder, creates a plot of the OPF results by fuel type OPF per hour, RETURNS a bokeh plot'''
     #get unique categories of fuel to assign color values to each category
-    fuel_types = list(OPF_data.kind.unique())
+    fuel_types = list(data.kind.unique())
     N = len(fuel_types)
     #DYNAMICALLY assign a color to each fuel type FLEXIBLE
     colors = d3['Category20'][N]
@@ -189,22 +189,22 @@ def create_Line(OPF_data , time_name, scenario_name, max_OPF):
         print("ERROR: Explected less than 21 fuel types as max color palette count is 20, found {}".format(N))  
     
     # pivot data to be grouped OPF data and fuel types
-    time = OPF_data.groupby(['Date', 'kind']).sum().reset_index()
-    time = time.pivot(index='Date', columns='kind', values='OPF_MWh')
+    time = data.groupby(['Date', 'kind']).sum().reset_index()
+    time = time.pivot(index='Date', columns='kind', values='MWh')
     time['sum'] = time.sum(axis=1)
     source = ColumnDataSource(time)
     
     # Create figure
-    p = figure(x_axis_type="datetime", plot_width=600, y_range=(0,max_OPF+10), plot_height=400, tools = "pan,wheel_zoom,box_zoom,reset,save")
+    p = figure(x_axis_type="datetime", plot_width=600, y_range=(0,max+10), plot_height=400, tools = "pan,wheel_zoom,box_zoom,reset,save")
     
     # Add lines by fuel type
     for i in range(len(fuel_types)):
         p.line(x='Date', y=fuel_types[i], legend_label=fuel_types[i], color=colors[i], line_width=2, source=source)
         
-    p.title.text = scenario_name + " OPF in MWh for " + time_name
+    p.title.text = scenario_name + " MWh for " + time_name
     
     # Dynamically assigns tooltip labels to each fuel type
-    tips = [("Date", "@Date{%F}"), ("Total OPF", "@sum")]
+    tips = [("Date", "@Date{%F}"), ("Total MWh", "@sum")]
     for i in range(len(fuel_types)):
         tips.append((fuel_types[i], "@"+str(fuel_types[i])))
     TOOLTIPS = tips
@@ -212,20 +212,20 @@ def create_Line(OPF_data , time_name, scenario_name, max_OPF):
     
     return p
 
-def create_pie(OPF_data , time_name, scenario_name):
-    '''given OPF_data and output_folder, creates a plot of the OPF results by fuel type OPF per hour, RETURNS a bokeh plot'''
+def create_pie(data , time_name, scenario_name):
+    '''given data, creates a plot of the results by fuel type MW per hour, RETURNS a bokeh plot'''
     #get unique categories of fuel to assign color values to each category
-    fuel_types = list(OPF_data.kind.unique())
+    fuel_types = list(data.kind.unique())
     N = len(fuel_types)
     #DYNAMICALLY assign a color to each fuel type FLEXIBLE
     colors = d3['Category20'][N]
     if(N>20):
         print("ERROR: Explected less than 21 fuel types as max color palette count is 20, found {}".format(N))  
     
-    # Calculate OPF_MWh percentage and convert to radians per fuel type
-    time = OPF_data.drop('Date', axis=1).groupby(['kind']).sum().reset_index()
-    sum = time['OPF_MWh'].sum()
-    time['percentage'] = time['OPF_MWh'].apply(lambda x: (x / sum)*100)
+    # Calculate MWh percentage and convert to radians per fuel type
+    time = data.drop('Date', axis=1).groupby(['kind']).sum().reset_index()
+    sum = time['MWh'].sum()
+    time['percentage'] = time['MWh'].apply(lambda x: (x / sum)*100)
     time['angle'] = time['percentage'].apply(lambda x: math.radians(x * 3.6))
     time['colors'] = colors
     
@@ -237,12 +237,26 @@ def create_pie(OPF_data , time_name, scenario_name):
         start_angle=cumsum('angle', include_zero=True), end_angle=cumsum('angle'),
         line_color="white", fill_color='colors', legend_field='kind', source=time)
     
-    # Add title, hide axis, add tooltips
-    p.title.text = scenario_name + " OPF in MWh for " + time_name
+    # Set up label data
+    time["percentage"] = time["percentage"].round(2)
+    time["percentage"] = time["percentage"].astype(str) + '%'
+    time["percentage"].loc[time["percentage"] == "0.0%"] = ""
+    time["percentage"] = time["percentage"].str.pad(29, side = "both")
+    time['anglesum'] = np.cumsum(time['angle'])
+    time['anglesum'] = [time['anglesum'][i] - time['angle'][i]/2 for i in range(len(time['anglesum']))]
+    source = ColumnDataSource(time)
+    
+    # Add title, label, hide axis, add tooltips (lables can be set in the middle or at the edge)
+    p.title.text = scenario_name + " MWh for " + time_name
+    labels = LabelSet(x=0, y=1, text="percentage",
+        angle='anglesum', source=source, render_mode='canvas')
+    # labels = LabelSet(x=0, y=1, text='percentage',
+        # angle=cumsum('angle', include_zero=True), source=source, render_mode='canvas')
+    p.add_layout(labels)
     p.axis.axis_label = None
     p.axis.visible = False
     p.grid.grid_line_color = None
-    p.add_tools(HoverTool(tooltips=[('Type', '@kind'), ("MWh", "@OPF_MWh{0.00}"), ("%", "@percentage{0.00}"+"%")], attachment = 'above'))
+    p.add_tools(HoverTool(tooltips=[('Type', '@kind'), ("MWh", "@MWh{0.00}"), ("%", "@percentage{0.00}"+"%")], attachment = 'above'))
     
     return p
 
@@ -361,6 +375,7 @@ def line_OPF(Scenario_list=None):
     max_OPF = get_max_Line_OPF(Scenario_list)
     for s in Scenario_list:
         for w in s.time_slice:
+            w.OPF_data.rename(columns = {'OPF_MWh': 'MWh'}, inplace = True)
             w.OPF_plot = create_Line(w.OPF_data , w.name, s.name, max_OPF)
     compare_plots_OPF(Scenario_list)
     return Scenario_list
@@ -463,6 +478,7 @@ def show_composition_OPF(Scenario_list=None):
 
     for s in Scenario_list:
         for w in s.time_slice:
+            w.OPF_data.rename(columns = {'OPF_MWh': 'MWh'}, inplace = True)
             w.OPF_plot = create_pie(w.OPF_data , w.name, s.name)
     compare_plots_OPF(Scenario_list)
     return Scenario_list
@@ -479,10 +495,10 @@ def main():
     
     #Option 3 pass no variable and ask for user input
     Scenario_list = get_silver_data()
-    # show_UC(Scenario_list)
-    # show_OPF(Scenario_list)
-    # line_OPF(Scenario_list)
-    # show_aggregate_OPF(Scenario_list)
+    show_UC(Scenario_list)
+    show_OPF(Scenario_list)
+    line_OPF(Scenario_list)
+    show_aggregate_OPF(Scenario_list)
     show_composition_OPF(Scenario_list)
     
     # VRE_data = import_available_vre_generation("C:/Users/evand/Documents/__WORK/Tamara Visualization/BC/")
