@@ -1,0 +1,25 @@
+import pandas as pd
+from bokeh.plotting import figure
+from data_import import *
+
+def plot_data(model, type):
+
+    print(type)
+
+    if type == "Line":
+        var = "length"
+        data = get_data(model, var)
+        
+        p = figure(title=var, x_axis_label='time', y_axis_label=var)
+        p.line(data.index, data.tolist())
+        
+        return p
+    
+    elif type == "Stacked Area":
+        var = "speed"
+        data = get_data(model, var)
+        
+        p = figure(title=var, x_axis_label='time', y_axis_label=var)
+        p.line(data.index, data.tolist())
+        
+        return p

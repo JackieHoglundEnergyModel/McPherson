@@ -1,0 +1,12 @@
+import pandas as pd
+
+def get_data(model, var):
+    data_map = pd.read_excel('data_map.xlsx', index_col=0)
+    mapping = tuple(map(str, data_map[model].loc[var].split(', ')))
+    print(mapping)
+    path = 'data' + mapping[1]
+    data = pd.read_csv(path, index_col=0)
+    
+    return data[mapping[0]]
+    
+print(get_data("model 1", "length"))
