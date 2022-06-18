@@ -1,29 +1,25 @@
+from operator import eq
+from this import d
 import pandas as pd
 from datetime import datetime
 
 # Import data map
 data_map = pd.read_excel('data_map.xlsx', index_col=0)
+data_dict = {}
+base_data_dict = {}
 
 def get_sec(time):
     return time.hour * 360 + time.minute * 60 + time.second
     
-def calculate_time_span(model):
+def calculate_time_span(model, get_data):
     # Get time information from data table
     mapping = tuple(map(str, data_map[model].loc['time'].split(', ')))
-    # Get data path from variable information
-    path = 'data' + mapping[1]
-    # Get data file from data path
-    time_data = pd.read_csv(path, index_col=False)
     # Get time data
-    time = time_data[mapping[0]]
+    time = get_data(model, 'time')
 
-    # Check if variable has timespan, and return timespan in seconds
-    if len(mapping) > 3:
-        return int((get_sec(datetime.strptime(time[len(time)-1], mapping[3])) - get_sec(datetime.strptime(time[0], mapping[3]))) / (get_sec(datetime.strptime(time[1], mapping[3])) - get_sec(datetime.strptime(time[0], mapping[3]))))
-    else:
-        return 0
+    return range(time[time.index[0]], time[time.index[len(time)-1]]+1, time[time.index[1]] - time[time.index[0]])
 
-def calculation(model, mapping):
+def calculation(model, mapping, get_data):
     '''Returns calculated variable using the calculation from the data table'''
     vars = [""]
     vars_dict = {}
@@ -47,7 +43,7 @@ def calculation(model, mapping):
                 vars.append("")
     
     # Get time span
-    ts = calculate_time_span(model)
+    ts = calculate_time_span(model, get_data)
     
     # Gets data for variables needed in the calculation and converts to same time span
     for j in vars:
@@ -55,13 +51,14 @@ def calculation(model, mapping):
             vars_dict[j] = get_data(model, j)
             if len(tuple(map(str, data_map[model].loc[j].split(', ')))) <= 3:
                 var_list = []
-                for i in range(ts+1):
-                     var_list.append(vars_dict[j][0])
-                vars_dict[j] = var_list
-            
+                for i in ts:
+                    var_list.append(vars_dict[j].values[0])
+                vars_dict[j] = pd.Series(var_list, [int(i/ts.step) for i in ts])
+                
     new_var = []
 
-    for i in range(ts+1):
+    for i in ts:
+        i = int(i/ts.step)
         equation = ""
         for j in vars:
             if j in ops:
@@ -73,6 +70,35 @@ def calculation(model, mapping):
     return pd.DataFrame({'time': get_data(model, 'time'), mapping[0]: new_var})[mapping[0]]
 
 def get_data(model, var):
+    '''Returns data based on model and variable using the data table or dictionary'''
+    global data_dict
+    global base_data_dict
+
+    mapping = tuple(map(str, data_map[model].loc[var].split(', ')))
+
+    # Check if data has been stored
+    ### TODO - or is because if data has been updated, calculated data needs to be updated, find a better way to check if data needs to be updated
+    if model + "-" + var not in data_dict.keys():
+        # Store variables returned from base data
+        base_data_dict[model + "-" + var] = data_dict[model + "-" + var] = get_source_data(model, var)
+    elif len(mapping) > 4:
+        data_dict[model + "-" + var] = calculation(model, mapping, get_data)
+
+    # Return variables
+    return data_dict[model + "-" + var]
+
+def change_data(model, var, new):
+
+    global data_dict
+    data_dict[model + "-" + var] = new
+    
+    return
+
+def get_base_data(model, var):
+    # Return variables
+    return base_data_dict[model + "-" + var]
+
+def get_source_data(model, var):
     '''Returns data based on model and variable using the data table'''
     # Get variable information from data table
     mapping = tuple(map(str, data_map[model].loc[var].split(', ')))
@@ -84,13 +110,11 @@ def get_data(model, var):
     # Check if calculation is needed to get variables
     if len(mapping) > 4:
         # Return calculated variables
-        return calculation(model, mapping)
+        return calculation(model, mapping, get_base_data)
     elif var == 'time':
         for i in range(len(data[mapping[0]])):
             # Could potentially be improved
-            data[mapping[0]][i] = get_sec(datetime.strptime(data[mapping[0]][i], mapping[3]))
-
+            data.loc[i, mapping[0]] = get_sec(datetime.strptime(data[mapping[0]][i], mapping[3]))
+            
     # Return variables
     return data[mapping[0]]
-
-# print(get_data("Model 1", "momentum"))

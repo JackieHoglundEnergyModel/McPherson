@@ -1,57 +1,68 @@
-import pandas as pd
+from bokeh.models import ColumnDataSource, Panel
+from bokeh.layouts import gridplot, column
 from bokeh.plotting import figure
 from data_import import *
 
-def plot_data(model, type):
+def plot_data(model, types):
     
-    if type == "Line":
-        var = "distance"
-        data = get_data(model, var)
-        
-        p = figure(title=var, x_axis_label='time', y_axis_label=var)
-        p.line(data.index, data.tolist())
-        
-        return p
-    
-    elif type == "Stacked Area":
-        var = "speed"
-        data = get_data(model, var)
-        
-        p = figure(title=var, x_axis_label='time', y_axis_label=var)
-        p.line(data.index, data.tolist())
-    
-    elif type == "mass":
+    if types == "mass":
         var = "mass"
         data = get_data(model, var)
+        source = ColumnDataSource({'time': get_data(model, 'time'), var: data.tolist()})
         
         p = figure(title=var, x_axis_label='time', y_axis_label=var)
-        p.line(data.index, data.tolist())
+        p.line(x='time', y=var, source=source)
         
-        return p
+        return (p, source, data)
 
-    elif type == "distance":
+    elif types == "distance":
         var = "distance"
         data = get_data(model, var)
-        
-        p = figure(title=var, x_axis_label='time', y_axis_label=var)
-        p.line(data.index, data.tolist())
-        
-        return p
+        source = ColumnDataSource({'time': get_data(model, 'time'), var: data.tolist()})
 
-    elif type == "speed":
+        p = figure(title=var, x_axis_label='time', y_axis_label=var)
+        p.line(x='time', y=var, source=source)
+        
+        return (p, source, data)
+
+    elif types == "speed":
         var = "speed"
         data = get_data(model, var)
+        source = ColumnDataSource({'time': get_data(model, 'time'), var: data.tolist()})
         
         p = figure(title=var, x_axis_label='time', y_axis_label=var)
-        p.line(data.index, data.tolist())
+        p.line(x='time', y=var, source=source)
+
+        return (p, source, data)
     
-        return p
-    
-    elif type == "momentum":
+    elif types == "momentum":
         var = "momentum"
         data = get_data(model, var)
+        source = ColumnDataSource({'time': get_data(model, 'time'), var: data.tolist()})
         
         p = figure(title=var, x_axis_label='time', y_axis_label=var)
-        p.line(data.index, data.tolist())
+        p.line(x='time', y=var, source=source)
         
-        return p
+        return (p, source, data)
+
+def plot_tabs(time_span_slider, time_slider, mass_slider, model, types):
+    tabs=[]
+    sources=[]
+    cols=len(types)
+
+    for s in range(cols):
+        columnL=[]
+        columnR=[]
+        grid=[]
+        p = plot_data(model, types[s])
+        columnL.append(p[0])
+        sources.append(p[1])
+        columnL.append(time_span_slider)
+        columnL.append(time_slider)
+        if types[s] == "momentum":
+            columnR.append(mass_slider)
+        # columnR will create EMPTY_LAYOUT warning for tabs have no sliders added
+        grid = gridplot([[column(columnL), column(columnR)]]) 
+        tabs.append(Panel(child=grid, title=types[s]))
+        
+    return (tabs, sources)
