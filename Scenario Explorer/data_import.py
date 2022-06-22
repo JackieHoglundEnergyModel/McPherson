@@ -1,5 +1,3 @@
-from operator import eq
-from this import d
 import pandas as pd
 from datetime import datetime
 
@@ -9,20 +7,25 @@ data_dict = {}
 base_data_dict = {}
 
 def get_sec(time):
+    '''Returns datetime object as seconds'''
     return time.hour * 360 + time.minute * 60 + time.second
     
-def calculate_time_span(model, get_data):
-    # Get time information from data table
-    mapping = tuple(map(str, data_map[model].loc['time'].split(', ')))
-    # Get time data
-    time = get_data(model, 'time')
+def calculate_time_span(ST, get_data):
+    '''Calculates the timespan of a Scenario type'''
 
+    # Get time information from data map
+    mapping = tuple(map(str, data_map[ST].loc['time'].split(', ')))
+    # Get time data
+    time = get_data(ST, 'time')
+
+    # Returns the timespan as a range
     return range(time[time.index[0]], time[time.index[len(time)-1]]+1, time[time.index[1]] - time[time.index[0]])
 
-def calculation(model, mapping, get_data):
+def calculation(ST, mapping, get_data):
     '''Returns calculated variable using the calculation from the data table'''
     vars = [""]
     vars_dict = {}
+    # List of opperators that can be used in calculations
     ops = list(set(mapping[4]) & set("+-*/^()"))
     i = 0
     s = mapping[4].replace(" ", "")
@@ -43,13 +46,13 @@ def calculation(model, mapping, get_data):
                 vars.append("")
     
     # Get time span
-    ts = calculate_time_span(model, get_data)
+    ts = calculate_time_span(ST, get_data)
     
     # Gets data for variables needed in the calculation and converts to same time span
     for j in vars:
         if j not in ops:
-            vars_dict[j] = get_data(model, j)
-            if len(tuple(map(str, data_map[model].loc[j].split(', ')))) <= 3:
+            vars_dict[j] = get_data(ST, j)
+            if len(tuple(map(str, data_map[ST].loc[j].split(', ')))) <= 3:
                 var_list = []
                 for i in ts:
                     var_list.append(vars_dict[j].values[0])
@@ -57,6 +60,7 @@ def calculation(model, mapping, get_data):
                 
     new_var = []
 
+    # Creates equations with the variable dictionary, evaluates them, and adds them to the new variables list
     for i in ts:
         i = int(i/ts.step)
         equation = ""
@@ -67,41 +71,49 @@ def calculation(model, mapping, get_data):
                 equation += "vars_dict[\"" + j + "\"][" + str(i) + "]"
         new_var.append(eval(equation))
 
-    return pd.DataFrame({'time': get_data(model, 'time'), mapping[0]: new_var})[mapping[0]]
+    # Returns the new variable as a data frame
+    return pd.DataFrame({'time': get_data(ST, 'time'), mapping[0]: new_var})[mapping[0]]
 
-def get_data(model, var):
-    '''Returns data based on model and variable using the data table or dictionary'''
+def get_data(ST, var):
+    '''Returns data based on ST and variable using the data table or dictionary'''
     global data_dict
     global base_data_dict
 
-    mapping = tuple(map(str, data_map[model].loc[var].split(', ')))
+    # Gets variable information from the data map 
+    mapping = tuple(map(str, data_map[ST].loc[var].split(', ')))
 
     # Check if data has been stored
-    ### TODO - or is because if data has been updated, calculated data needs to be updated, find a better way to check if data needs to be updated
-    if model + "-" + var not in data_dict.keys():
-        # Store variables returned from base data
-        base_data_dict[model + "-" + var] = data_dict[model + "-" + var] = get_source_data(model, var)
-    elif len(mapping) > 4:
-        data_dict[model + "-" + var] = calculation(model, mapping, get_data)
+    if ST + "-" + var not in data_dict.keys():
+        # Store variables returned from base data (base_data_dict will never be modified while data_dict will change with change_data())
+        base_data_dict[ST + "-" + var] = data_dict[ST + "-" + var] = get_source_data(ST, var)
+    if len(mapping) > 4: ### TODO - Check if mapping[4] has a calculation instead (Need to create a consistant format)
+        # if len > 4, there is a calculation, and it may need to be updated as variables used in the calculation could have been updated
+        data_dict[ST + "-" + var] = calculation(ST, mapping, get_data)
 
     # Return variables
-    return data_dict[model + "-" + var]
+    return data_dict[ST + "-" + var]
 
-def change_data(model, var, new):
-
+def change_data(ST, var, new):
+    '''Adds the new data to data_dict'''
     global data_dict
-    data_dict[model + "-" + var] = new
-    
-    return
+    data_dict[ST + "-" + var] = new
 
-def get_base_data(model, var):
+def get_base_data(ST, var):
+    '''Gets the original data'''
+
+    # Check if it has been stored
+    if ST + "-" + var not in base_data_dict.keys():
+        # Store variables returned from base data (base_data_dict will never be modified while data_dict will change with change_data())
+        base_data_dict[ST + "-" + var] = data_dict[ST + "-" + var] = get_source_data(ST, var)
+
     # Return variables
-    return base_data_dict[model + "-" + var]
+    return base_data_dict[ST + "-" + var]
 
-def get_source_data(model, var):
-    '''Returns data based on model and variable using the data table'''
+def get_source_data(ST, var):
+    '''Returns data based on ST and variable using the data table'''
+    
     # Get variable information from data table
-    mapping = tuple(map(str, data_map[model].loc[var].split(', ')))
+    mapping = tuple(map(str, data_map[ST].loc[var].split(', ')))
     # Get data path from variable information
     path = 'data' + mapping[1]
     # Get data file from data path
@@ -110,7 +122,7 @@ def get_source_data(model, var):
     # Check if calculation is needed to get variables
     if len(mapping) > 4:
         # Return calculated variables
-        return calculation(model, mapping, get_base_data)
+        return calculation(ST, mapping, get_base_data)
     elif var == 'time':
         for i in range(len(data[mapping[0]])):
             # Could potentially be improved
