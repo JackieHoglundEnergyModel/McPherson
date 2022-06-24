@@ -1,0 +1,225 @@
+{
+	"Scenario Type 1": {
+		"time": {
+			"Variable": "time",
+			"Path": "/model1/data.csv",
+			"Unit": "s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"mass": {
+			"Variable": "mass",
+			"Path": "/model1/mass.csv",
+			"Unit": "g"
+		},
+		"distance": {
+			"Variable": "length",
+			"Path": "/model1/data.csv",
+			"Unit": "cm",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"speed": {
+			"Variable": "speed",
+			"Path": "/model1/data.csv",
+			"Unit": "cm/s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"acceleration": {
+			"Variable": "acceleration",
+			"Path": "/model1/data.csv",
+			"Unit": "cm/s^2",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"momentum": {
+			"Variable": "momentum",
+			"Path": "/model1/data.csv",
+			"Unit": "gcm/s",
+			"TimeFormat": "%H:%M:%S",
+			"Calculation": "mass*speed"
+		}
+	},
+	"Scenario Type 2": {
+		"time": {
+			"Variable": "time",
+			"Path": "/model2/data.csv",
+			"Unit": "s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"mass": {
+			"Variable": "m",
+			"Path": "/model2/mass.csv",
+			"Unit": "kg"
+		},
+		"distance": {
+			"Variable": "d",
+			"Path": "/model2/data.csv",
+			"Unit": "m",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"speed": {
+			"Variable": "v",
+			"Path": "/model2/data.csv",
+			"Unit": "m/s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"acceleration": {
+			"Variable": "a",
+			"Path": "/model2/data.csv",
+			"Unit": "m/s^2",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"momentum": {
+			"Variable": "p",
+			"Path": "/model2/data.csv",
+			"Unit": "kgm/s",
+			"TimeFormat": "%H:%M:%S",
+			"Calculation": "(mass)*(acceleration*time)"
+		}
+	},
+	"Scenario Type 3": {
+		"time": {
+			"Variable": "time",
+			"Path": "/model3/data.csv",
+			"Unit": "s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"distance": {
+			"Variable": "distance",
+			"Path": "/model3/data.csv",
+			"Unit": "cm",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"speed": {
+			"Variable": "velocity",
+			"Path": "/model3/data.csv",
+			"Unit": "cm/s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"acceleration": {
+			"Variable": "acceleration",
+			"Path": "/model3/data.csv",
+			"Unit": "cm/s^2",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"momentum": {
+			"Variable": "momentum",
+			"Path": "/model3/data.csv",
+			"Unit": "gcm/s",
+			"TimeFormat": "%H:%M:%S",
+			"Calculation": "mass*speed"
+		}
+	},
+	"Scenario Type 4": {
+		"time": {
+			"Variable": "time",
+			"Path": "/model3/data.csv",
+			"Unit": "s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"mass": {
+			"Variable": "mass",
+			"Path": "/model3/mass.csv",
+			"Unit": "g"
+		},
+		"distance": {
+			"Variable": "distance",
+			"Path": "/model3/data.csv",
+			"Unit": "cm",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"speed": {
+			"Variable": "velocity",
+			"Path": "/model3/data.csv",
+			"Unit": "cm/s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"acceleration": {
+			"Variable": "acceleration",
+			"Path": "/model3/data.csv",
+			"Unit": "cm/s^2",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"momentum": {
+			"Variable": "momentum",
+			"Path": "/model3/data.csv",
+			"Unit": "gcm/s",
+			"TimeFormat": "%H:%M:%S",
+			"Calculation": "mass*speed"
+		}
+	},
+	"Scenario Type 5": {
+		"time": {
+			"Variable": "time",
+			"Path": "/model4/data.csv",
+			"Unit": "s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"mass": {
+			"Variable": "mass",
+			"Path": "/model4/mass.csv",
+			"Unit": "g"
+		},
+		"distance": {
+			"Variable": "distance",
+			"Path": "/model4/data.csv",
+			"Unit": "cm",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"speed": {
+			"Variable": "velocity",
+			"Path": "/model4/data.csv",
+			"Unit": "cm/s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"acceleration": {
+			"Variable": "acceleration",
+			"Path": "/model4/data.csv",
+			"Unit": "cm/s^2",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"momentum": {
+			"Variable": "momentum",
+			"Path": "/model4/data.csv",
+			"Unit": "gcm/s",
+			"TimeFormat": "%H:%M:%S",
+			"Calculation": "mass*speed"
+		}
+	},
+	"Scenario Type 6": {
+		"time": {
+			"Variable": "time",
+			"Path": "/model4/data.csv",
+			"Unit": "s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"mass": {
+			"Variable": "mass",
+			"Path": "/model4/mass.csv",
+			"Unit": "g"
+		},
+		"distance": {
+			"Variable": "length",
+			"Path": "/model1/data.csv",
+			"Unit": "cm",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"speed": {
+			"Variable": "velocity",
+			"Path": "/model4/data.csv",
+			"Unit": "cm/s",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"acceleration": {
+			"Variable": "acceleration",
+			"Path": "/model4/data.csv",
+			"Unit": "cm/s^2",
+			"TimeFormat": "%H:%M:%S"
+		},
+		"momentum": {
+			"Variable": "momentum",
+			"Path": "/model4/data.csv",
+			"Unit": "gcm/s",
+			"TimeFormat": "%H:%M:%S",
+			"Calculation": "mass*speed"
+		}
+	}
+}

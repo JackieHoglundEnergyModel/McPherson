@@ -1,4 +1,3 @@
-from turtle import mode
 from bokeh.models import Tabs, Select, Slider, RangeSlider
 from bokeh.layouts import column
 from bokeh.io import curdoc

@@ -1,0 +1,7 @@
+	Scenario Type 1	Scenario Type 2	Scenario Type 3
+mass	"mass, /model1/mass.csv, g"	"m, /model2/mass.csv, kg"	
+distance	"length, /model1/data.csv, cm, %H:%M:%S"	"d, /model2/data.csv, m, %H:%M:%S"	"distance, /model3/data.csv, cm, %H:%M:%S"
+speed	"speed, /model1/data.csv, cm/s, %H:%M:%S"	"v, /model2/data.csv, m/s, %H:%M:%S"	"velocity, /model3/data.csv, cm/s, %H:%M:%S"
+acceleration	"acceleration, /model1/data.csv, cm/s^2, %H:%M:%S"	"a, /model2/data.csv, m/s^2, %H:%M:%S"	"acceleration, /model3/data.csv, cm/s^2, %H:%M:%S"
+momentum	"momentum, /model1/data.csv, gcm/s, %H:%M:%S, mass*speed"	"p, /model2/data.csv, kgm/s, %H:%M:%S, (mass)*(acceleration*time)"	"momentum, /model3/data.csv, gcm/s, %H:%M:%S, mass*speed"
+time	"time, /model1/data.csv, s, %H:%M:%S"	"time, /model2/data.csv, s, %H:%M:%S"	"time, /model3/data.csv, s, %H:%M:%S"

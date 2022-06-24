@@ -1,4 +1,3 @@
-from turtle import mode
 from bokeh.models import Tabs, Select, Slider, RangeSlider
 from bokeh.layouts import column
 from bokeh.io import curdoc
@@ -86,18 +85,15 @@ def change_ST(num, new):
     # Change the Scenario type based on which data select was changed
     if num == 0:
         ST1 = new
-
-        reset_data(ST2)
-
-        
         val = get_data(ST1, "momentum", "mass")[0]
 
     elif num == 1:
         ST2 = new
-
-        reset_data(ST1)
-
         val = get_data(ST2, "momentum", "mass")[0]
+
+    # Reset the data
+    reset_data(ST1)
+    reset_data(ST2)
 
     # Timespan sliders for all plots
     global time_span_sliders

@@ -1,4 +1,3 @@
-from email.mime import base
 import pandas as pd
 import math
 from datetime import datetime
@@ -15,8 +14,6 @@ def get_sec(time):
 def calculate_time_span(ST, tab, get_data):
     '''Calculates the timespan of a Scenario type'''
 
-    # Get time information from data map
-    mapping = tuple(map(str, data_map[ST].loc['time'].split(', ')))
     # Get time data
     time = get_data(ST, tab, 'time')
 
