@@ -123,7 +123,7 @@ def plot_tabs(time_span_slider, mass_sliders, ST1, ST2, types, plot_mode):
             columnL.append(p[0])
             sources.append(p[1])
             if types[s] == "momentum":
-                columnR.append(mass_slider[0])
+                columnR.append(mass_sliders[0])
         elif plot_mode == "Comparison":
             p = plot_comparison(ST1, ST2, types[s])
             columnL.append(p[0])
