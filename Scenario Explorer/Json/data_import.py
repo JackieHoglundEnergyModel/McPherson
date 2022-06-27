@@ -8,6 +8,17 @@ data_map = json.load(f)
 f.close()
 data_dict = {}
 base_data_dict = {}
+aggregate_data_dict = {}
+
+def get_if_aggregate(ST, var):
+
+    # Gets variable information from the data map 
+    mapping = data_map[ST][var]
+
+    if 'Aggregate' in mapping.keys():
+        return True
+    else:
+        return False
 
 def get_sec(time):
     '''Returns datetime object as seconds'''
@@ -77,6 +88,32 @@ def calculation(ST, tab, num, mapping, get_data):
 
     # Returns the new variable as a data frame
     return pd.DataFrame({'time': get_data(ST, tab, num, 'time'), mapping['Variable']: new_var})[mapping['Variable']]
+
+def get_aggregate_data(ST, tab, num, var):
+
+    # Check if data exists
+    if var not in data_map[ST].keys():
+        return [0]
+
+    # Gets variable information from the data map 
+    mapping = data_map[ST][var]
+
+    # Check if data has been stored
+    if ST + "-" + tab + "-" + str(num) + "-" + var not in aggregate_data_dict.keys():
+        if mapping['Aggregate'] == 'Average':
+            aggregate_data_dict[ST + "-" + tab + "-" + str(num) + "-" + var] = aggregate_average()
+        elif mapping['Aggregate'] == 'Sum':
+            aggregate_data_dict[ST + "-" + tab + "-" + str(num) + "-" + var] = aggregate_sum()
+
+    return aggregate_data_dict[ST + "-" + tab + "-" + str(num) + "-" + var]
+
+def aggregate_average():
+    ### TODO - FINISH
+    return
+
+def aggregate_sum():
+    ### TODO - FINISH
+    return
 
 def get_data(ST, tab, num, var):
     '''Returns data based on ST and variable using the data table or dictionary'''

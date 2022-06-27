@@ -15,13 +15,15 @@
 			"Variable": "length",
 			"Path": "/model1/data.csv",
 			"Unit": "cm",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Sum"
 		},
 		"speed": {
 			"Variable": "speed",
 			"Path": "/model1/data.csv",
 			"Unit": "cm/s",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Average"
 		},
 		"acceleration": {
 			"Variable": "acceleration",
@@ -53,13 +55,15 @@
 			"Variable": "d",
 			"Path": "/model2/data.csv",
 			"Unit": "m",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Sum"
 		},
 		"speed": {
 			"Variable": "v",
 			"Path": "/model2/data.csv",
 			"Unit": "m/s",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Average"
 		},
 		"acceleration": {
 			"Variable": "a",
@@ -86,13 +90,15 @@
 			"Variable": "distance",
 			"Path": "/model3/data.csv",
 			"Unit": "cm",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Sum"
 		},
 		"speed": {
 			"Variable": "velocity",
 			"Path": "/model3/data.csv",
 			"Unit": "cm/s",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Average"
 		},
 		"acceleration": {
 			"Variable": "acceleration",
@@ -124,13 +130,15 @@
 			"Variable": "distance",
 			"Path": "/model3/data.csv",
 			"Unit": "cm",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Sum"
 		},
 		"speed": {
 			"Variable": "velocity",
 			"Path": "/model3/data.csv",
 			"Unit": "cm/s",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Average"
 		},
 		"acceleration": {
 			"Variable": "acceleration",
@@ -162,13 +170,15 @@
 			"Variable": "distance",
 			"Path": "/model4/data.csv",
 			"Unit": "cm",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Sum"
 		},
 		"speed": {
 			"Variable": "velocity",
 			"Path": "/model4/data.csv",
 			"Unit": "cm/s",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Average"
 		},
 		"acceleration": {
 			"Variable": "acceleration",
@@ -200,13 +210,15 @@
 			"Variable": "length",
 			"Path": "/model1/data.csv",
 			"Unit": "cm",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Sum"
 		},
 		"speed": {
 			"Variable": "velocity",
 			"Path": "/model4/data.csv",
 			"Unit": "cm/s",
-			"TimeFormat": "%H:%M:%S"
+			"TimeFormat": "%H:%M:%S",
+			"Aggregate": "Average"
 		},
 		"acceleration": {
 			"Variable": "acceleration",
