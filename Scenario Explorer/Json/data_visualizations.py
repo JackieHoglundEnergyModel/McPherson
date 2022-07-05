@@ -28,7 +28,7 @@ def plot_data(ST1, ST2, var, data_view):
             mode = 1
         if not isinstance(data2, list):
             source2 = ColumnDataSource({'time': time2.tolist(), var: data2.tolist()})
-            p.line(x='time', y=var, source=source2, name=ST2)
+            p.line(x='time', y=var, source=source2, name=ST2, color="red")
             if mode == 0:
                 mode = 2
             elif mode == 1:
@@ -42,7 +42,7 @@ def plot_data(ST1, ST2, var, data_view):
             mode = 1
         if not isinstance(data2, list):
             source2 = ColumnDataSource({'time': time2.tolist(), var: data2.tolist()})
-            p.line(x='time', y=var, source=source2, name=ST2)
+            p.line(x='time', y=var, source=source2, name=ST2, color="red")
             if mode == 0:
                 mode = 2
             elif mode == 1:
@@ -56,7 +56,7 @@ def plot_data(ST1, ST2, var, data_view):
             mode = 1
         if not isinstance(data2, list):
             source2 = ColumnDataSource({'time': time2.tolist(), var: data2.tolist()})
-            p.line(x='time', y=var, source=source2, name=ST2)
+            p.line(x='time', y=var, source=source2, name=ST2, color="red")
             if mode == 0:
                 mode = 2
             elif mode == 1:

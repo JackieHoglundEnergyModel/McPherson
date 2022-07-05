@@ -113,7 +113,7 @@ def change_ST(num, new):
         time_span_sliders.append(RangeSlider(start=0, end=1, value=(0,1), step=1, title="Time Span"))
         
     # Create the tabs with the new Scenario type
-    plots = plot_tabs(time_span_sliders, mass_sliders, ST1, ST2, types, data_view)
+    plots = plot_tabs(time_span_sliders, mass_sliders, aggregate_select, ST1, ST2, types, data_view)
 
     for i in range(len(types)):
         time_span_sliders[i].on_change('value', lambda attr, old, new: change_time_span(new))

@@ -26,3 +26,4 @@ CRESTv4 Data/outputs_analyze/outline_fy2050_ct50_rd365_sr5_recon.csv
 *.xml
 *.xml
 *.iml
+Scenario Explorer/Json/__pycache__/data_visualizations.cpython-310.pyc
